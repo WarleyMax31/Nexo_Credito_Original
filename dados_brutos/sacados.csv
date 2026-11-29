@@ -1,0 +1,301 @@
+﻿sacado_id;razao_social;cnpj_ficticio;cidade;estado
+SAC0001;Grupo Campo Belo LTDA;99.406.205/0001-00;Dourados;MS
+SAC0002;  Irmãos  Sol Nascente LTDA;99.518.453/0001-00;Cuiabá;MT
+SAC0003;Grupo Jacarandá LTDA;99.654.420/0001-00;Campo Grande;ms
+SAC0004;COMPANHIA PORTO SEGURO S.A.;99.261.773/0001-00;Campo Grande;MS
+SAC0005;Grupo Vanguarda S.A.;99.871.344/0001-00;Cuiabá;Mato Grosso
+SAC0006;Grupo Monte Azul S.A.;99.973.943/0001-00;Vitória;es
+SAC0007;Irmãos Delta S.A.;99.441.643/0001-00;Ribeirão Preto;SP
+SAC0008;Rede Serra Dourada LTDA;99.186.703/0001-00;Florianópolis;SC
+SAC0009;Casa Águia Real S.A.;99.882.266/0001-00;Porto Alegre;RS
+SAC0010;GRUPO ÁGUIA REAL S.A.;99.777.647/0001-00;São Paulo;SP
+SAC0011;Rede Campo Belo LTDA;99.401.214/0001-00;Uberlândia;MG
+SAC0012;Casa Imperial S.A.;99.075.655/0001-00;Uberlândia;Minas Gerais
+SAC0013;Grupo Serra Dourada LTDA;99.334.922/0001-00;São Paulo;SP
+SAC0014;companhia vanguarda ltda;99.808.292/0001-00;Curitiba;PR
+SAC0015;Companhia Imperial S.A.;99.596.444/0001-00;Cuiabá;mt
+SAC0016;  Irmãos  Planalto S.A.;99.107.764/0001-00;São Paulo;SP
+SAC0017;Casa Aurora LTDA;99.546.441/0001-00;Campinas;SP
+SAC0018;Rede Boa Vista S.A.;99.639.031/0001-00;Rio de Janeiro;RJ
+SAC0019;REDE MIRANTE S.A.;99.942.792/0001-00;Goiânia;GO
+SAC0020;Casa Boa Vista LTDA;99.720.049/0001-00;Florianópolis;SC
+SAC0021;Grupo Norte Forte LTDA;99.285.514/0001-00;Maringá;PR
+SAC0022;IRMÃOS ALVORADA LTDA;99.643.615/0001-00;Goiânia;GO
+SAC0023;Grupo Imperial LTDA  ;99.070.141/0001-00;Caxias do Sul;RS
+SAC0024;Rede Imperial S.A.;99.157.129/0001-00;São Paulo;São Paulo
+SAC0025;Irmãos Serra Dourada S.A.;99.320.194/0001-00;Uberaba;MG
+SAC0026;Companhia Norte Forte LTDA;99.246.449/0001-00;São Paulo;SP
+SAC0027;Companhia Três Rios S.A.;99.558.420/0001-00;Cascavel;PR
+SAC0028;Rede Águia Real S.A.;99.835.316/0001-00;Campinas;São Paulo
+SAC0029;Casa Nova Era S.A.  ;99.779.731/0001-00;Niterói;RJ
+SAC0030;Casa Jacarandá LTDA;99.215.533/0001-00;São Paulo;São Paulo
+SAC0031;Irmãos Norte Forte LTDA;99.296.265/0001-00;Maringá;PR
+SAC0032;Irmãos Boa Vista LTDA;99.950.249/0001-00;Ribeirão Preto;SP
+SAC0033;Irmãos Aurora LTDA;99.882.815/0001-00;Rio Verde;GO
+SAC0034;Companhia Planalto S.A.;99.743.807/0001-00;Niterói;RJ
+SAC0035;casa delta s.a.;99.920.108/0001-00;Recife;PE
+SAC0036;Grupo Delta LTDA;99.012.397/0001-00;Brasília; DF 
+SAC0037;Rede Vanguarda S.A.;99.590.122/0001-00;Campinas;sp
+SAC0038;Grupo Alvorada LTDA;99.259.675/0001-00;Campinas;SP
+SAC0039;Companhia Cruzeiro LTDA;99.807.814/0001-00;Goiânia;GO
+SAC0040;Grupo Central LTDA;99.356.395/0001-00;Joinville;SC
+SAC0041;Rede Mirante LTDA;99.551.681/0001-00;São Paulo;SP
+SAC0042;Casa Nova Era LTDA;99.415.197/0001-00;Manaus;Amazonas
+SAC0043;Irmãos Brasil Sul S.A.;99.806.128/0001-00;Cuiabá;MT
+SAC0044;Rede Três Rios S.A.;99.276.987/0001-00;Belo Horizonte;MG
+SAC0045;Casa Atlântica S.A.;99.941.698/0001-00;Porto Alegre;RS
+SAC0046;Rede Norte Forte LTDA;99.297.889/0001-00;Curitiba; PR 
+SAC0047;Grupo Colina Verde S.A.;99.311.833/0001-00;Uberaba; MG 
+SAC0048;Irmãos Nova Era LTDA;99.912.514/0001-00;Ribeirão Preto;sp
+SAC0049;Casa Horizonte S.A.;99.145.568/0001-00;São Paulo;São Paulo
+SAC0050;Irmãos Rio Claro LTDA;99.850.418/0001-00;Dourados;MS
+SAC0051;  Rede  Santa Clara S.A.;99.942.003/0001-00;Uberlândia;MG
+SAC0052;Grupo Pioneira LTDA;99.496.088/0001-00;São Paulo;SP
+SAC0053;  Irmãos  Porto Seguro S.A.;99.957.666/0001-00;Sinop;MT
+SAC0054;  Casa  Sol Nascente S.A.;99.359.884/0001-00;Belo Horizonte;MG
+SAC0055;Casa Central LTDA;99.601.441/0001-00;Londrina;PR
+SAC0056;  Companhia  Terra Nova S.A.;99.537.343/0001-00;Porto Alegre;RS
+SAC0057;Grupo Progresso S.A.;99.269.847/0001-00;Fortaleza;ce
+SAC0058;Irmãos Águia Real S.A.;99.655.760/0001-00;Sinop;MT
+SAC0059;Rede Cruzeiro LTDA;99.565.891/0001-00;Curitiba;PR
+SAC0060;Irmãos Terra Nova LTDA;99.050.597/0001-00;Goiânia;GO
+SAC0061;  Grupo  Mirante LTDA;99.454.797/0001-00;Sinop;MT
+SAC0062;IRMÃOS MIRANTE S.A.;99.200.561/0001-00;Uberaba;MG
+SAC0063;Grupo Nova Era LTDA;99.446.577/0001-00;Uberlândia;MG
+SAC0064;Irmãos Três Rios LTDA;99.419.817/0001-00;Uberaba;mg
+SAC0065;Grupo União S.A.;99.749.726/0001-00;Niterói;RJ
+SAC0066;Casa Estrela do Sul LTDA;99.862.735/0001-00;Cuiabá;MT
+SAC0067;Rede Planalto S.A.;99.095.473/0001-00;Campinas;SP
+SAC0068;Companhia Mirante LTDA;99.641.369/0001-00;Cuiabá;MT
+SAC0069;Grupo União LTDA;99.928.861/0001-00;Campinas;SP
+SAC0070;grupo ipê amarelo ltda;99.500.478/0001-00;Vitória;ES
+SAC0071;Companhia Planalto LTDA;99.403.597/0001-00;Florianópolis;SC
+SAC0072;Casa Monte Azul S.A.;99.086.278/0001-00;Palmas;Tocantins
+SAC0073;Grupo Progresso LTDA;99.224.187/0001-00;São Paulo;SP
+SAC0074;Irmãos Cruzeiro S.A.;99.990.001/0001-00;Niterói;RJ
+SAC0075;Grupo Três Rios LTDA;99.922.820/0001-00;Sinop;mt
+SAC0076;Casa Três Rios LTDA;99.986.884/0001-00;Cuiabá;MT
+SAC0077;Grupo Norte Forte S.A.;99.655.756/0001-00;Campinas;SP
+SAC0078;Grupo Cruzeiro S.A.;99.259.765/0001-00;Goiânia;GO
+SAC0079;Grupo Vale Verde LTDA;99.284.741/0001-00;São Paulo;SP
+SAC0080;Rede Pioneira LTDA;99.154.572/0001-00;Belém;Pará
+SAC0081;Casa Colina Verde LTDA;99.295.345/0001-00;Campinas;São Paulo
+SAC0082;Companhia Progresso S.A.;99.611.456/0001-00;Recife;PE
+SAC0083;Companhia Jacarandá S.A.;99.919.203/0001-00;Campinas;SP
+SAC0084;Casa Brasil Sul LTDA  ;99.694.148/0001-00;Rio de Janeiro;RJ
+SAC0085;Casa Planalto LTDA;99.044.120/0001-00;Caxias do Sul;RS
+SAC0086;Companhia Estrela do Sul LTDA;99.565.663/0001-00;Goiânia;go
+SAC0087;Rede Campo Belo S.A.;99.556.539/0001-00;Florianópolis; SC 
+SAC0088;Companhia Três Rios LTDA;99.198.575/0001-00;Brasília;DF
+SAC0089;rede rio claro ltda;99.010.088/0001-00;Belo Horizonte;MG
+SAC0090;IRMÃOS HORIZONTE S.A.;99.241.730/0001-00;Cascavel;PR
+SAC0091;Casa Porto Seguro S.A.;99.784.371/0001-00;Campo Grande;MS
+SAC0092;Rede Terra Nova LTDA;99.159.094/0001-00;Porto Alegre;RS
+SAC0093;Casa Brasil Sul S.A.  ;99.177.396/0001-00;Vitória;ES
+SAC0094;Rede Alvorada LTDA;99.241.714/0001-00;Belo Horizonte;mg
+SAC0095;IRMÃOS JACARANDÁ LTDA;99.288.961/0001-00;Uberlândia;MG
+SAC0096;Rede Estrela do Sul S.A.;99.044.491/0001-00;Cuiabá;MT
+SAC0097;Rede Cruzeiro S.A.;99.962.121/0001-00;São Paulo;SP
+SAC0098;Casa Ipê Amarelo S.A.;99.088.865/0001-00;Curitiba;pr
+SAC0099;Casa Sol Nascente LTDA;99.075.839/0001-00;Porto Alegre;RS
+SAC0100;Irmãos Estrela do Sul S.A.;99.683.549/0001-00;Cuiabá;MT
+SAC0101;Rede Serra Dourada S.A.;99.854.855/0001-00;Cascavel;Paraná
+SAC0102;Grupo Alvorada S.A.  ;99.663.103/0001-00;Salvador;BA
+SAC0103;Grupo Terra Nova LTDA;99.431.550/0001-00;Florianópolis;Santa Catarina
+SAC0104;Companhia Atlântica S.A.;99.779.868/0001-00;Rio de Janeiro;Rio de Janeiro
+SAC0105;Casa Porto Seguro LTDA;99.767.480/0001-00;Fortaleza;CE
+SAC0106;Grupo Rio Claro LTDA;99.659.649/0001-00;Florianópolis;Santa Catarina
+SAC0107;Rede Três Rios LTDA  ;99.630.120/0001-00;Rio Verde;GO
+SAC0108;COMPANHIA CAMPO BELO LTDA;99.484.392/0001-00;Belém;PA
+SAC0109;Companhia Vale Verde LTDA;99.255.829/0001-00;São Paulo;SP
+SAC0110;Grupo Horizonte S.A.;99.319.677/0001-00;São Paulo; SP 
+SAC0111;casa campo belo s.a.;99.838.309/0001-00;Rio Verde;GO
+SAC0112;Rede Colina Verde S.A.;99.026.507/0001-00;Belo Horizonte;MG
+SAC0113;Companhia Progresso LTDA;99.224.853/0001-00;Vitória;ES
+SAC0114;REDE UNIÃO LTDA;99.125.881/0001-00;Caxias do Sul;RS
+SAC0115;Casa Vale Verde LTDA;99.348.596/0001-00;Goiânia;GO
+SAC0116;Companhia Nova Era S.A.;99.587.750/0001-00;Palmas;Tocantins
+SAC0117;Rede Ipê Amarelo LTDA;99.311.300/0001-00;Belo Horizonte;MG
+SAC0118;Grupo Planalto S.A.;99.834.489/0001-00;Rio de Janeiro;RJ
+SAC0119;Companhia Vanguarda S.A.;99.325.389/0001-00;Salvador;BA
+SAC0120;Rede Monte Azul LTDA;99.766.028/0001-00;Uberaba;MG
+SAC0121;Grupo Aurora S.A.;99.805.275/0001-00;Maringá;PR
+SAC0122;casa litoral s.a.;99.995.628/0001-00;Joinville;SC
+SAC0123;Casa Norte Forte S.A.;99.314.639/0001-00;Uberlândia;MG
+SAC0124;Casa Rio Claro LTDA;99.499.712/0001-00;São Paulo;São Paulo
+SAC0125;Companhia Boa Vista LTDA;99.008.163/0001-00;Maringá;PR
+SAC0126;Grupo Brasil Sul LTDA;99.152.403/0001-00;São Paulo;SP
+SAC0127;Companhia Brasil Sul LTDA;99.752.235/0001-00;Dourados;MS
+SAC0128;Rede Jacarandá S.A.;99.327.329/0001-00;Vitória; ES 
+SAC0129;Companhia Horizonte S.A.;99.411.603/0001-00;Goiânia;GO
+SAC0130;  Grupo  Três Rios S.A.;99.764.205/0001-00;Campinas;SP
+SAC0131;IRMÃOS IPÊ AMARELO S.A.;99.564.187/0001-00;Dourados;MS
+SAC0132;Irmãos Colina Verde S.A.;99.254.969/0001-00;Recife;PE
+SAC0133;Irmãos Vale Verde S.A.;99.135.716/0001-00;Campo Grande;MS
+SAC0134;Rede Santa Clara LTDA;99.480.807/0001-00;Maringá;PR
+SAC0135;Rede Central S.A.;99.678.737/0001-00;Ribeirão Preto;SP
+SAC0136;Rede Nova Era LTDA;99.101.751/0001-00;Vitória;ES
+SAC0137;Irmãos Atlântica S.A.;99.595.531/0001-00;São Paulo;SP
+SAC0138;Irmãos Brasil Sul LTDA;99.127.045/0001-00;Rio de Janeiro;RJ
+SAC0139;Casa Vanguarda LTDA;99.051.288/0001-00;São Paulo;SP
+SAC0140;Casa Cruzeiro LTDA;99.765.775/0001-00;Caxias do Sul;RS
+SAC0141;Rede Sol Nascente LTDA;99.995.900/0001-00;Caxias do Sul;RS
+SAC0142;Casa Delta LTDA;99.907.863/0001-00;Caxias do Sul;RS
+SAC0143;IRMÃOS JACARANDÁ S.A.;99.287.686/0001-00;Joinville;SC
+SAC0144;Rede Brasil Sul LTDA;99.675.795/0001-00;Rio Verde;GO
+SAC0145;Companhia Pioneira LTDA;99.987.500/0001-00;Brasília;DF
+SAC0146;Companhia Alvorada S.A.;99.987.986/0001-00;Porto Alegre;Rio Grande do Sul
+SAC0147;Rede Litoral S.A.;99.553.406/0001-00;Rio de Janeiro; RJ 
+SAC0148;Companhia Jacarandá LTDA;99.433.337/0001-00;Ribeirão Preto;SP
+SAC0149;GRUPO ESTRELA DO SUL S.A.;99.030.972/0001-00;Vitória;ES
+SAC0150;GRUPO PIONEIRA S.A.;99.732.429/0001-00;Brasília;DF
+SAC0151;Rede Nova Era S.A.;99.092.664/0001-00;Joinville;SC
+SAC0152;Irmãos Pioneira S.A.;99.237.387/0001-00;Maringá;PR
+SAC0153;Irmãos Pioneira LTDA;99.395.041/0001-00;Belém;Pará
+SAC0154;Companhia Brasil Sul S.A.;99.764.551/0001-00;Dourados;ms
+SAC0155;Grupo Boa Vista S.A.;99.135.577/0001-00;Dourados;MS
+SAC0156;  Irmãos  Central S.A.;99.702.694/0001-00;Cuiabá;MT
+SAC0157;Grupo Santa Clara LTDA;99.321.861/0001-00;São Paulo;SP
+SAC0158;Companhia Cruzeiro S.A.;99.185.873/0001-00;Goiânia;GO
+SAC0159;Companhia Monte Azul LTDA;99.221.090/0001-00;Curitiba;PR
+SAC0160;Rede Rio Claro S.A.;99.435.843/0001-00;Belo Horizonte;mg
+SAC0161;  Grupo  Delta S.A.;99.048.911/0001-00;Fortaleza;CE
+SAC0162;  Rede  Aurora S.A.;99.311.903/0001-00;São Paulo;SP
+SAC0163;irmãos terra nova s.a.;99.455.618/0001-00;Caxias do Sul;RS
+SAC0164;Irmãos Sol Nascente S.A.;99.489.635/0001-00;Campinas;São Paulo
+SAC0165;Grupo Jacarandá S.A.;99.660.767/0001-00;Sinop;MT
+SAC0166;Irmãos Santa Clara S.A.;99.926.705/0001-00;Florianópolis;Santa Catarina
+SAC0167;Companhia Aurora LTDA;99.619.634/0001-00;Caxias do Sul;rs
+SAC0168;Casa União S.A.;99.650.469/0001-00;Niterói;RJ
+SAC0169;Irmãos Águia Real LTDA;99.028.772/0001-00;Florianópolis;SC
+SAC0170;Rede Delta LTDA;99.773.485/0001-00;Porto Alegre;RS
+SAC0171;companhia união ltda;99.164.364/0001-00;Caxias do Sul;RS
+SAC0172;Casa União LTDA;99.838.117/0001-00;São Paulo;SP
+SAC0173;Irmãos Colina Verde LTDA  ;99.211.827/0001-00;Niterói;RJ
+SAC0174;Grupo Atlântica S.A.;99.997.295/0001-00;Vitória;ES
+SAC0175;Irmãos Serra Dourada LTDA;99.360.379/0001-00;Londrina;PR
+SAC0176;Companhia Central S.A.;99.654.789/0001-00;São Paulo;sp
+SAC0177;Irmãos Monte Azul LTDA;99.483.824/0001-00;Rio de Janeiro;RJ
+SAC0178;Irmãos Mirante LTDA;99.990.797/0001-00;Dourados;Mato Grosso do Sul
+SAC0179;Rede Sol Nascente S.A.;99.462.666/0001-00;Florianópolis;SC
+SAC0180;Companhia Serra Dourada S.A.;99.468.285/0001-00;Curitiba;PR
+SAC0181;Casa Terra Nova S.A.;99.492.191/0001-00;Caxias do Sul;Rio Grande do Sul
+SAC0182;Grupo Brasil Sul S.A.;99.629.609/0001-00;Recife;PE
+SAC0183;  Rede  Atlântica S.A.;99.841.785/0001-00;Niterói;RJ
+SAC0184;Companhia Monte Azul S.A.  ;99.576.090/0001-00;Vitória;ES
+SAC0185;irmãos horizonte ltda;99.671.933/0001-00;São Paulo;SP
+SAC0186;Rede Norte Forte S.A.;99.436.733/0001-00;São Paulo;sp
+SAC0187;Casa Progresso LTDA;99.943.327/0001-00;Campo Grande;MS
+SAC0188;Casa Três Rios S.A.;99.421.589/0001-00;Brasília;DF
+SAC0189;Rede Monte Azul S.A.;99.020.048/0001-00;São Paulo;SP
+SAC0190;Casa Pioneira S.A.;99.783.101/0001-00;Niterói;RJ
+SAC0191;Companhia Sol Nascente LTDA;99.225.577/0001-00;Rio Verde;Goiás
+SAC0192;  Companhia  Santa Clara LTDA;99.291.703/0001-00;Rio Verde;GO
+SAC0193;Rede Progresso LTDA;99.961.493/0001-00;Campinas;SP
+SAC0194;Grupo Colina Verde LTDA;99.941.624/0001-00;Brasília;Distrito Federal
+SAC0195;CASA MIRANTE S.A.;99.057.538/0001-00;Rio Verde;GO
+SAC0196;Rede União S.A.;99.096.346/0001-00;São Paulo;SP
+SAC0197;Irmãos Estrela do Sul LTDA;99.721.513/0001-00;Porto Alegre;Rio Grande do Sul
+SAC0198;COMPANHIA SERRA DOURADA LTDA;99.630.025/0001-00;São Paulo;SP
+SAC0199;Irmãos Campo Belo LTDA;99.880.484/0001-00;Ribeirão Preto;SP
+SAC0200;Grupo Planalto LTDA;99.804.214/0001-00;Curitiba;PR
+SAC0201;Companhia Aurora S.A.;99.113.332/0001-00;Brasília;df
+SAC0202;Grupo Rio Claro S.A.;99.964.288/0001-00;Londrina;Paraná
+SAC0203;GRUPO SOL NASCENTE S.A.;99.464.118/0001-00;Campinas;SP
+SAC0204;Irmãos Progresso LTDA;99.402.403/0001-00;Palmas;to
+SAC0205;Companhia Mirante S.A.  ;99.591.893/0001-00;Sinop;MT
+SAC0206;Rede Vanguarda LTDA;99.375.416/0001-00;Caxias do Sul;RS
+SAC0207;Companhia Delta LTDA;99.486.398/0001-00;Florianópolis;SC
+SAC0208;Irmãos União S.A.;99.249.534/0001-00;Cascavel;Paraná
+SAC0209;  Companhia  Delta S.A.;99.035.031/0001-00;Porto Alegre;RS
+SAC0210;Casa Serra Dourada LTDA;99.758.991/0001-00;Londrina;PR
+SAC0211;Casa Horizonte LTDA;99.600.371/0001-00;Uberlândia;Minas Gerais
+SAC0212;Irmãos Boa Vista S.A.;99.405.793/0001-00;Joinville;SC
+SAC0213;Rede Águia Real LTDA;99.614.714/0001-00;Londrina; PR 
+SAC0214;Irmãos Vale Verde LTDA;99.819.598/0001-00;Dourados;MS
+SAC0215;Companhia Ipê Amarelo S.A.;99.576.949/0001-00;Belém;PA
+SAC0216;CASA SANTA CLARA LTDA;99.737.800/0001-00;Maringá;PR
+SAC0217;Grupo Serra Dourada S.A.;99.924.151/0001-00;Belo Horizonte;MG
+SAC0218;Companhia Estrela do Sul S.A.;99.014.284/0001-00;Fortaleza;Ceará
+SAC0219;  Companhia  Imperial LTDA;99.834.143/0001-00;Rio de Janeiro;RJ
+SAC0220;Grupo Cruzeiro LTDA;99.496.027/0001-00;Palmas; TO 
+SAC0221;Rede Jacarandá LTDA;99.820.089/0001-00;Campinas;SP
+SAC0222;Companhia União S.A.;99.901.923/0001-00;Florianópolis;Santa Catarina
+SAC0223;Companhia Águia Real S.A.;99.939.619/0001-00;Dourados;MS
+SAC0224;Irmãos Santa Clara LTDA;99.744.483/0001-00;Goiânia;GO
+SAC0225;rede delta s.a.;99.370.577/0001-00;São Paulo;SP
+SAC0226;Irmãos Três Rios S.A.;99.698.902/0001-00;Belo Horizonte;MG
+SAC0227;Casa Imperial LTDA;99.131.042/0001-00;Fortaleza;CE
+SAC0228;Casa Planalto S.A.;99.614.827/0001-00;Vitória;ES
+SAC0229;Companhia Ipê Amarelo LTDA;99.594.290/0001-00;Belo Horizonte;Minas Gerais
+SAC0230;Companhia Rio Claro S.A.  ;99.907.522/0001-00;Caxias do Sul;RS
+SAC0231;Casa Litoral LTDA;99.004.482/0001-00;Belém;PA
+SAC0232;Irmãos Progresso S.A.;99.683.507/0001-00;Florianópolis;sc
+SAC0233;Companhia Pioneira S.A.  ;99.921.323/0001-00;Ribeirão Preto;SP
+SAC0234;Casa Monte Azul LTDA;99.744.275/0001-00;São Paulo;São Paulo
+SAC0235;CASA PIONEIRA LTDA;99.482.233/0001-00;Florianópolis;SC
+SAC0236;casa aurora s.a.;99.310.473/0001-00;Londrina;PR
+SAC0237;Irmãos Delta LTDA;99.209.346/0001-00;Cuiabá;Mato Grosso
+SAC0238;Casa Alvorada LTDA;99.464.889/0001-00;Palmas; TO 
+SAC0239;COMPANHIA CAMPO BELO S.A.;99.470.544/0001-00;São Paulo;SP
+SAC0240;Companhia Litoral LTDA;99.721.708/0001-00;Campinas;sp
+SAC0241;Companhia Sol Nascente S.A.;99.694.395/0001-00;Rio de Janeiro;RJ
+SAC0242;Grupo Santa Clara S.A.;99.697.408/0001-00;São Paulo;SP
+SAC0243;Rede Estrela do Sul LTDA;99.049.462/0001-00;Londrina;Paraná
+SAC0244;CASA CAMPO BELO LTDA;99.778.826/0001-00;Porto Alegre;RS
+SAC0245;  Irmãos  Campo Belo S.A.;99.371.321/0001-00;Caxias do Sul;RS
+SAC0246;Grupo Sol Nascente LTDA;99.012.114/0001-00;Joinville;SC
+SAC0247;Companhia Boa Vista S.A.;99.295.862/0001-00;Sinop;MT
+SAC0248;Companhia Águia Real LTDA;99.301.764/0001-00;São Paulo;sp
+SAC0249;Companhia Horizonte LTDA;99.970.817/0001-00;Belo Horizonte;MG
+SAC0250;Companhia Rio Claro LTDA;99.879.972/0001-00;Caxias do Sul;rs
+SAC0251;Casa Cruzeiro S.A.;99.707.891/0001-00;Fortaleza;CE
+SAC0252;Rede Litoral LTDA;99.420.546/0001-00;Belém;PA
+SAC0253;Companhia Porto Seguro LTDA;99.323.262/0001-00;Cuiabá;MT
+SAC0254;IRMÃOS ALVORADA S.A.;99.235.644/0001-00;Goiânia;GO
+SAC0255;Grupo Litoral S.A.  ;99.714.140/0001-00;Belo Horizonte;MG
+SAC0256;GRUPO PORTO SEGURO LTDA;99.895.112/0001-00;Porto Alegre;RS
+SAC0257;Rede Vale Verde S.A.;99.901.587/0001-00;São Paulo;São Paulo
+SAC0258;irmãos planalto ltda;99.974.473/0001-00;Belo Horizonte;MG
+SAC0259;Casa Boa Vista S.A.;99.178.639/0001-00;Curitiba; PR 
+SAC0260;casa santa clara s.a.;99.466.912/0001-00;Curitiba;PR
+SAC0261;Irmãos Nova Era S.A.;99.656.607/0001-00;Vitória;ES
+SAC0262;Irmãos Ipê Amarelo LTDA;99.597.104/0001-00;Rio de Janeiro; RJ 
+SAC0263;Companhia Santa Clara S.A.;99.064.375/0001-00;São Paulo;SP
+SAC0264;Irmãos Aurora S.A.;99.636.342/0001-00;Cascavel;PR
+SAC0265;Rede Porto Seguro LTDA;99.548.398/0001-00;Cuiabá;Mato Grosso
+SAC0266;Rede Boa Vista LTDA  ;99.279.091/0001-00;Uberaba;MG
+SAC0267;Casa Colina Verde S.A.;99.935.682/0001-00;Curitiba;Paraná
+SAC0268;Rede Horizonte S.A.  ;99.051.556/0001-00;Uberlândia;MG
+SAC0269;Companhia Central LTDA;99.743.514/0001-00;Cascavel;PR
+SAC0270;Grupo Monte Azul LTDA  ;99.021.795/0001-00;Florianópolis;SC
+SAC0271;Rede Pioneira S.A.;99.826.000/0001-00;Niterói;RJ
+SAC0272;  Grupo  Aurora LTDA;99.664.304/0001-00;Florianópolis;SC
+SAC0273;Irmãos Litoral LTDA;99.515.935/0001-00;São Paulo;SP
+SAC0274;Companhia Norte Forte S.A.;99.418.594/0001-00;Ribeirão Preto; SP 
+SAC0275;Companhia Alvorada LTDA;99.719.291/0001-00;Manaus;AM
+SAC0276;Grupo Águia Real LTDA;99.453.991/0001-00;Belo Horizonte;MG
+SAC0277;casa alvorada s.a.;99.327.459/0001-00;Ribeirão Preto;SP
+SAC0278;Companhia Litoral S.A.  ;99.906.695/0001-00;Londrina;PR
+SAC0279;Irmãos União LTDA;99.048.926/0001-00;Dourados;MS
+SAC0280;Grupo Horizonte LTDA;99.224.645/0001-00;Campinas;SP
+SAC0281;Rede Imperial LTDA;99.142.343/0001-00;São Paulo;SP
+SAC0282;Grupo Vanguarda LTDA;99.927.756/0001-00;Cuiabá;MT
+SAC0283;  Casa  Estrela do Sul S.A.;99.904.185/0001-00;São Paulo;SP
+SAC0284;Rede Alvorada S.A.;99.240.120/0001-00;Belém;PA
+SAC0285;Casa Mirante LTDA;99.200.540/0001-00;Belo Horizonte;Minas Gerais
+SAC0286;irmãos vanguarda ltda;99.278.141/0001-00;Belo Horizonte;MG
+SAC0287;Rede Planalto LTDA;99.631.805/0001-00;Joinville;SC
+SAC0288;rede horizonte ltda;99.132.803/0001-00;Curitiba;PR
+SAC0289;Grupo Terra Nova S.A.;99.275.939/0001-00;Curitiba;Paraná
+SAC0290;Grupo Campo Belo S.A.;99.748.141/0001-00;Dourados;Mato Grosso do Sul
+SAC0291;Irmãos Vanguarda S.A.;99.726.106/0001-00;São Paulo;São Paulo
+SAC0292;Casa Atlântica LTDA;99.464.429/0001-00;São Paulo;SP
+SAC0293;Rede Colina Verde LTDA;99.737.504/0001-00;Florianópolis;Santa Catarina
+SAC0294;Grupo Estrela do Sul LTDA;99.005.522/0001-00;Campo Grande;MS
+SAC0295;Grupo Imperial S.A.;99.128.212/0001-00;Recife;PE
+SAC0296;Casa Norte Forte LTDA;99.458.824/0001-00;Ribeirão Preto;SP
+SAC0297;Companhia Atlântica LTDA;99.199.730/0001-00;Belo Horizonte;MG
+SAC0298;Irmãos Norte Forte S.A.;99.001.770/0001-00;Uberlândia;MG
+SAC0299;Rede Progresso S.A.;99.608.097/0001-00;Goiânia;Goiás
+SAC0300;Casa Vale Verde S.A.;99.157.920/0001-00;São Paulo;SP

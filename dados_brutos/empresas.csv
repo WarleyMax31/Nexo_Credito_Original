@@ -1,0 +1,551 @@
+﻿empresa_id;razao_social;nome_fantasia;cnpj_ficticio;setor_economico;porte_empresa;cidade;estado;data_abertura;faturamento_anual;quantidade_funcionarios;situacao_cadastral;data_cadastro
+EMP0001;Têxtil Mirante S.A.;Mirante;99.500.790/0001-00;Indústria;Média;Brasília;DF;2004-02-28;26613032.68;143;Ativa;2023-01-03
+EMP0002;Lojas Rio Claro & Filhos LTDA;Rio Claro & Filhos;99.477.216/0001-00;Comércio e Varejo;Pequena;Recife;PE;2002-03-13;6030231.87;14;Ativa;2023-01-06
+EMP0003;Magazine Monte Azul LTDA;Monte Azul;99.217.256/0001-00;Comércio e Varejo;Pequena;São Paulo;SP;2011-11-29;;27;Ativa;2023-01-14
+EMP0004;Suprimentos Três Rios LTDA;Três Rios;99.821.430/0001-00;Distribuição de Produtos;Pequena;Brasília;DF;2007-10-08;R$ 15.233.717,97;37;Ativa;15/01/2023
+EMP0005;Magazine Progresso LTDA;Progresso;99.533.781/0001-00;Comércio e Varejo;Pequena;Vitória;ES;2018-09-03;7385329.79;28;Ativa;2023-01-16
+EMP0006;Suprimentos Alvorada Participações LTDA;Alvorada Participações;99.022.035/0001-00;Distribuição de Produtos;Média;Porto Alegre;RS;2014-09-27;33.051.440,97;113;Ativa;2023-01-16
+EMP0007;Abastecedora Nova Era Participações S.A.;Nova Era Participações;99.932.502/0001-00;Distribuição de Produtos;Micro;Vitória;ES;1996-01-08;1579814.61;8;Ativa;2023-01-17
+EMP0008;Engenharia Central Participações LTDA;Central Participações;99.910.031/0001-00;Construção Civil;Micro;;SP;1997-07-25;1911740.43;10;Ativa;2023-01-20
+EMP0009;Logística Serra Dourada LTDA;Serra Dourada;99.262.883/0001-00;Transportes e Logística;Média;Vitória;ES;2010-09-05;R$ 18.815.912,97;79;Ativa;2023-01-24
+EMP0010;Atacado Central Participações LTDA;Central Participações;99.398.464/0001-00;Comércio e Varejo;Micro;Joinville;SC;2021-06-11;787192.39;4;Ativa;2023-01-24
+EMP0011;Grãos Águia Real Participações LTDA;Águia Real Participações;99.119.252/0001-00;Agronegócio;Pequena;Cascavel;PR;1998-06-22;4486500.86;13;Ativa;2023-01-25
+EMP0012;Armazéns Rio Claro Premium S.A.;Rio Claro Premium;99.795.018/0001-00;Transportes e Logística;Média;;SP;2002-07-23;53118422.58;229;Ativa;2023-01-26
+EMP0013;Construtora Progresso Participações LTDA;Progresso Participações;99.339.522/0001-00;Construção Civil;Média;Uberlândia;MG;2019-07-25;68257947.33;204;Ativa;2023-01-27
+EMP0014;Químicos Pioneira LTDA;Pioneira;99.043.261/0001-00;Indústria;Micro;Curitiba;PR;2006-04-10;844372.77;3;Ativa;2023-01-29
+EMP0015;Distribuidora Três Rios Premium LTDA;Três Rios Premium;99.477.221/0001-00;Distribuição de Produtos;Micro;São Paulo;SP;2006-01-08;1174176.17;3;Ativa;2023-01-30
+EMP0016;Transportes Planalto LTDA;Planalto;99.406.723/0001-00;Transportes e Logística;Pequena;Sinop;MT;2001-08-18;4398320.08;18;Ativa;2023-01-31
+EMP0017;Fretes Águia Real & Filhos LTDA;Águia Real & Filhos;99.972.160/0001-00;Transportes e Logística;Pequena;São Paulo;sp;2010-01-21;3905845.15;9;Ativa;2023-02-02
+EMP0018;Terraplenagem Porto Seguro LTDA;Porto Seguro;99.218.883/0001-00;Construção Civil;Pequena;Fortaleza;CE;2007-10-11;7746305.80;24;Ativa;2023-02-04
+EMP0019;Engenharia de Manutenção Boa Vista & Filhos LTDA;Boa Vista & Filhos;99.565.148/0001-00;prestação de serviços;Pequena;Joinville;SC;2005-10-05;5023968.92;26;Ativa;2023-02-04
+EMP0020;Abastecedora Jacarandá S.A.;Jacarandá;99.129.661/0001-00;Distribuição de Produtos;Pequena;Rio de Janeiro;RJ;2014-11-25;2681604.68;14;Baixada;2023-02-05
+EMP0021;Soluções Estrela do Sul LTDA;Estrela do Sul;99.777.531/0001-00;Prestação de Serviços;Média;Palmas;TO;1995-05-06;70542017.22;308;Ativa;2023-02-06
+EMP0022;Grãos Terra Nova LTDA;Terra Nova;99.881.092/0001-00;Agronegócio;Micro;Brasília;DF;2006-12-09;2289057.72;10;Ativa;2023-02-06
+EMP0023;Soluções Sol Nascente S.A.;Sol Nascente;99.024.219/0001-00;Prestação de Serviços;Pequena;Belo Horizonte;MG;2019-05-02;9991700.85;29;Ativa;2023-02-07
+EMP0024;Facilities Norte Forte LTDA;Norte Forte;99.007.536/0001-00;Prestação de Serviços;Pequena;Florianópolis;SC;2001-08-15;15280271.38;46;Ativa;2023-02-07
+EMP0025;Cooperativa Agrícola Delta S.A.;Delta;99.921.122/0001-00;Agronegócio;Micro;Niterói;Rio de Janeiro;14/05/2007;1389364.90;3;Ativa;07-02-23
+EMP0026;Comercial Serra Dourada Express S.A.;Serra Dourada Express;99.807.890/0001-00;Comércio e Varejo;Micro;São Paulo;SP;2008-06-30;664313.16;3;Ativa;2023-02-08
+EMP0027;Supermercados Vale Verde Participações LTDA;Vale Verde Participações;99.327.971/0001-00;Comércio e Varejo;Pequena;Goiânia;GO;1998-12-27;6880439.72;22;Ativa;2023-02-10
+EMP0028;Tecnologia Rio Claro LTDA;Rio Claro;99.120.132/0001-00;Prestação de Serviços;Pequena;Londrina;PR;2004-01-01;7704729.40;24;Ativa;2023-02-11
+EMP0029;Importadora Boa Vista S.A.;Boa Vista;99.562.277/0001-00;Distribuição de Produtos;Pequena;Maringá;PR;1999-07-12;7050782.73;15;Ativa;13/02/2023
+EMP0030;Componentes Boa Vista LTDA;Boa Vista;99.563.979/0001-00;Indústria;Micro;Niterói;RJ;2022-01-20;1.311.970,60;8;Ativa;2023-02-16
+EMP0031;Armazéns Porto Seguro S.A.;Porto Seguro;99.437.728/0001-00;Transportes e Logística;Pequena;São Paulo;SP;2022-02-03;6060286.49;19;Ativa;2023-02-19
+EMP0032;Construtora Pioneira LTDA;Pioneira;99.386.029/0001-00;Construção Civil;Pequena;Rio Verde;GO;1995-01-25;13477585.96;46;Ativa;2023-02-22
+EMP0033;Embalagens Estrela do Sul LTDA;Estrela do Sul;99.005.258/0001-00;Indústria;Média;Cascavel;PR;1995-10-05;33786702.89;130;Ativa;2023-02-23
+EMP0034;Varejo Mirante Premium LTDA;Mirante Premium;99.885.308/0001-00;Comércio e Varejo;Pequena;Porto Alegre;RS;2020-01-26;6839444.41;21;Ativa;2023-02-25
+EMP0035;Cargas Atlântica Global LTDA;Atlântica Global;99.222.418/0001-00;Transportes e Logística;Pequena;Goiânia;GO;2009-04-25;9553995.47;22;Ativa;2023-02-26
+EMP0036;Pré-Moldados Delta S.A.;Delta;99.837.803/0001-00;Construção Civil;Pequena;Curitiba;PR;2022-11-16;10174197.26;46;Baixada;2023-02-26
+EMP0037;Empreendimentos Nova Era Premium LTDA;Nova Era Premium;99.037.222/0001-00;Construção Civil;Pequena;Curitiba;PR;2004-03-20;5439115.19;17;Ativa;2023-02-26
+EMP0038;Têxtil Águia Real Industrial LTDA;Águia Real Industrial;99.606.613/0001-00;Indústria;Pequena;Brasília;DF;2008-09-28;5318250.87;13;Ativa;2023-02-26
+EMP0039;Sementes Ipê Amarelo Premium S.A.;Ipê Amarelo Premium;99.395.580/0001-00;Agronegócio;Pequena;Rio de Janeiro; RJ ;2011-08-31;11956039.94;29;Ativa;2023-02-27
+EMP0040;Comercial Nova Era do Brasil LTDA;Nova Era do Brasil;99.664.058/0001-00;Comércio e Varejo;Média;;CE;2006-12-02;31798401.63;171;Ativa;2023-03-01
+EMP0041;Magazine Litoral LTDA;  Litoral;99.106.610/0001-00;Comércio e Varejo;Pequena;Rio de Janeiro;RJ;2013-04-29;4266003.74;13;Ativa;2023-03-02
+EMP0042;  Abastecedora  Jacarandá LTDA;Jacarandá;99.487.280/0001-00;Distribuição de Produtos;Pequena;Curitiba;PR;2011-10-08;15921989.78;53;Suspensa;2023-03-03
+EMP0043;Sementes Ipê Amarelo S.A.;Ipê Amarelo;99.374.667/0001-00;Agronegócio;Pequena;Rio de Janeiro;RJ;2018-12-26;6718672.50;19;Ativa;2023-03-03
+EMP0044;Suprimentos Brasil Sul do Brasil LTDA;Brasil Sul do Brasil;99.663.065/0001-00;Distribuição de Produtos;Pequena;Florianópolis;SC;2016-08-29;2970120.28;10;Ativa;2023-03-06
+EMP0045;Atacado Terra Nova LTDA;Terra Nova;99.179.123/0001-00;Comércio e Varejo;Média;Manaus;AM;2019-11-23;28689668.45;70;Ativa;2023-03-07
+EMP0046;Embalagens Cruzeiro LTDA;Cruzeiro;99.163.765/0001-00;Indústria;Pequena;Cascavel;PR;2016-11-22;11104765.02;24;Ativa;2023-03-10
+EMP0047;Sementes Central LTDA;Central;99.428.187/0001-00;Agronegócio;Média;Dourados;MS;2012-10-13;41841424.15;264;Ativa;2023-03-11
+EMP0048;Químicos Três Rios LTDA;Três Rios;99.323.327/0001-00;Indústria;Pequena;Belo Horizonte;MG;2014-05-16;6837417.73;35;Ativa;2023-03-15
+EMP0049;Plásticos Norte Forte Regional LTDA;Norte Forte Regional;99.240.455/0001-00;Indústria;Média;Rio Verde;GO;2002-11-29;20900062.37;104;Ativa;2023-03-15
+EMP0050;Fretes Delta LTDA;Delta;99.728.605/0001-00;Transportes e Logística;Pequena;Florianópolis;SC;2013-04-28;8064835.66;25;Ativa;2023-03-17
+EMP0051;terraplenagem progresso ltda;Progresso;99.085.945/0001-00;Construção Civil;Média;Goiânia;GO;2017-09-29;R$ 19.407.364,91;47;Ativa;2023-03-18
+EMP0052;Embalagens Atlântica Regional LTDA;Atlântica Regional;99.325.984/0001-00;Indústria;Pequena;Cuiabá;MT;1995-02-07;3.803.517,51;8;Ativa;2023-03-23
+EMP0053;Engenharia de Manutenção Três Rios Participações S.A.;Três Rios Participações;99.436.894/0001-00;Prestação de Serviços;Micro;Maringá;PR;2018-03-07;600000.00;3;Ativa;2023-03-23
+EMP0054;Representações União & Filhos LTDA;União & Filhos;99.146.740/0001-00;Distribuição de Produtos;Pequena;Londrina;PR;12/06/1995;12095991.66;45;Ativa;2023-03-24
+EMP0055;Fretes Porto Seguro do Brasil LTDA;Porto Seguro do Brasil;99.322.562/0001-00;Transportes e Logística  ;Pequena;;SP;2001-11-16;4325758.85;11;Ativa;2023-03-25
+EMP0056;  Têxtil  Colina Verde S.A.;Colina Verde;99.384.175/0001-00;Indústria;Pequena;Uberlândia;MG;2005-05-17;12223938.21;67;Ativa;2023-03-25
+EMP0057;Rodoviária Imperial LTDA  ;Imperial;99.251.268/0001-00;Transportes e Logística;Pequena;Curitiba;PR;1995-06-30;4370034.02;19;Ativa;2023-03-25
+EMP0058;Soluções Horizonte S.A.;Horizonte;99.175.588/0001-00;Prestação de Serviços;Média;São Paulo; SP ;1998-07-27;32259094.66;80;Ativa;2023-03-26
+EMP0059;Empreendimentos Ipê Amarelo Industrial LTDA;Ipê Amarelo Industrial;99.084.596/0001-00;Construção Civil;Micro  ;Campo Grande;MS;1995-08-16;1588803.56;6;Ativa;2023-03-27
+EMP0060;Lojas União Regional LTDA;União Regional;99.965.969/0001-00;Comércio e Varejo;Micro;Cuiabá;MT;2022-05-31;1896406.15;7;ativa;2023-03-29
+EMP0061;Embalagens Norte Forte LTDA;Norte Forte;99.225.216/0001-00;Indústria;Pequena;Ribeirão Preto;SP;2014-04-16;11155157.59;44;Suspensa;2023-03-31
+EMP0062;Lojas União Global LTDA;União Global;99.380.543/0001-00;Comércio e Varejo;Pequena;Londrina;PR;2021-02-21;4038304.85;9;Ativa;2023-03-31
+EMP0063;Magazine Estrela do Sul S.A.;Estrela do Sul;99.392.420/0001-00;comércio e varejo;Pequena;Londrina;PR;2014-09-09;12734692.52;38;Ativa;2023-04-01
+EMP0064;Atacado Alvorada Participações S.A.;Alvorada Participações;99.904.894/0001-00;Comércio e Varejo;Pequena;São Paulo;São Paulo;2018-07-02;10972921.16;61;Ativa;2023-04-02
+EMP0065;Importadora Vale Verde LTDA  ;Vale Verde;99.831.031/0001-00;Distribuição de Produtos;Pequena;Belo Horizonte;MG;2019-09-10;4270220.77;14;Suspensa;2023-04-02
+EMP0066;Importadora Porto Seguro Express LTDA;Porto Seguro Express;99.809.650/0001-00;Distribuição de Produtos;Micro;Porto Alegre;RS;2011-10-04;;3;Ativa;2023-04-03
+EMP0067;Atacado União LTDA;União;99.677.716/0001-00;Comércio e Varejo;Micro;Cascavel;Paraná;2016-05-16;2328463.83;5;Ativa;2023-04-04
+EMP0068;Tecnologia Sol Nascente LTDA;Sol Nascente;99.654.151/0001-00;Prestação de Serviços;Média;Goiânia;GO;2003-10-18;24230533.99;136;Ativa;2023-04-09
+EMP0069;Logística Planalto Regional LTDA;Planalto Regional;99.985.166/0001-00;Transportes e Logística;Pequena;Uberlândia;MG;2002-10-07;2425560.89;7;Ativa;2023-04-09
+EMP0070;Consultoria Estrela do Sul LTDA;Estrela do Sul;99.636.726/0001-00;Prestação de Serviços;Pequena;Caxias do Sul;RS;1999-09-29;12792203.42;35;Baixada;2023-04-10
+EMP0071;Sementes Terra Nova Premium S.A.;Terra Nova Premium;99.594.256/0001-00;Agronegócio;Pequena;Ribeirão Preto;SP;2007-04-20;8071463.81;32;Ativa;2023-04-12
+EMP0072;Varejo Progresso Global LTDA;Progresso Global;99.732.337/0001-00;Comércio e Varejo;Pequena;Rio de Janeiro;RJ;2005-05-21;2658331.64;11;Ativa;2023-04-12
+EMP0073;Metalúrgica Águia Real Global S.A.;Águia Real Global;99.127.088/0001-00;Indústria;Pequena;São Paulo;SP;2015-02-11;3891725.68;10;Ativa;2023-04-16
+EMP0074;Fazendas Mirante S.A.;Mirante;99.281.953/0001-00;Agronegócio;Micro;Curitiba;PR;2006-05-21;2082317.59;7;Ativa;2023-04-18
+EMP0075;Químicos Brasil Sul LTDA;Brasil Sul;99.193.379/0001-00;Indústria;Pequena;Dourados;MS;2020-06-13;12100673.81;28;Ativa;2023-04-18
+EMP0076;Cargas Águia Real & Filhos LTDA;Águia Real & Filhos;99.325.744/0001-00;Transportes e Logística;Micro;Porto Alegre;RS;1996-09-04;1446404.10;3;Ativa;2023-04-18
+EMP0077;Suprimentos Pioneira Industrial LTDA;Pioneira Industrial;99.132.578/0001-00;  Distribuição  de Produtos;Média;Brasília;DF;2012-08-19;19168820.90;75;Ativa;2023-04-20
+EMP0078;Engenharia de Manutenção Litoral S.A.;Litoral;99.245.837/0001-00;Prestação de Serviços;Pequena;Dourados;MS;2021-05-18;2725618.41;6;Ativa;21/04/2023
+EMP0079;Terraplenagem União Regional S.A.;União Regional;99.199.875/0001-00;Construção Civil;Micro;Manaus; AM ;2004-10-11;1137135.80;4;Suspensa;2023-04-25
+EMP0080;Transportes Atlântica & Filhos LTDA;Atlântica & Filhos;99.317.111/0001-00;Transportes e Logística;Pequena;Uberlândia;MG;2019-09-29;14701301.73;46;Ativa;2023-04-26
+EMP0081;Agroindustrial Santa Clara LTDA;Santa Clara;99.725.438/0001-00;Agronegócio;Pequena;Curitiba;PR;2022-05-24;;45;Ativa;2023-04-26
+EMP0082;Transportes Progresso S.A.;Progresso;99.434.055/0001-00;Transportes e Logística;Micro;Campo Grande;MS;2003-11-02;2265119.78;7;Ativa;2023-04-27
+EMP0083;Importadora Imperial S.A.;Imperial;99.660.482/0001-00;Distribuição de Produtos;Média-Grande;Sinop;MT;2021-02-14;139250063.23;385;Ativa;2023-04-27
+EMP0084;consultoria porto seguro ltda;Porto Seguro;99.039.394/0001-00;Prestação de Serviços  ;Média;Ribeirão Preto;SP;2016-05-22;R$ 18.123.148,63;62;Ativa;2023-04-27
+EMP0085;Suprimentos Mirante S.A.;Mirante;99.397.122/0001-00;Distribuição de Produtos;Pequena;São Paulo;SP;2002-11-20;2975696.98;8;Ativa;2023-04-27
+EMP0086;Soluções Mirante & Filhos S.A.;Mirante & Filhos;99.513.495/0001-00;Prestação de Serviços;Pequena;Cascavel;PR;2012-10-11;6092896.95;17;Suspensa;2023-04-28
+EMP0087;Engenharia Alvorada S.A.;Alvorada;99.983.483/0001-00;Construção Civil;Pequena;Campinas;SP;2002-01-05;;18;Suspensa;2023-04-29
+EMP0088;Rodoviária Colina Verde Participações S.A.;Colina Verde Participações;99.751.093/0001-00;Transportes e Logística;Média;Goiânia;Goiás;2004-02-28;20727514.90;49;Ativa;2023-04-29
+EMP0089;Facilities Terra Nova S.A.;Terra Nova;99.260.007/0001-00;Prestação de Serviços;Pequena;Porto Alegre;RS;1995-10-27;11037733.14;25;Ativa;2023-04-29
+EMP0090;Empreendimentos Águia Real Express LTDA;Águia Real Express;99.125.012/0001-00;Construção Civil;Pequena;Caxias do Sul;RS;2009-12-18;4927658.70;28;Ativa;2023-05-02
+EMP0091;Logística Campo Belo do Brasil LTDA;Campo Belo do Brasil;99.266.607/0001-00;Transportes e Logística;Pequena;Salvador;BA;20/07/1995;3455121.46;7;Ativa;03/05/2023
+EMP0092;Suprimentos Alvorada LTDA;Alvorada;99.493.101/0001-00;Distribuição de Produtos;Pequena;Goiânia;Goiás;2007-06-19;5619280.64;16;Ativa;2023-05-06
+EMP0093;Lojas Sol Nascente LTDA;Sol Nascente;99.531.425/0001-00;Comércio e Varejo;Média;Recife;PE;2017-04-27;21703286.34;57;Ativa;2023-05-08
+EMP0094;Cargas Três Rios LTDA;Três Rios;99.510.001/0001-00;Transportes e Logística;Pequena;Joinville;SC;29-06-14;9398192.66;24;Ativa;2023-05-09
+EMP0095;Lojas Sol Nascente Regional S.A.;Sol Nascente Regional;99.658.356/0001-00;Comércio e Varejo;Micro;Maringá;PR;2015-09-19;600000.00;3;Ativa;2023-05-09
+EMP0096;Lojas Planalto LTDA;Planalto;99.048.970/0001-00;Comércio e Varejo;Pequena;Florianópolis;SC;2016-08-01;6564413.31;21;Ativa;2023-05-11
+EMP0097;Químicos Mirante LTDA  ;Mirante;99.638.083/0001-00;Indústria;Micro;Ribeirão Preto;SP;2012-05-18;1987216.58;4;Ativa;2023-05-16
+EMP0098;Armazéns Serra Dourada Participações S.A.;Serra Dourada Participações;99.025.426/0001-00;Transportes e Logística;Pequena;Joinville;SC;2004-08-15;8293127.31;32;Ativa;2023-05-17
+EMP0099;Varejo Progresso LTDA;Progresso;99.845.133/0001-00;Comércio e Varejo;Pequena;;CE;2009-12-18;10242693.85;65;Ativa;19/05/2023
+EMP0100;Abastecedora Alvorada S.A.;Alvorada;99.827.780/0001-00;Distribuição de Produtos;Micro;Uberaba;mg;2005-10-04;1194232.20;3;Ativa;2023-05-19
+EMP0101;Sementes Três Rios Regional LTDA;Três Rios Regional;99.268.500/0001-00;Agronegócio;Pequena;Niterói;RJ;2006-10-22;11838578.60;41;Ativa;2023-05-20
+EMP0102;Agroindustrial Santa Clara & Filhos LTDA;Santa Clara & Filhos;99.187.154/0001-00;Agronegócio;Pequena;Campinas;SP;1997-10-31;R$ 5.863.552,95;14;Ativa;2023-05-23
+EMP0103;Lojas Vanguarda S.A.;Vanguarda;99.049.436/0001-00;Comércio e Varejo;Micro;Curitiba;PR;2013-03-02;1803377.27;6;Suspensa;25/05/2023
+EMP0104;Comércio Atacadista Rio Claro Regional S.A.;Rio Claro Regional;99.421.795/0001-00;Distribuição de Produtos;Pequena;Niterói;RJ;2011-10-08;;21;Ativa;2023-05-31
+EMP0105;Rodoviária Norte Forte Express LTDA;Norte Forte Express;99.560.504/0001-00;Transportes e Logística;Micro;Porto Alegre;RS;2012-12-10;1626531.41;6;Ativa;2023-06-03
+EMP0106;Grãos União LTDA;União;99.889.188/0001-00;Agronegócio;Média;Uberlândia;MG;29/06/2016;21276178.37;63;Ativa;2023-06-03
+EMP0107;Terraplenagem Litoral LTDA;Litoral;99.947.170/0001-00;Construção Civil;MICRO;Curitiba;PR;1997-05-28;1238350.27;3;Ativa;2023-06-04
+EMP0108;Têxtil Horizonte do Brasil LTDA;Horizonte do Brasil;99.258.513/0001-00;Indústria;Média;Uberlândia;mg;2014-04-20;48271227.67;136;Ativa;2023-06-05
+EMP0109;Rodoviária Litoral Premium LTDA;Litoral Premium;99.700.528/0001-00;Transportes e Logística;Pequena;Niterói;RJ;2016-01-23;9993243.29;26;Ativa;2023-06-07
+EMP0110;Agroindustrial Três Rios LTDA;Três Rios;99.041.253/0001-00;Agronegócio;Pequena;Curitiba;PR;2013-10-23;12983877.29;32;Ativa;2023-06-07
+EMP0111;Agropecuária Ipê Amarelo LTDA;Ipê Amarelo;99.783.083/0001-00;Agronegócio;Média;Brasília;DF;2015-12-20;;180;Ativa;2023-06-08
+EMP0112;Suprimentos Porto Seguro Regional LTDA;Porto Seguro Regional;99.202.672/0001-00;Distribuição de Produtos;Micro;Campo Grande;MS;1997-01-19;1860132.67;4;Ativa;2023-06-09
+EMP0113;Metalúrgica Rio Claro S.A.;Rio Claro;99.026.698/0001-00;Indústria;Média;;PA;2017-09-12;27423382.75;93;Ativa;2023-06-14
+EMP0114;Componentes Horizonte LTDA;Horizonte;99.076.281/0001-00;Indústria;Pequena;Rio Verde;GO;2001-12-18;4.485.878,62;13;Ativa;2023-06-15
+EMP0115;Embalagens Progresso S.A.;Progresso;99.527.688/0001-00;Indústria;Micro;São Paulo;SP;2018-06-28;1632607.00;4;Suspensa;2023-06-21
+EMP0116;Engenharia de Manutenção Monte Azul S.A.;Monte Azul;99.263.787/0001-00;Prestação de Serviços;Micro;Cascavel;PR;2010-02-08;600000.00;3;Ativa;2023-06-23
+EMP0117;Facilities Santa Clara Premium S.A.;Santa Clara Premium;99.727.089/0001-00;Prestação de Serviços;Média;Maringá;PR;1995-08-26;57094865.90;135;Ativa;2023-06-27
+EMP0118;Plásticos Alvorada LTDA;Alvorada;99.874.999/0001-00;Indústria;Pequena;Cuiabá;MT;2008-11-29;7610695.44;19;Ativa;2023-06-28
+EMP0119;Empreendimentos Rio Claro & Filhos S.A.;Rio Claro & Filhos;99.005.311/0001-00;Construção Civil;Média;Porto Alegre;RS;2017-07-14;22320800.69;111;Ativa;2023-06-28
+EMP0120;Tecnologia Atlântica S.A.;Atlântica;99.120.553/0001-00;Prestação de Serviços;Pequena;Belo Horizonte;MG;2015-11-02;9675022.89;21;Ativa;2023-06-29
+EMP0121;Pré-Moldados Vale Verde S.A.;Vale Verde;99.196.757/0001-00;Construção Civil;Pequena;Curitiba;PR;2009-01-18;4395648.17;17;Ativa;2023-06-30
+EMP0122;Importadora Litoral S.A.;Litoral;99.407.668/0001-00;  Distribuição  de Produtos;Micro;Manaus;AM;2008-11-15;;6;Ativa;2023-07-02
+EMP0123;Agroindustrial Ipê Amarelo Premium LTDA;Ipê Amarelo Premium;99.736.844/0001-00;Agronegócio;Média;Belém;PA;2000-08-12;;111;Ativa;2023-07-02
+EMP0124;Agroindustrial Horizonte LTDA;Horizonte;99.623.756/0001-00;Agronegócio;Micro;Vitória;ES;1995-02-17;1362172.11;3;Ativa;2023-07-06
+EMP0125;Facilities Brasil Sul Participações S.A.;Brasil Sul Participações;99.230.305/0001-00;Prestação de Serviços;Pequena;Vitória;ES;2020-01-04;4490811.64;13;Baixada;2023-07-07
+EMP0126;Tecnologia Monte Azul LTDA;Monte Azul;99.276.505/0001-00;Prestação de Serviços;Pequena;São Paulo;sp;2019-01-14;13551362.96;44;Ativa;2023-07-08
+EMP0127;Têxtil Vale Verde Participações S.A.;Vale Verde Participações;99.363.352/0001-00;Indústria;Pequena;Goiânia;GO;2017-04-22;;13;Ativa;2023-07-10
+EMP0128;Serviços Sol Nascente LTDA;Sol Nascente;99.546.936/0001-00;Prestação de Serviços;Pequena;Uberlândia;MG;1995-07-21;3459233.45;9;Ativa;2023-07-10
+EMP0129;Componentes Brasil Sul LTDA;Brasil Sul;99.719.294/0001-00;Indústria;Pequena;Belo Horizonte;MG;2020-09-23;9344597.94;26;Ativa;2023-07-11
+EMP0130;Fretes Nova Era LTDA;Nova Era;99.977.251/0001-00;Transportes e Logística;Pequena;Maringá;PR;2005-06-25;7209538.44;37;Ativa;2023-07-11
+EMP0131;Atacado Serra Dourada LTDA;Serra Dourada;99.923.725/0001-00;Comércio e Varejo;Pequena;Rio de Janeiro;RJ;2016-12-29;;23;Ativa;2023-07-14
+EMP0132;Terraplenagem Ipê Amarelo Regional LTDA;Ipê Amarelo Regional;99.893.412/0001-00;Construção Civil;Pequena;Uberlândia;MG;2020-10-24;8106206.31;24;Ativa;2023-07-15
+EMP0133;Importadora Nova Era Regional LTDA;Nova Era Regional;99.853.429/0001-00;Distribuição de Produtos;Pequena;Cascavel;PR;2017-01-21;15483116.67;67;Ativa  ;2023-07-15
+EMP0134;Representações Horizonte LTDA;Horizonte;99.610.073/0001-00;Distribuição de Produtos;Pequena;Belo Horizonte;mg;2002-12-19;3384335.00;7;Ativa;2023-07-18
+EMP0135;Plásticos Serra Dourada Express S.A.;Serra Dourada Express;99.424.436/0001-00;Indústria;Pequena;Niterói;RJ;2003-07-22;9245056.37;40;Ativa;2023-07-19
+EMP0136;Plásticos Sol Nascente LTDA;Sol Nascente;99.773.116/0001-00;Indústria;Média;Palmas;TO;2007-09-19;17.241.378,59;52;Ativa;2023-07-20
+EMP0137;Têxtil Delta Regional LTDA;Delta Regional;99.910.595/0001-00;Indústria;Micro;Londrina;PR;2020-11-19;R$ 2.277.725,81;9;Ativa;2023-07-20
+EMP0138;Supermercados Aurora LTDA;Aurora;99.325.576/0001-00;Comércio e Varejo;Média;Joinville;SC;2017-08-06;55672151.48;227;Ativa;2023-07-21
+EMP0139;Rodoviária Cruzeiro LTDA;Cruzeiro;99.122.067/0001-00;Transportes e Logística;Pequena;Uberlândia;MG;2006-06-25;;22;Ativa;2023-07-23
+EMP0140;Facilities Serra Dourada LTDA;Serra Dourada;99.387.887/0001-00;Prestação de Serviços;Pequena;São Paulo;SP;2015-07-15;4125871.60;23;Ativa;2023-07-24
+EMP0141;Soluções Norte Forte S.A.;Norte Forte;99.459.536/0001-00;Prestação de Serviços;Média;Belo Horizonte;MG;2016-08-24;18822584.07;45;Ativa;2023-07-26
+EMP0142;Magazine Águia Real Premium LTDA;Águia Real Premium;99.246.945/0001-00;Comércio e Varejo;Micro;Curitiba; PR ;2020-09-29;R$ 1.587.126,28;7;Ativa;2023-07-26
+EMP0143;Construtora Porto Seguro LTDA;Porto Seguro;99.128.307/0001-00;Construção Civil;Pequena;São Paulo;SP;2014-02-21;12400823.51;70;Ativa;26/07/2023
+EMP0144;Embalagens Pioneira LTDA;Pioneira;99.349.449/0001-00;Indústria  ;Média;Curitiba;PR;1996-01-17;26167822.37;129;Ativa;2023-07-26
+EMP0145;Logística Planalto Premium S.A.;Planalto Premium;99.706.058/0001-00;Transportes e Logística;Pequena;Porto Alegre;RS;2017-05-06;4374131.47;23;Ativa;2023-07-27
+EMP0146;Construtora Alvorada LTDA;Alvorada;99.505.929/0001-00;Construção Civil;Pequena;Curitiba;PR;2013-04-03;5175818.28;32;Ativa;2023-07-31
+EMP0147;Importadora Santa Clara LTDA;Santa Clara;99.583.860/0001-00;Distribuição de Produtos;Média;Curitiba;PR;2015-09-11;32397129.56;120;Ativa;2023-08-03
+EMP0148;Serviços Atlântica S.A.;Atlântica;99.608.285/0001-00;  Prestação  de Serviços;Média;Cuiabá;MT;2004-01-08;46871992.68;174;Ativa;2023-08-05
+EMP0149;Químicos Imperial S.A.;Imperial;99.596.070/0001-00;INDÚSTRIA;Pequena;Niterói;RJ;2017-11-11;13736911.77;79;Ativa;2023-08-05
+EMP0150;Agropecuária Santa Clara do Brasil LTDA;Santa Clara do Brasil;99.395.440/0001-00;Agronegócio;Pequena;São Paulo;SP;2008-01-09;2458179.92;7;Ativa;2023-08-07
+EMP0151;Incorporadora Vale Verde Industrial LTDA;Vale Verde Industrial;99.565.625/0001-00;Construção Civil;Pequena;Joinville;SC;2019-01-30;12073007.67;79;Ativa;2023-08-13
+EMP0152;Transportes Nova Era Express S.A.;Nova Era Express;99.711.871/0001-00;Transportes e Logística;Micro;Campo Grande;MS;2012-07-06;1070563.88;3;Ativa;2023-08-13
+EMP0153;Engenharia Sol Nascente Participações S.A.;Sol Nascente Participações;99.478.523/0001-00;Construção Civil;Micro;Ribeirão Preto;SP;2001-03-23;600000.00;3;Ativa;2023-08-17
+EMP0154;Embalagens União LTDA;União;99.827.840/0001-00;Indústria;Pequena;São Paulo;SP;2009-01-07;3307600.04;8;Baixada;2023-08-18
+EMP0155;Empreendimentos Brasil Sul LTDA;Brasil Sul;99.142.587/0001-00;Construção Civil;Pequena;Curitiba;PR;2008-05-21;3360011.38;8;Ativa;2023-08-18
+EMP0156;Agropecuária Rio Claro Global LTDA;Rio Claro Global;99.821.737/0001-00;Agronegócio;Pequena;Maringá;PR;2012-01-03;7610210.88;23;Ativa;2023-08-19
+EMP0157;Soluções Águia Real LTDA;Águia Real;99.869.981/0001-00;Prestação de Serviços;Pequena;Vitória;ES;2004-05-07;5960329.06;17;Ativa;2023-08-23
+EMP0158;Magazine Brasil Sul Industrial S.A.;Brasil Sul Industrial;99.571.337/0001-00;Comércio e Varejo;Pequena;Ribeirão Preto;SP;2004-11-09;R$ 10.290.138,06;28;Ativa;2023-08-25
+EMP0159;Grãos Brasil Sul LTDA;Brasil Sul;99.304.636/0001-00;Agronegócio;Pequena;Sinop;MT;2007-04-08;7941322.94;20;Ativa;2023-08-27
+EMP0160;Consultoria Jacarandá Premium LTDA;Jacarandá Premium;99.687.681/0001-00;Prestação de Serviços;Média;Florianópolis;SC;2017-11-29;21830580.41;109;Ativa;2023-08-29
+EMP0161;Engenharia de Manutenção Litoral Industrial S.A.;Litoral Industrial;99.701.466/0001-00;Prestação de Serviços;Pequena;Ribeirão Preto;SP;2003-04-19;;31;Ativa;2023-08-31
+EMP0162;Engenharia de Manutenção Monte Azul & Filhos LTDA;Monte Azul & Filhos;99.751.555/0001-00;Prestação de Serviços;Pequena;Brasília;DF;2002-08-19;7126857.28;21;Ativa;2023-09-01
+EMP0163;Componentes Pioneira Premium LTDA;Pioneira Premium;99.313.445/0001-00;Indústria;Pequena;Porto Alegre;RS;2002-08-23;13903783.32;31;Ativa;2023-09-01
+EMP0164;Sementes Boa Vista LTDA;Boa Vista;99.198.303/0001-00;  Agronegócio;Micro;Campinas;SP;1995-02-24;1556914.61;10;Ativa;2023-09-01
+EMP0165;Transportes Estrela do Sul S.A.  ;Estrela do Sul;99.194.595/0001-00;Transportes e Logística;Média;Brasília;DF;2012-06-08;18323235.29;72;Ativa;2023-09-04
+EMP0166;Empreendimentos Monte Azul Express S.A.;Monte Azul Express;99.208.238/0001-00;Construção Civil  ;Pequena;Maringá;PR;2014-12-21;15204741.74;70;Ativa;05-09-23
+EMP0167;Supermercados Serra Dourada Participações LTDA;Serra Dourada Participações;99.685.821/0001-00;  Comércio  e Varejo;Pequena;Uberaba;MG;1997-06-02;5902692.99;20;Ativa;2023-09-10
+EMP0168;Cooperativa Agrícola Brasil Sul Industrial S.A.;Brasil Sul Industrial;99.711.918/0001-00;Agronegócio;Pequena;Belém;PA;2007-01-23;7948594.07;22;Ativa;2023-09-13
+EMP0169;Embalagens Brasil Sul do Brasil LTDA;Brasil Sul do Brasil;99.109.527/0001-00;Indústria  ;Pequena;;MT;2006-01-09;3466994.11;8;Ativa;2023-09-15
+EMP0170;Têxtil Três Rios LTDA;Três Rios;99.458.925/0001-00;Indústria;Pequena;Ribeirão Preto;SP;1995-08-17;2823791.30;10;Ativa;2023-09-18
+EMP0171;Agropecuária União LTDA;União;99.232.186/0001-00;Agronegócio;Pequena;Cuiabá;MT;2014-05-06;14104684.77;32;Ativa;2023-09-18
+EMP0172;Agropecuária Alvorada Regional LTDA;Alvorada Regional;99.404.209/0001-00;Agronegócio;Média;;SP;2022-06-29;38099841.32;91;Ativa;2023-09-21
+EMP0173;Engenharia Colina Verde Regional S.A.;Colina Verde Regional;99.221.177/0001-00;Construção Civil;Pequena;Niterói;RJ;2012-12-31;3355110.06;15;Ativa;2023-09-22
+EMP0174;Fretes Progresso LTDA;Progresso;99.151.656/0001-00;Transportes e Logística;Pequena;Porto Alegre;RS;2008-10-06;2447989.67;11;Ativa;2023-09-24
+EMP0175;Logística Planalto LTDA;Planalto;99.569.205/0001-00;Transportes e Logística;Média;São Paulo;SP;1998-05-02;16184126.10;58;Ativa;2023-09-24
+EMP0176;Varejo Serra Dourada Express LTDA;Serra Dourada Express;99.655.130/0001-00;Comércio e Varejo;Pequena;Campo Grande;Mato Grosso do Sul;2016-03-24;2406626.90;10;Ativa;2023-10-02
+EMP0177;Importadora Aurora LTDA;Aurora;99.490.920/0001-00;distribuição de produtos;Pequena;Cuiabá;MT;2016-03-21;7844692.68;22;Ativa;2023-10-03
+EMP0178;Agroindustrial Serra Dourada Participações LTDA;Serra Dourada Participações;99.108.847/0001-00;Agronegócio;Pequena;Salvador;BA;27/07/2001;3478998.53;13;Ativa;2023-10-03
+EMP0179;Agropecuária Estrela do Sul Regional LTDA;Estrela do Sul Regional;99.941.635/0001-00;Agronegócio;Média;Palmas;TO;2020-03-02;19048304.22;45;Ativa;2023-10-05
+EMP0180;Fretes Monte Azul LTDA;Monte Azul;99.828.580/0001-00;Transportes e Logística;Micro;Londrina;Paraná;2017-04-30;R$ 1.245.342,66;4;Ativa;2023-10-05
+EMP0181;Soluções Brasil Sul Participações LTDA;Brasil Sul Participações;99.752.570/0001-00;Prestação de Serviços;Pequena;Uberlândia; MG ;2011-12-23;8353325.31;20;Ativa;2023-10-06
+EMP0182;Agroindustrial Águia Real LTDA;Águia Real;99.769.031/0001-00;Agronegócio;Pequena;Sinop;MT;2011-02-26;2461969.65;10;Ativa;2023-10-07
+EMP0183;Componentes Jacarandá S.A.;Jacarandá;99.897.543/0001-00;Indústria;Média;Maringá;PR;2018-02-28;44400859.90;159;Ativa;2023-10-07
+EMP0184;Magazine Serra Dourada S.A.;Serra Dourada;99.698.563/0001-00;Comércio e Varejo;Pequena;Rio de Janeiro;RJ;1997-07-13;11889685.82;35;Ativa;08/10/2023
+EMP0185;Transportes Litoral S.A.;Litoral;99.385.401/0001-00;Transportes e Logística;Pequena;Salvador;BA;2011-09-02;15180848.51;57;Ativa;2023-10-12
+EMP0186;Grãos Vanguarda & Filhos LTDA;Vanguarda & Filhos;99.176.830/0001-00;Agronegócio;Pequena;Recife;PE;2008-05-16;4609800.09;13;Ativa;2023-10-18
+EMP0187;Construtora Litoral S.A.;Litoral;99.944.691/0001-00;Construção Civil;Média;Maringá;PR;2022-07-26;31296748.58;127;Ativa;2023-10-21
+EMP0188;Sementes Mirante LTDA;Mirante;99.169.801/0001-00;Agronegócio;Pequena;Caxias do Sul;RS;2012-08-09;2750526.61;10;Ativa;2023-10-22
+EMP0189;Construtora Ipê Amarelo LTDA;Ipê Amarelo;99.414.556/0001-00;Construção Civil;Média;Curitiba;PR;2007-01-11;39258321.65;88;Ativa;2023-10-24
+EMP0190;Engenharia de Manutenção Águia Real Premium S.A.;Águia Real Premium;99.995.929/0001-00;Prestação de Serviços;Média;Rio de Janeiro;RJ;2007-07-08;27.593.528,43;168;Ativa;2023-10-29
+EMP0191;Construtora Delta LTDA;Delta;99.834.319/0001-00;Construção Civil;Pequena;Cuiabá;MT;1995-08-20;3644177.83;8;Ativa;2023-11-07
+EMP0192;Agropecuária Horizonte Global LTDA;Horizonte Global;99.885.737/0001-00;Agronegócio;Pequena;Salvador;BA;1997-07-02;5103768.31;13;Ativa;2023-11-08
+EMP0193;Consultoria Nova Era Premium LTDA;Nova Era Premium;99.059.038/0001-00;  Prestação  de Serviços;Pequena;Cascavel;PR;2009-12-09;3411775.98;11;Ativa;2023-11-10
+EMP0194;Embalagens Nova Era Global LTDA;Nova Era Global;99.691.523/0001-00;indústria;Pequena;Londrina;PR;2001-08-29;5252716.95;12;Ativa;2023-11-11
+EMP0195;Agroindustrial Planalto Industrial S.A.;Planalto Industrial;99.468.804/0001-00;Agronegócio;Média;Salvador;BA;1995-04-20;22551429.79;94;Ativa;2023-11-12
+EMP0196;Empreendimentos Estrela do Sul S.A.;Estrela do Sul;99.335.116/0001-00;Construção Civil;Micro;São Paulo;SP;23/09/2022;;3;Ativa;2023-11-14
+EMP0197;Consultoria Central Global LTDA;Central Global;99.229.948/0001-00;Prestação de Serviços;Pequena;Curitiba;PR;2001-11-21;14229809.46;81;Ativa;2023-11-15
+EMP0198;Supermercados Rio Claro LTDA;Rio Claro;99.133.951/0001-00;Comércio e Varejo;Pequena;Curitiba;PR;2008-06-13;10766390.83;37;Ativa;18-11-23
+EMP0199;Sementes União LTDA;União;99.660.134/0001-00;Agronegócio;Média;Ribeirão Preto;SP;2022-11-23;33893059.93;130;Ativa;2023-11-19
+EMP0200;Componentes Horizonte Global LTDA;Horizonte Global;99.958.442/0001-00;Indústria;Média;;TO;2007-06-16;19852629.87;113;Ativa;2023-11-21
+EMP0201;Facilities Monte Azul S.A.;Monte Azul;99.186.946/0001-00;Prestação de Serviços;Pequena;Goiânia;GO;2010-03-24;2898028.06;11;Ativa;22/11/2023
+EMP0202;Sementes Planalto LTDA;Planalto;99.137.793/0001-00;  Agronegócio;Pequena;Campinas;SP;2004-09-27;12872239.10;31;Ativa;2023-11-23
+EMP0203;Consultoria Três Rios LTDA;Três Rios;99.158.733/0001-00;Prestação de Serviços;Pequena;Campo Grande;MS;2019-12-05;9570264.32;52;Ativa;2023-11-25
+EMP0204;Distribuidora Jacarandá & Filhos LTDA;Jacarandá & Filhos;99.618.723/0001-00;Distribuição de Produtos;Micro;Campinas;SP;2012-02-08;1544305.38;6;Ativa;2023-11-26
+EMP0205;Cooperativa Agrícola Ipê Amarelo LTDA;Ipê Amarelo;99.340.344/0001-00;Agronegócio;Micro;Ribeirão Preto;SP;2017-10-24;1600021.42;3;Ativa;2023-11-26
+EMP0206;Cooperativa Agrícola Terra Nova LTDA;Terra Nova;99.467.103/0001-00;Agronegócio;Micro;Palmas;TO;2004-01-13;;4;Ativa;2023-12-01
+EMP0207;Suprimentos Atlântica LTDA;Atlântica;99.229.602/0001-00;distribuição de produtos;Pequena;Uberlândia;MG;2015-09-25;3244905.81;11;Suspensa;2023-12-02
+EMP0208;Importadora Rio Claro Participações S.A.;Rio Claro Participações;99.602.996/0001-00;Distribuição de Produtos;Pequena;Curitiba;Paraná;2009-08-10;;22;Ativa;2023-12-02
+EMP0209;Agroindustrial Rio Claro do Brasil LTDA;Rio Claro do Brasil;99.753.938/0001-00;Agronegócio;Pequena;;MT;2004-08-28;14072853.91;45;Ativa;2023-12-02
+EMP0210;Terraplenagem Serra Dourada Express LTDA;Serra Dourada Express;99.416.392/0001-00;Construção Civil;Média;Florianópolis;SC;2010-05-28;31117579.78;138;Ativa;03/12/2023
+EMP0211;Representações Campo Belo & Filhos LTDA;Campo Belo & Filhos;99.256.433/0001-00;Distribuição de Produtos;Pequena;Curitiba;PR;1999-06-22;9451348.40;38;Ativa;2023-12-03
+EMP0212;Varejo Delta Global LTDA;Delta Global;99.081.882/0001-00;Comércio e Varejo;Pequena;Caxias do Sul;RS;1996-11-08;2484700.69;7;Ativa;2023-12-03
+EMP0213;Grãos Litoral S.A.;Litoral;99.394.621/0001-00;Agronegócio;Micro;Salvador;BA;1996-10-03;600000.00;3;Ativa;2023-12-06
+EMP0214;Químicos Alvorada Global LTDA;Alvorada Global;99.202.370/0001-00;Indústria;Micro;Caxias do Sul;RS;2017-07-22;1674146.84;8;Ativa;07/12/2023
+EMP0215;Plásticos Vale Verde LTDA;Vale Verde;99.341.312/0001-00;Indústria;Pequena;Belo Horizonte; MG ;2006-09-29;3406181.37;9;Ativa;2023-12-07
+EMP0216;Engenharia Nova Era LTDA;Nova Era;99.868.085/0001-00;Construção Civil;Pequena;Recife;PE;2021-11-01;5195769.72;20;Ativa;2023-12-09
+EMP0217;Armazéns Progresso LTDA;Progresso;99.543.159/0001-00;Transportes e Logística;Micro;São Paulo;SP;2009-08-01;1504008.94;5;Ativa;2023-12-11
+EMP0218;Componentes Nova Era S.A.;Nova Era;99.715.669/0001-00;Indústria;Micro;Campinas;SP;2012-12-15;1833309.26;8;Ativa;2023-12-14
+EMP0219;Grãos Norte Forte Express LTDA;Norte Forte Express;99.862.210/0001-00;  Agronegócio;Média;São Paulo;SP;2009-01-12;21657612.36;52;Ativa;2023-12-15
+EMP0220;Supermercados Norte Forte & Filhos LTDA;Norte Forte & Filhos;99.413.073/0001-00;Comércio e Varejo;Pequena;Uberlândia;MG;2008-12-23;2469949.81;6;Ativa;2023-12-17
+EMP0221;Rodoviária Águia Real Participações S.A.;Águia Real Participações;99.157.581/0001-00;Transportes e Logística;Pequena;;CE;2008-07-15;5183731.84;11;Ativa;2023-12-19
+EMP0222;Sementes Mirante S.A.;Mirante;99.546.237/0001-00;Agronegócio;Média;;RS;2022-02-04;18116623.53;42;Ativa;2023-12-22
+EMP0223;Grãos Norte Forte Global S.A.;Norte Forte Global;99.922.119/0001-00;Agronegócio;Pequena;Dourados;MS;2004-03-09;14819293.36;69;Ativa;2023-12-23
+EMP0224;Distribuidora Pioneira Global S.A.;Pioneira Global;99.094.656/0001-00;Distribuição de Produtos;Pequena;Ribeirão Preto;SP;2004-12-06;3164661.07;7;Ativa;2023-12-25
+EMP0225;Armazéns Mirante Industrial LTDA;Mirante Industrial;99.975.124/0001-00;Transportes e Logística;Pequena  ;Manaus;AM;2001-11-27;3402339.16;21;Ativa;2023-12-25
+EMP0226;Facilities Aurora S.A.;Aurora;99.235.661/0001-00;Prestação de Serviços;Média;Vitória;ES;2011-03-25;31686022.76;210;Suspensa;2023-12-29
+EMP0227;Armazéns Jacarandá LTDA;Jacarandá;99.293.736/0001-00;Transportes e Logística;Pequena;Curitiba;PR;2004-05-19;7518076.96;16;Ativa;2023-12-29
+EMP0228;Agroindustrial Jacarandá LTDA;Jacarandá;99.036.941/0001-00;Agronegócio;Pequena;;RJ;2005-04-24;3140631.88;8;Ativa;2023-12-30
+EMP0229;Têxtil Aurora LTDA;Aurora;99.261.470/0001-00;indústria;Pequena;Rio de Janeiro;RJ;1997-01-19;5651258.62;26;Ativa;2023-12-31
+EMP0230;Cooperativa Agrícola Colina Verde Premium LTDA;Colina Verde Premium;99.981.395/0001-00;AGRONEGÓCIO;Média;Curitiba;PR;2019-04-11;17797754.85;56;Ativa;2024-01-01
+EMP0231;Magazine Vale Verde LTDA;Vale Verde;99.958.287/0001-00;Comércio e Varejo;Pequena;;SP;2007-01-11;9940448.58;29;Suspensa;2024-01-01
+EMP0232;Logística Litoral Regional S.A.;Litoral Regional;99.302.440/0001-00;Transportes e Logística;Micro;;SP;2021-10-24;649197.65;3;Ativa;2024-01-01
+EMP0233;Sementes Estrela do Sul Express LTDA;Estrela do Sul Express;99.980.199/0001-00;Agronegócio;Pequena;Fortaleza;CE;2004-01-06;7608673.11;34;Ativa;2024-01-01
+EMP0234;Incorporadora Norte Forte S.A.;Norte Forte;99.288.931/0001-00;Construção Civil;Pequena;São Paulo;SP;2008-07-23;4512057.62;11;Ativa;2024-01-02
+EMP0235;Serviços Cruzeiro Express LTDA;Cruzeiro Express;99.967.534/0001-00;Prestação de Serviços;Pequena;Fortaleza;CE;2008-12-08;11295358.26;25;Ativa;2024-01-02
+EMP0236;Consultoria Cruzeiro S.A.;Cruzeiro;99.311.724/0001-00;Prestação de Serviços;Média;Caxias do Sul;RS;2015-07-22;16598758.70;37;Ativa;2024-01-04
+EMP0237;Transportes Alvorada S.A.;Alvorada;99.129.469/0001-00;Transportes e Logística;Micro;Fortaleza;CE;2017-02-03;681330.10;3;Suspensa;08-01-24
+EMP0238;Construtora Rio Claro LTDA;Rio Claro;99.764.127/0001-00;construção civil;Pequena;Brasília;DF;2014-03-18;5402313.01;23;Ativa;2024-01-12
+EMP0239;Têxtil Ipê Amarelo Participações LTDA;Ipê Amarelo Participações;99.956.291/0001-00;INDÚSTRIA;Micro;São Paulo;SP;1995-12-07;1717724.20;4;Ativa;2024-01-12
+EMP0240;Terraplenagem Serra Dourada do Brasil LTDA;Serra Dourada do Brasil;99.031.500/0001-00;Construção Civil  ;Pequena;Goiânia;GO;2009-11-17;6323352.23;16;Ativa;13-01-24
+EMP0241;Rodoviária Norte Forte LTDA;Norte Forte;99.299.833/0001-00;Transportes e Logística;Pequena;;MT;2017-07-27;R$ 10.384.169,55;29;Ativa;2024-01-13
+EMP0242;Varejo Três Rios S.A.;Três Rios;99.489.979/0001-00;Comércio e Varejo;Média;Ribeirão Preto;SP;2015-02-27;28560707.39;71;Ativa;14/01/2024
+EMP0243;Lojas Serra Dourada Premium LTDA;Serra Dourada Premium;99.118.850/0001-00;Comércio e Varejo;Micro;Belo Horizonte;MG;2021-06-04;1823944.22;6;Ativa;2024-01-18
+EMP0244;Fazendas Monte Azul Participações LTDA;Monte Azul Participações;99.821.979/0001-00;Agronegócio;Pequena;São Paulo;SP;2003-12-16;4569971.18;10;Ativa;2024-01-20
+EMP0245;Metalúrgica União S.A.;União;99.268.891/0001-00;Indústria;Pequena;São Paulo;SP;1998-11-12;2946655.09;7;Ativa;2024-01-21
+EMP0246;Cargas Sol Nascente S.A.;Sol Nascente;99.384.506/0001-00;Transportes e Logística;Média-Grande;Ribeirão Preto;SP;2013-12-24;109562016.81;270;Ativa;2024-01-22
+EMP0247;Cooperativa Agrícola Monte Azul S.A.;Monte Azul;99.997.244/0001-00;Agronegócio;Média;Caxias do Sul;RS;2001-11-29;27173038.73;60;Ativa;2024-01-22
+EMP0248;Abastecedora Alvorada do Brasil LTDA;Alvorada do Brasil;99.661.584/0001-00;Distribuição de Produtos;Pequena;Porto Alegre;RS;1995-01-05;6887684.55;15;Ativa;2024-01-23
+EMP0249;Cooperativa Agrícola União & Filhos S.A.;União & Filhos;99.057.096/0001-00;Agronegócio;Pequena;Curitiba;PR;2019-07-05;3126320.92;15;Ativa;2024-01-24
+EMP0250;Comércio Atacadista Três Rios Express LTDA;Três Rios Express;99.518.695/0001-00;Distribuição de Produtos;Média;Campo Grande;MS;1998-01-26;20294341.05;84;Ativa;2024-01-26
+EMP0251;Fretes Vale Verde & Filhos S.A.;Vale Verde & Filhos;99.007.330/0001-00;Transportes e Logística;Média;Uberlândia;MG;2022-03-26;22226437.32;93;Ativa;2024-01-27
+EMP0252;Agropecuária Colina Verde Regional LTDA;Colina Verde Regional;99.595.739/0001-00;Agronegócio;Pequena;Goiânia;GO;2017-10-04;8888410.67;33;Ativa;2024-01-28
+EMP0253;Engenharia Terra Nova Industrial LTDA;Terra Nova Industrial;99.337.531/0001-00;Construção Civil;Pequena;São Paulo;SP;1999-07-30;2694200.14;12;Ativa;2024-01-28
+EMP0254;Embalagens Central Participações LTDA;Central Participações;99.821.184/0001-00;Indústria;Micro;Manaus;AM;2009-10-25;2090968.41;6;Ativa;2024-01-28
+EMP0255;Importadora Boa Vista Participações S.A.;Boa Vista Participações;99.921.392/0001-00;  Distribuição  de Produtos;Pequena;Rio de Janeiro;RJ;2022-08-18;15470205.35;84;Ativa;2024-01-30
+EMP0256;Cargas Progresso LTDA;Progresso;99.551.232/0001-00;Transportes e Logística;Média;Manaus;AM;2020-09-21;69.889.329,97;325;Ativa;2024-01-31
+EMP0257;Consultoria Serra Dourada Participações LTDA;Serra Dourada Participações;99.437.968/0001-00;Prestação de Serviços;Pequena;Rio de Janeiro;RJ;2013-03-08;8869125.71;54;Ativa;2024-02-01
+EMP0258;  Metalúrgica  Ipê Amarelo & Filhos S.A.;Ipê Amarelo & Filhos;99.755.842/0001-00;  Indústria;Média;Sinop;MT;01-11-98;34420366.65;105;Ativa;2024-02-02
+EMP0259;Transportes Sol Nascente Regional S.A.  ;Sol Nascente Regional;99.997.372/0001-00;Transportes e Logística;Pequena;Brasília;DF;2020-02-08;R$ 7.617.259,28;33;Ativa;2024-02-04
+EMP0260;Soluções Aurora LTDA;Aurora;99.151.438/0001-00;Prestação de Serviços;Micro;Londrina;PR;2019-04-23;1683962.70;10;Ativa;2024-02-06
+EMP0261;Armazéns Colina Verde Participações S.A.;Colina Verde Participações;99.386.261/0001-00;Transportes e Logística;Média;Florianópolis;SC;2007-07-29;41795724.75;129;Ativa;2024-02-07
+EMP0262;Engenharia de Manutenção Ipê Amarelo S.A.;Ipê Amarelo;99.575.317/0001-00;Prestação de Serviços;Pequena;Florianópolis;SC;2012-10-03;11562460.00;57;Ativa;2024-02-07
+EMP0263;Lojas Horizonte S.A.;Horizonte;99.430.080/0001-00;Comércio e Varejo;Pequena;Ribeirão Preto;SP;2016-11-30;5893021.18;17;Ativa;2024-02-10
+EMP0264;Empreendimentos Aurora S.A.;Aurora;99.592.179/0001-00;Construção Civil;Micro;Campinas;SP;2012-01-17;600000.00;3;Ativa;12/02/2024
+EMP0265;Magazine Cruzeiro LTDA;Cruzeiro;99.814.283/0001-00;Comércio e Varejo;Média;Brasília;DF;2015-11-06;32352258.61;83;Ativa;2024-02-15
+EMP0266;Grãos Sol Nascente Industrial LTDA;Sol Nascente Industrial;99.173.772/0001-00;Agronegócio;Micro;Rio Verde;GO;1996-03-08;630304.44;3;Ativa;2024-02-15
+EMP0267;Químicos Ipê Amarelo & Filhos LTDA;Ipê Amarelo & Filhos;99.708.302/0001-00;Indústria;Micro;Porto Alegre;RS;2001-10-14;1676777.31;7;Ativa;2024-02-22
+EMP0268;Agropecuária Monte Azul LTDA;Monte Azul;99.312.790/0001-00;Agronegócio;Micro;Curitiba;PR;2006-08-03;1254073.27;3;Ativa;2024-02-22
+EMP0269;Fazendas Três Rios S.A.;Três Rios;99.188.882/0001-00;Agronegócio;Média;Londrina;PR;2018-12-10;42602726.81;194;Ativa;2024-02-23
+EMP0270;Cooperativa Agrícola Rio Claro S.A.;Rio Claro;99.817.707/0001-00;Agronegócio;Média;Porto Alegre;RS;2012-07-14;36914956.31;84;Suspensa;2024-02-28
+EMP0271;Fretes Central Industrial LTDA;Central Industrial;99.649.991/0001-00;Transportes e Logística;Média;Ribeirão Preto;SP;2008-08-26;;102;Ativa;2024-02-29
+EMP0272;Componentes Alvorada Regional S.A.;Alvorada Regional;99.616.478/0001-00;Indústria;Pequena;Curitiba;PR;2006-05-29;8258884.45;28;Ativa;2024-03-01
+EMP0273;Importadora Brasil Sul Express S.A.;Brasil Sul Express;99.088.942/0001-00;Distribuição de Produtos;Pequena;;BA;2009-05-04;14170062.90;49;Ativa;2024-03-04
+EMP0274;Comercial Campo Belo LTDA;Campo Belo;99.204.795/0001-00;Comércio e Varejo;Pequena;Recife;PE;01-01-12;14732586.11;81;Ativa;2024-03-06
+EMP0275;Lojas Monte Azul S.A.;Monte Azul;99.917.730/0001-00;Comércio e Varejo;Média;Vitória;Espírito Santo;21-08-03;20413577.82;97;Ativa;2024-03-06
+EMP0276;Supermercados Monte Azul LTDA;Monte Azul;99.253.198/0001-00;Comércio e Varejo;Média;Salvador;BA;2005-03-06;26665005.32;176;Ativa;2024-03-07
+EMP0277;Lojas Campo Belo Global S.A.;Campo Belo Global;99.000.020/0001-00;Comércio e Varejo;Pequena;Porto Alegre;RS;2021-04-11;7249671.43;18;Ativa;2024-03-11
+EMP0278;Atacado Cruzeiro S.A.;Cruzeiro;99.600.817/0001-00;Comércio e Varejo;Micro;Recife;PE;2020-03-16;887578.30;3;Ativa;2024-03-15
+EMP0279;Pré-Moldados Pioneira Global LTDA;Pioneira Global;99.657.128/0001-00;Construção Civil;Micro;;CE;2007-08-20;855677.40;3;Ativa;2024-03-18
+EMP0280;Têxtil Horizonte LTDA;Horizonte;99.735.652/0001-00;Indústria;Pequena;São Paulo;SP;2017-03-08;15777301.51;35;Ativa;2024-03-20
+EMP0281;Abastecedora Campo Belo S.A.;Campo Belo;99.937.205/0001-00;Distribuição de Produtos;Média;Recife;PE;2018-03-29;24887120.41;96;Ativa;2024-03-23
+EMP0282;Terraplenagem Nova Era Participações S.A.;Nova Era Participações;99.201.691/0001-00;Construção Civil;Média;;RS;2010-04-24;16528300.37;61;Ativa;27/03/2024
+EMP0283;Agroindustrial Cruzeiro LTDA;Cruzeiro;99.788.916/0001-00;Agronegócio;Média;Campinas;SP;2022-06-12;16087062.27;59;Ativa;2024-03-30
+EMP0284;Cargas Três Rios Participações LTDA;Três Rios Participações;99.556.970/0001-00;Transportes e Logística;Média;Fortaleza;CE;1997-06-24;33291808.77;93;Ativa;2024-04-03
+EMP0285;Serviços Progresso S.A.;Progresso;99.723.332/0001-00;Prestação de Serviços;Pequena;Caxias do Sul;RS;2014-02-17;2804777.08;7;Ativa;2024-04-03
+EMP0286;CONSTRUTORA ATLÂNTICA EXPRESS LTDA;Atlântica Express;99.304.742/0001-00;Construção Civil;Média;Ribeirão Preto;SP;2006-11-18;17553720.85;96;Ativa;2024-04-05
+EMP0287;Embalagens Santa Clara Industrial LTDA;Santa Clara Industrial;99.981.575/0001-00;Indústria;Média;Niterói;Rio de Janeiro;2000-11-25;27873774.92;73;Ativa;2024-04-12
+EMP0288;Transportes União LTDA;União;99.995.341/0001-00;Transportes e Logística;Média;Sinop;MT;2010-12-24;63279436.73;155;Ativa;2024-04-15
+EMP0289;Plásticos Brasil Sul LTDA;Brasil Sul;99.392.188/0001-00;Indústria;Pequena;;PR;1997-08-06;3626073.63;14;Ativa;2024-04-16
+EMP0290;Construtora Horizonte LTDA;Horizonte;99.102.719/0001-00;Construção Civil;Média;Campinas;SP;2002-07-19;19768668.11;48;Ativa;2024-04-17
+EMP0291;Serviços Águia Real Participações LTDA;Águia Real Participações;99.977.492/0001-00;Prestação de Serviços;Pequena;Dourados;MS;2010-12-03;5718223.84;15;Ativa;21/04/2024
+EMP0292;Lojas Águia Real LTDA;Águia Real;99.027.567/0001-00;Comércio e Varejo;Média;;GO;1999-08-12;34.895.527,07;99;Ativa;2024-04-22
+EMP0293;Metalúrgica Estrela do Sul Premium S.A.;Estrela do Sul Premium;99.616.050/0001-00;Indústria;Micro;Porto Alegre;Rio Grande do Sul;2009-11-18;811759.79;4;Ativa;2024-04-23
+EMP0294;Construtora Vanguarda Participações LTDA;Vanguarda Participações;99.264.945/0001-00;Construção Civil;Pequena;São Paulo;SP;15/10/1996;7945257.88;39;Ativa;2024-04-24
+EMP0295;Agropecuária Mirante Regional LTDA;Mirante Regional;99.763.636/0001-00;Agronegócio;Média;Manaus;AM;2002-02-18;23082593.32;76;Ativa;2024-04-25
+EMP0296;Armazéns Litoral S.A.;Litoral;99.415.878/0001-00;Transportes e Logística;Pequena;Maringá;PR;2013-01-10;3199931.61;20;Ativa;2024-04-28
+EMP0297;Consultoria União Express S.A.;União Express;99.914.436/0001-00;Prestação de Serviços;Pequena;Uberaba;MG;2003-04-10;5192126.95;16;Ativa;2024-04-29
+EMP0298;Serviços Cruzeiro LTDA;Cruzeiro;99.699.175/0001-00;Prestação de Serviços;Pequena;Cascavel;PR;1998-03-02;9.879.181,24;64;Ativa;2024-04-30
+EMP0299;Armazéns Atlântica Regional LTDA;Atlântica Regional;99.420.036/0001-00;Transportes e Logística;Pequena;;MG;2007-04-30;3357978.24;8;Ativa;2024-04-30
+EMP0300;Facilities Estrela do Sul & Filhos LTDA;Estrela do Sul & Filhos;99.046.641/0001-00;Prestação de Serviços;Pequena;Belém;PA;2003-03-11;5473117.50;12;Ativa;2024-04-30
+EMP0301;Facilities Central Express LTDA  ;Central Express;99.594.313/0001-00;Prestação de Serviços;Média;Cascavel;PR;2001-08-17;39255533.74;110;Ativa;2024-05-01
+EMP0302;Rodoviária Brasil Sul Regional LTDA;Brasil Sul Regional;99.582.140/0001-00;Transportes e Logística;Média;Goiânia;GO;2018-05-26;17262172.25;47;Ativa;2024-05-01
+EMP0303;Atacado Serra Dourada S.A.;Serra Dourada;99.088.921/0001-00;Comércio e Varejo;Micro;São Paulo;SP;2003-05-22;1568369.17;9;Ativa;2024-05-05
+EMP0304;Supermercados Três Rios LTDA;Três Rios;99.966.555/0001-00;Comércio e Varejo;Média;Maringá;PR;2003-03-11;39618380.95;100;Ativa;2024-05-10
+EMP0305;Tecnologia Rio Claro & Filhos LTDA;Rio Claro & Filhos;99.187.074/0001-00;Prestação de Serviços;Média;Curitiba;PR;2010-04-10;16713325.24;52;Ativa;2024-05-13
+EMP0306;Transportes Nova Era Regional S.A.;Nova Era Regional;99.554.420/0001-00;Transportes e Logística;Pequena;Goiânia;GO;1995-11-16;4979289.24;18;Ativa;2024-05-16
+EMP0307;Sementes Atlântica Global LTDA;Atlântica Global;99.139.647/0001-00;Agronegócio;Pequena;Goiânia;GO;2013-02-24;5988826.72;18;Ativa;2024-05-16
+EMP0308;Atacado Jacarandá LTDA;Jacarandá;99.643.783/0001-00;Comércio e Varejo;Pequena;Belo Horizonte;MG;1998-10-20;5757558.07;17;Ativa;2024-05-17
+EMP0309;Químicos Serra Dourada Regional S.A.  ;Serra Dourada Regional;99.517.091/0001-00;Indústria;Média;Cuiabá;MT;2007-06-22;67078306.32;177;Ativa;2024-05-19
+EMP0310;Sementes Jacarandá LTDA;Jacarandá;99.850.044/0001-00;Agronegócio;Média;Niterói;RJ;2018-10-25;22924426.43;60;Ativa;2024-05-20
+EMP0311;Facilities Colina Verde Global S.A.;Colina Verde Global;99.722.479/0001-00;Prestação de Serviços;Pequena;Recife;PE;2017-04-13;4287480.76;13;Ativa;2024-05-20
+EMP0312;Magazine Águia Real S.A.;Águia Real;99.619.138/0001-00;Comércio e Varejo;Média;Belo Horizonte;MG;2022-02-01;;328;Ativa;2024-05-21
+EMP0313;Abastecedora Rio Claro Premium LTDA;Rio Claro Premium;99.430.378/0001-00;Distribuição de Produtos;Pequena;Cuiabá;MT;2009-05-21;8719861.12;28;Ativa;2024-05-25
+EMP0314;Rodoviária Horizonte LTDA;Horizonte;99.538.471/0001-00;Transportes e Logística;Pequena;Rio de Janeiro;RJ;1998-08-05;7142806.47;20;Ativa;2024-05-26
+EMP0315;Metalúrgica União LTDA;União;99.453.285/0001-00;Indústria;Média;São Paulo;SP;2015-04-03;17754006.98;57;Ativa;2024-05-31
+EMP0316;Sementes Rio Claro LTDA;Rio Claro;99.659.237/0001-00;Agronegócio;Micro;Belo Horizonte;MG;1995-08-02;1250040.62;4;Ativa;2024-06-01
+EMP0317;Supermercados Águia Real Express LTDA;Águia Real Express;99.122.414/0001-00;Comércio e Varejo;Micro;Rio de Janeiro;RJ;2005-01-07;1937909.09;6;Ativa;08/06/2024
+EMP0318;Armazéns Vale Verde Regional LTDA;Vale Verde Regional;99.482.227/0001-00;Transportes e Logística;Pequena;;MG;2000-11-28;7442640.20;16;Baixada;2024-06-10
+EMP0319;Empreendimentos Monte Azul Regional LTDA;Monte Azul Regional;99.904.014/0001-00;Construção Civil;Pequena;Campinas;SP;2015-08-09;6937743.91;17;Ativa;2024-06-10
+EMP0320;Fazendas Santa Clara LTDA;Santa Clara;99.952.213/0001-00;Agronegócio;Pequena;Goiânia;GO;01-02-01;3690388.41;19;Ativa;2024-06-13
+EMP0321;Metalúrgica Planalto S.A.;Planalto;99.054.319/0001-00;Indústria;Pequena;Goiânia;GO;2013-12-31;15379042.40;41;Ativa;2024-06-13
+EMP0322;Pré-Moldados Santa Clara Global S.A.;Santa Clara Global;99.051.490/0001-00;Construção Civil;Média-Grande;Cuiabá;MT;1996-10-13;115660633.88;692;Ativa;2024-06-14
+EMP0323;Cooperativa Agrícola Horizonte Industrial LTDA;Horizonte Industrial;99.137.700/0001-00;Agronegócio;Pequena;Niterói;RJ;2013-05-15;10896812.10;24;Ativa;14/06/2024
+EMP0324;Atacado Estrela do Sul Industrial LTDA;Estrela do Sul Industrial;99.423.686/0001-00;Comércio e Varejo;Média;Joinville;SC;25-05-09;;62;Ativa;2024-06-15
+EMP0325;Pré-Moldados Planalto S.A.;Planalto;99.933.621/0001-00;Construção Civil;Micro;Salvador;BA;1999-10-04;600000.00;3;Suspensa;2024-06-16
+EMP0326;Têxtil Aurora Participações LTDA;Aurora Participações;99.108.920/0001-00;Indústria;Pequena;Uberaba;MG;2014-01-21;9390480.30;37;Ativa;2024-06-16
+EMP0327;logística serra dourada & filhos ltda;Serra Dourada & Filhos;99.246.228/0001-00;TRANSPORTES E LOGÍSTICA;Média;São Paulo;SP;2005-07-30;34903431.21;83;Ativa;2024-06-20
+EMP0328;Construtora Estrela do Sul Express LTDA;Estrela do Sul Express;99.420.759/0001-00;Construção Civil;Micro;São Paulo;SP;2008-06-13;870131.74;3;Ativa;2024-06-22
+EMP0329;Incorporadora Boa Vista Express LTDA;Boa Vista Express;99.834.078/0001-00;Construção Civil;Média;Rio Verde;GO;2016-09-26;24890723.03;75;Ativa;22/06/2024
+EMP0330;Armazéns Jacarandá & Filhos LTDA  ;Jacarandá & Filhos;99.551.122/0001-00;Transportes e Logística  ;Micro;Ribeirão Preto;SP;1995-11-02;1910310.59;8;Ativa;2024-07-08
+EMP0331;Distribuidora Imperial do Brasil LTDA;Imperial do Brasil;99.473.798/0001-00;Distribuição de Produtos;Média;Ribeirão Preto;SP;2015-07-13;41289927.92;120;Ativa;2024-07-09
+EMP0332;Facilities Boa Vista Participações S.A.;Boa Vista Participações;99.799.324/0001-00;Prestação de Serviços  ;Pequena;Niterói;RJ;1998-10-29;6104948.79;30;Ativa;2024-07-10
+EMP0333;Comercial Central S.A.;Central;99.389.023/0001-00;Comércio e Varejo;Média;Goiânia;GO;2001-12-28;33816872.94;80;Ativa;2024-07-11
+EMP0334;Incorporadora Serra Dourada Global LTDA;Serra Dourada Global;99.573.522/0001-00;Construção Civil  ;Média-Grande;Vitória;ES;1998-08-17;181.062.579,74;475;Suspensa;2024-07-11
+EMP0335;GRÃOS AURORA LTDA;Aurora;99.277.015/0001-00;Agronegócio;Micro;São Paulo;SP;2012-06-17;1309021.65;4;Ativa;2024-07-11
+EMP0336;Incorporadora Sol Nascente S.A.;Sol Nascente;99.060.154/0001-00;Construção Civil;Pequena;Uberlândia;MG;1999-04-10;7685452.65;42;Ativa;2024-07-12
+EMP0337;Sementes Alvorada Regional S.A.;Alvorada Regional;99.341.421/0001-00;Agronegócio;Pequena;Goiânia;GO;1998-09-11;7936469.93;20;Ativa;2024-07-15
+EMP0338;Cooperativa Agrícola Vanguarda Premium LTDA;Vanguarda Premium;99.869.519/0001-00;Agronegócio;Micro;Campo Grande;MS;2011-03-09;2036738.63;4;Ativa;20/07/2024
+EMP0339;Terraplenagem Serra Dourada LTDA;Serra Dourada;99.898.745/0001-00;Construção Civil;Pequena;Florianópolis;SC;2012-04-01;11.686.754,29;69;Ativa;2024-07-21
+EMP0340;Representações Colina Verde Express LTDA;Colina Verde Express;99.266.571/0001-00;Distribuição de Produtos;Pequena;Londrina;PR;2005-07-03;7621066.04;34;Ativa;2024-07-22
+EMP0341;Componentes Jacarandá LTDA;Jacarandá;99.396.726/0001-00;Indústria;Pequena;Uberlândia;MG;2010-09-08;7425541.74;25;Ativa;2024-07-22
+EMP0342;Engenharia de Manutenção Estrela do Sul Participações LTDA;Estrela do Sul Participações;99.993.259/0001-00;Prestação de Serviços;Média;Belo Horizonte;MG;2020-03-20;16313143.80;39;Ativa;2024-07-24
+EMP0343;Cargas Serra Dourada Global LTDA;Serra Dourada Global;99.856.773/0001-00;Transportes e Logística;Micro;;GO;2022-12-13;1248781.10;3;Ativa;2024-07-24
+EMP0344;Atacado Ipê Amarelo LTDA;Ipê Amarelo;99.095.437/0001-00;Comércio e Varejo;Pequena;Curitiba;PR;2020-07-24;5939825.62;16;Ativa;2024-07-24
+EMP0345;Soluções Planalto LTDA;Planalto;99.292.140/0001-00;prestação de serviços;Pequena;Maringá;PR;2004-08-05;;54;Ativa;2024-07-27
+EMP0346;Supermercados Pioneira S.A.;Pioneira;99.326.638/0001-00;Comércio e Varejo;Pequena;Manaus;AM;2011-04-01;;19;Ativa;2024-07-29
+EMP0347;Agropecuária Terra Nova LTDA;Terra Nova;99.018.241/0001-00;Agronegócio;Pequena;Brasília;DF;2022-03-30;10080226.03;52;Ativa;2024-07-30
+EMP0348;Magazine Horizonte Participações LTDA;Horizonte Participações;99.513.978/0001-00;Comércio e Varejo;Micro;Porto Alegre;Rio Grande do Sul;1999-11-20;2200550.12;7;Ativa;2024-08-02
+EMP0349;Engenharia de Manutenção Planalto LTDA;Planalto;99.093.896/0001-00;Prestação de Serviços;Pequena;Rio de Janeiro;RJ;2012-02-04;2735896.98;8;Ativa;2024-08-02
+EMP0350;Metalúrgica Atlântica Premium LTDA;Atlântica Premium;99.629.061/0001-00;Indústria;Micro;Campinas;SP;2014-03-29;1248948.68;6;Ativa;2024-08-04
+EMP0351;Abastecedora Serra Dourada Participações LTDA;Serra Dourada Participações;99.209.047/0001-00;Distribuição de Produtos;Pequena;Londrina;PR;2004-03-09;14699266.03;43;Ativa;2024-08-10
+EMP0352;Cargas Progresso Express LTDA;Progresso Express;99.151.957/0001-00;Transportes e Logística;Pequena;Cuiabá;MT;2006-02-10;3254530.83;13;Ativa;2024-08-20
+EMP0353;Supermercados Monte Azul Participações LTDA;Monte Azul Participações;99.122.477/0001-00;Comércio e Varejo;Média;Joinville;SC;2021-11-16;23241242.18;114;Ativa;2024-08-21
+EMP0354;Componentes Litoral LTDA;Litoral;99.337.826/0001-00;Indústria;Pequena;Curitiba;PR;2000-09-22;2825930.00;7;Ativa;2024-08-31
+EMP0355;Metalúrgica Brasil Sul Premium LTDA;Brasil Sul Premium;99.782.758/0001-00;indústria;Pequena;Uberlândia;MG;1997-04-11;7314261.85;18;Ativa;2024-09-01
+EMP0356;Incorporadora União Regional LTDA;União Regional;99.575.959/0001-00;Construção Civil;Pequena;;Espírito Santo;2010-06-20;5151332.11;11;Ativa;2024-09-03
+EMP0357;Comercial Atlântica LTDA;Atlântica;99.353.468/0001-00;Comércio e Varejo;Média;Fortaleza;CE;2001-06-09;33574994.41;94;Ativa;2024-09-03
+EMP0358;Logística Vale Verde S.A.;Vale Verde;99.665.048/0001-00;Transportes e Logística;Pequena;Cuiabá;MT;2001-09-15;5766944.77;18;Suspensa;2024-09-07
+EMP0359;Logística Águia Real Premium LTDA;Águia Real Premium;99.442.869/0001-00;Transportes e Logística;Média;Campinas;SP;2021-09-24;20007602.54;48;Ativa;2024-09-09
+EMP0360;Consultoria Terra Nova Express S.A.;Terra Nova Express;99.092.430/0001-00;Prestação de Serviços;Micro;Campinas;SP;2020-04-17;2235068.69;6;Ativa;2024-09-12
+EMP0361;Consultoria Boa Vista Participações S.A.;Boa Vista Participações;99.918.566/0001-00;Prestação de Serviços;Média;Rio Verde;GO;2019-01-10;20651397.29;127;ATIVA;2024-09-13
+EMP0362;Engenharia de Manutenção Vale Verde LTDA;Vale Verde;99.671.499/0001-00;Prestação de Serviços;Pequena;Salvador;BA;2012-02-27;10359097.42;44;Ativa;2024-09-15
+EMP0363;Supermercados Sol Nascente Regional LTDA;Sol Nascente Regional;99.773.348/0001-00;Comércio e Varejo;Micro;São Paulo;SP;2020-03-18;600000.00;3;Ativa;2024-09-22
+EMP0364;Engenharia Colina Verde LTDA;Colina Verde;99.261.906/0001-00;Construção Civil;Pequena;Joinville; SC ;2007-04-23;11924168.18;35;Ativa;24-09-24
+EMP0365;Consultoria Monte Azul Global LTDA;Monte Azul Global;99.703.661/0001-00;Prestação de Serviços;Micro;;Rio de Janeiro;2013-12-14;1502424.25;4;Ativa;2024-09-25
+EMP0366;  Químicos  União LTDA;União;99.642.377/0001-00;Indústria;Pequena;Rio de Janeiro;RJ;2000-11-03;;14;Ativa;2024-09-28
+EMP0367;Componentes Central S.A.;Central;99.288.027/0001-00;Indústria;Pequena;Campinas;SP;2016-10-15;R$ 2.827.813,45;8;Ativa;2024-09-30
+EMP0368;Fazendas Vanguarda LTDA;Vanguarda;99.363.504/0001-00;Agronegócio;Pequena;Niterói;RJ;2005-08-01;5.876.377,06;18;Suspensa;2024-10-01
+EMP0369;Consultoria Ipê Amarelo LTDA;Ipê Amarelo;99.235.880/0001-00;Prestação de Serviços;Média;Rio de Janeiro;Rio de Janeiro;2016-12-16;24866230.92;78;Ativa;2024-10-02
+EMP0370;Agroindustrial Vale Verde S.A.;Vale Verde;99.951.152/0001-00;Agronegócio;Pequena;Brasília;DF;2014-08-13;R$ 3.026.005,61;6;Ativa;2024-10-04
+EMP0371;Lojas Vale Verde Regional LTDA;Vale Verde Regional;99.257.719/0001-00;Comércio e Varejo;Pequena;Campinas; SP ;2002-09-02;R$ 7.725.363,19;23;Ativa;2024-10-05
+EMP0372;Fazendas Delta LTDA;Delta;99.610.798/0001-00;Agronegócio;Micro;Salvador;BA;2003-07-17;600000.00;3;Ativa;2024-10-10
+EMP0373;Agropecuária Sol Nascente Industrial LTDA;Sol Nascente Industrial;99.632.684/0001-00;Agronegócio;Micro;Brasília;df;10/09/2019;644820.05;3;Ativa;2024-10-14
+EMP0374;Químicos Litoral Industrial LTDA;Litoral Industrial;99.624.719/0001-00;Indústria;Pequena;São Paulo;SP;2006-10-12;3098767.85;8;Ativa;2024-10-14
+EMP0375;Grãos Campo Belo LTDA;Campo Belo;99.076.841/0001-00;Agronegócio;Pequena;Dourados;MS;2004-05-12;8798164.60;47;Ativa;2024-10-15
+EMP0376;Supermercados Estrela do Sul Participações S.A.;Estrela do Sul Participações;99.695.429/0001-00;Comércio e Varejo;Pequena;;SP;1995-12-06;12540160.26;63;Ativa;2024-10-16
+EMP0377;Lojas União Express LTDA;União Express;99.150.263/0001-00;Comércio e Varejo;Pequena;Ribeirão Preto;SP;1996-07-09;6183618.27;20;Ativa;2024-10-18
+EMP0378;Agroindustrial Alvorada S.A.;Alvorada;99.102.048/0001-00;Agronegócio;Média;;RS;2007-07-05;17667061.17;45;Ativa;2024-10-22
+EMP0379;Grãos Campo Belo Participações LTDA;Campo Belo Participações;99.279.581/0001-00;Agronegócio;Pequena;Ribeirão Preto;SP;2019-08-10;10159608.59;51;Ativa;01/11/2024
+EMP0380;FAZENDAS HORIZONTE PREMIUM LTDA;Horizonte Premium;99.266.075/0001-00;Agronegócio;Média-Grande;São Paulo;SP;2001-08-28;108403034.85;248;Ativa;2024-11-02
+EMP0381;Varejo Delta LTDA;Delta;99.266.257/0001-00;Comércio e Varejo;Pequena;Fortaleza;CE;2010-02-08;2859293.23;8;Ativa;2024-11-04
+EMP0382;Agropecuária Mirante LTDA;Mirante;99.001.443/0001-00;Agronegócio;Média;Londrina;Paraná;2012-05-13;20278248.87;97;Ativa;2024-11-06
+EMP0383;Plásticos Ipê Amarelo Participações LTDA;Ipê Amarelo Participações;99.381.239/0001-00;Indústria;Micro;Goiânia;GO;27/04/1998;;6;Ativa;2024-11-11
+EMP0384;Sementes Vanguarda Global LTDA;Vanguarda Global;99.574.502/0001-00;Agronegócio;Pequena;Maringá;PR;17/10/2009;12843685.42;30;Ativa;2024-11-11
+EMP0385;Atacado Jacarandá Premium S.A.;Jacarandá Premium;99.448.111/0001-00;Comércio e Varejo;Micro;Porto Alegre;RS;2010-11-23;2115487.03;8;Ativa;2024-11-12
+EMP0386;Suprimentos Boa Vista Global S.A.;Boa Vista Global;99.759.588/0001-00;Distribuição de Produtos;Média;Curitiba;PR;2000-12-07;61448788.91;262;Ativa;2024-11-14
+EMP0387;Grãos Norte Forte LTDA;Norte Forte;99.807.574/0001-00;Agronegócio;Micro;São Paulo;sp;1999-06-06;2006044.88;8;Ativa;2024-11-17
+EMP0388;Cooperativa Agrícola Boa Vista do Brasil LTDA;Boa Vista do Brasil;99.166.727/0001-00;Agronegócio;Pequena;Joinville;SC;2012-02-19;3646655.82;19;Ativa;2024-11-18
+EMP0389;Armazéns Central LTDA;Central;99.218.154/0001-00;Transportes e Logística;Média;Goiânia;GO;2016-07-18;77036710.17;336;Ativa;2024-11-27
+EMP0390;Fretes Central Regional S.A.;Central Regional;99.687.436/0001-00;Transportes e Logística  ;Micro;Manaus;Amazonas;2013-08-01;648589.87;3;Ativa;2024-12-03
+EMP0391;Componentes Jacarandá Industrial LTDA;Jacarandá Industrial;99.801.181/0001-00;Indústria;Micro;Curitiba;Paraná;2009-08-28;1888732.65;9;Ativa;2024-12-06
+EMP0392;Empreendimentos Nova Era LTDA;Nova Era;99.787.464/0001-00;Construção Civil;Pequena;Niterói;RJ;2005-01-11;;18;Suspensa;2024-12-08
+EMP0393;Plásticos Águia Real do Brasil LTDA;Águia Real do Brasil;99.517.043/0001-00;Indústria;Pequena;Curitiba;Paraná;1995-06-16;5549116.81;21;Suspensa;2024-12-09
+EMP0394;Fazendas Vanguarda Express LTDA;Vanguarda Express;99.563.542/0001-00;Agronegócio;Micro;Porto Alegre;RS;2014-05-15;894783.94;3;Ativa;2024-12-11
+EMP0395;Comercial Estrela do Sul LTDA;Estrela do Sul;99.009.097/0001-00;Comércio e Varejo;Pequena;;SP;1999-02-02;6284456.60;14;Ativa;2024-12-14
+EMP0396;Soluções Rio Claro do Brasil LTDA;Rio Claro do Brasil;99.283.208/0001-00;Prestação de Serviços;Pequena;Londrina;pr;2020-12-04;3728672.43;23;Ativa;2024-12-19
+EMP0397;atacado litoral ltda;Litoral;99.637.302/0001-00;Comércio e Varejo;Micro;Goiânia;GO;2012-02-11;600000.00;3;Ativa;2024-12-19
+EMP0398;Cargas Brasil Sul Industrial LTDA;Brasil Sul Industrial;99.089.556/0001-00;Transportes e Logística;Pequena;Campo Grande;MS;2000-07-28;3291296.31;7;Ativa;2024-12-20
+EMP0399;Logística Estrela do Sul Industrial LTDA;Estrela do Sul Industrial;99.431.475/0001-00;Transportes e Logística;Pequena;Curitiba;PR;2020-11-16;3737664.35;20;Ativa;2024-12-24
+EMP0400;Tecnologia Horizonte Global S.A.;Horizonte Global;99.901.850/0001-00;Prestação de Serviços;Pequena;Belo Horizonte;MG;2008-09-17;12908762.55;66;Ativa;2024-12-28
+EMP0401;Representações Progresso LTDA;Progresso;99.471.132/0001-00;Distribuição de Produtos;Pequena;Brasília;DF;2005-10-31;11069422.54;35;Ativa;2024-12-29
+EMP0402;Varejo Central Express LTDA;Central Express;99.140.993/0001-00;Comércio e Varejo;Micro;Porto Alegre;RS;2009-01-17;600000.00;3;Ativa;2025-01-01
+EMP0403;Têxtil Imperial Global LTDA;Imperial Global;99.233.075/0001-00;  Indústria;Média-Grande;Goiânia;GO;2008-04-26;123781413.08;324;Suspensa;2025-01-02
+EMP0404;Consultoria Mirante S.A.;Mirante;99.412.787/0001-00;Prestação de Serviços;Micro;São Paulo;São Paulo;2003-08-15;1903788.78;6;Ativa;2025-01-08
+EMP0405;Empreendimentos Ipê Amarelo Participações LTDA;Ipê Amarelo Participações;99.804.110/0001-00;Construção Civil;Pequena;;BA;2000-03-27;2845254.20;7;Baixada;2025-01-17
+EMP0406;Varejo Horizonte do Brasil LTDA;Horizonte do Brasil;99.436.599/0001-00;Comércio e Varejo;Micro;Joinville;SC;2013-04-24;1384766.43;3;Ativa;2025-01-18
+EMP0407;Varejo Monte Azul LTDA;Monte Azul;99.882.556/0001-00;Comércio e Varejo;Pequena;Maringá;PR;2018-06-05;7.534.342,04;22;Ativa;2025-01-18
+EMP0408;Suprimentos Nova Era LTDA;Nova Era;99.184.560/0001-00;Distribuição de Produtos;Pequena;Rio de Janeiro;Rio de Janeiro;1999-03-01;4709399.42;10;Ativa;2025-01-18
+EMP0409;Distribuidora Litoral Global LTDA;Litoral Global;99.132.670/0001-00;Distribuição de Produtos;Micro;Rio de Janeiro;RJ;2011-11-06;1.996.510,26;4;Ativa;2025-01-24
+EMP0410;Engenharia de Manutenção Sol Nascente LTDA;Sol Nascente;99.727.235/0001-00;PRESTAÇÃO DE SERVIÇOS;Média-Grande;Londrina;PR;22-10-19;140636471.86;859;Ativa;2025-01-27
+EMP0411;Fazendas Progresso Industrial LTDA;Progresso Industrial;99.500.789/0001-00;Agronegócio;Micro;Maringá;PR;2012-07-10;600000.00;3;Ativa;2025-01-28
+EMP0412;Facilities Aurora & Filhos LTDA;Aurora & Filhos;99.033.401/0001-00;Prestação de Serviços;Micro;Dourados;MS;2004-01-27;600000.00;3;Ativa;2025-01-29
+EMP0413;Componentes Rio Claro Industrial LTDA;Rio Claro Industrial;99.118.523/0001-00;Indústria;Pequena;Porto Alegre;RS;2002-11-20;2747405.67;6;Ativa;30/01/2025
+EMP0414;Consultoria Brasil Sul LTDA;Brasil Sul;99.802.431/0001-00;Prestação de Serviços;Pequena;Dourados;MS;2004-11-02;5645224.24;26;Ativa;2025-02-08
+EMP0415;Componentes Alvorada S.A.;Alvorada;99.760.774/0001-00;Indústria;Pequena;;SC;2011-04-25;R$ 9.896.019,56;30;Ativa;2025-02-10
+EMP0416;Sementes Imperial LTDA;Imperial;99.469.513/0001-00;Agronegócio;Micro;São Paulo;SP;2011-10-13;1922972.65;8;Suspensa;2025-02-11
+EMP0417;Empreendimentos Cruzeiro Regional LTDA;Cruzeiro Regional;99.422.014/0001-00;Construção Civil;Média-Grande;Belo Horizonte;MG;1998-12-07;148267876.19;570;Ativa;2025-02-11
+EMP0418;Tecnologia Nova Era do Brasil LTDA;Nova Era do Brasil;99.086.080/0001-00;Prestação de Serviços;Média;Goiânia;GO;2003-05-19;25484735.77;81;Baixada;2025-02-18
+EMP0419;Comércio Atacadista Central LTDA;Central;99.173.466/0001-00;Distribuição de Produtos;Pequena;Campinas;SP;2006-10-01;7750618.49;33;Ativa;2025-03-02
+EMP0420;Agropecuária Rio Claro Regional S.A.;Rio Claro Regional;99.327.218/0001-00;Agronegócio;Pequena;Recife;PE;2004-04-16;5996205.24;21;Ativa;2025-03-03
+EMP0421;Sementes Cruzeiro S.A.;Cruzeiro;99.592.705/0001-00;Agronegócio;Média;;SP;2006-08-02;33065664.23;137;Ativa;2025-03-06
+EMP0422;Logística Campo Belo S.A.;Campo Belo;99.369.475/0001-00;Transportes e Logística;Pequena;Cascavel;PR;2008-01-21;9.865.737,12;55;Ativa;2025-03-08
+EMP0423;Cargas Colina Verde S.A.;Colina Verde;99.759.677/0001-00;Transportes e Logística;Micro;Porto Alegre;RS;2012-07-20;1370705.20;7;Ativa;2025-03-09
+EMP0424;Componentes Planalto Global S.A.;Planalto Global;99.468.276/0001-00;Indústria;Pequena;Caxias do Sul;RS;1996-06-12;4054555.19;14;Ativa;11/03/2025
+EMP0425;Abastecedora Cruzeiro LTDA;Cruzeiro;99.296.991/0001-00;Distribuição de Produtos;Micro;Cascavel;Paraná;2006-04-05;1755073.62;6;Ativa;2025-03-14
+EMP0426;Transportes Sol Nascente Participações LTDA;Sol Nascente Participações;99.015.561/0001-00;transportes e logística;Micro;Goiânia;GO;2018-11-28;1493124.62;5;Ativa;2025-03-15
+EMP0427;Logística Estrela do Sul Express S.A.;Estrela do Sul Express;99.220.216/0001-00;Transportes e Logística;Pequena;Porto Alegre;RS;1995-03-15;3862317.22;8;Ativa;18-03-25
+EMP0428;Facilities Santa Clara LTDA;Santa Clara;99.556.716/0001-00;Prestação de Serviços;Pequena;São Paulo;SP;2018-04-29;12752725.68;30;Ativa;2025-03-20
+EMP0429;Rodoviária Campo Belo do Brasil LTDA;Campo Belo do Brasil;99.263.691/0001-00;Transportes e Logística;Micro;;SP;2016-07-17;1899224.12;5;Ativa;2025-03-21
+EMP0430;Comercial Mirante LTDA;Mirante;99.443.609/0001-00;Comércio e Varejo;Micro;Uberlândia;MG;2010-10-25;718886.23;3;Ativa;2025-03-28
+EMP0431;Comércio Atacadista Campo Belo & Filhos LTDA;Campo Belo & Filhos;99.334.379/0001-00;Distribuição de Produtos;Pequena;Sinop;MT;2017-11-04;5453813.28;23;Ativa;2025-03-30
+EMP0432;Engenharia Horizonte Industrial LTDA;Horizonte Industrial;99.123.602/0001-00;Construção Civil;Pequena;;MT;2004-05-05;4704574.80;17;Suspensa;2025-03-30
+EMP0433;Lojas Litoral LTDA;Litoral;99.682.321/0001-00;Comércio e Varejo;Média  ;Belo Horizonte;MG;1999-04-14;65222443.53;284;Ativa;2025-04-01
+EMP0434;Lojas Sol Nascente S.A.;Sol Nascente;99.505.583/0001-00;Comércio e Varejo;Média;Goiânia;GO;2004-09-28;28655992.40;140;Ativa;2025-04-08
+EMP0435;Comércio Atacadista Serra Dourada Global S.A.;Serra Dourada Global;99.373.285/0001-00;Distribuição de Produtos;Pequena;Salvador;BA;01/12/2004;5200948.42;21;Ativa;2025-04-25
+EMP0436;Fretes Ipê Amarelo Regional LTDA;Ipê Amarelo Regional;99.215.371/0001-00;Transportes e Logística;Micro;Caxias do Sul;RS;20/05/2015;;6;Ativa;2025-05-04
+EMP0437;Construtora Cruzeiro Industrial S.A.;Cruzeiro Industrial;99.054.315/0001-00;Construção Civil;Pequena;Goiânia;GO;2011-03-19;5548188.92;21;Ativa;2025-05-05
+EMP0438;Tecnologia Santa Clara Regional LTDA;Santa Clara Regional;99.170.494/0001-00;prestação de serviços;Média;Campo Grande;MS;2014-02-26;35163122.97;93;Ativa;2025-05-07
+EMP0439;Têxtil Central LTDA;Central;99.598.450/0001-00;Indústria;Média;Brasília;DF;1996-11-21;;153;Ativa;2025-05-12
+EMP0440;lojas progresso do brasil s.a.;Progresso do Brasil;99.880.156/0001-00;Comércio e Varejo;Pequena;Goiânia;GO;2022-07-04;9697364.50;26;Ativa;2025-05-13
+EMP0441;Incorporadora Ipê Amarelo LTDA;Ipê Amarelo;99.432.708/0001-00;Construção Civil;Pequena;São Paulo;SP;2019-07-10;12107405.13;58;Ativa;2025-05-17
+EMP0442;Embalagens Porto Seguro Participações LTDA;Porto Seguro Participações;99.978.895/0001-00;Indústria;Média;Uberlândia;MG;2014-11-20;71506514.76;270;Ativa;2025-05-19
+EMP0443;Cargas Jacarandá Regional LTDA;Jacarandá Regional;99.795.402/0001-00;Transportes e Logística;Micro;São Paulo;SP;2020-02-15;1663146.00;4;Ativa;2025-05-20
+EMP0444;Cooperativa Agrícola Aurora LTDA;Aurora;99.785.840/0001-00;Agronegócio;Média;Maringá;PR;2000-07-22;83580748.17;241;Ativa;2025-05-20
+EMP0445;Sementes Progresso Premium LTDA;Progresso Premium;99.754.174/0001-00;Agronegócio;Pequena;Uberlândia;MG;05/01/1996;8454211.87;19;Ativa;2025-05-25
+EMP0446;Comércio Atacadista Águia Real Regional LTDA;Águia Real Regional;99.204.907/0001-00;Distribuição de Produtos;Média;Uberlândia;MG;1997-02-06;19584974.20;53;Ativa;2025-05-30
+EMP0447;Armazéns Sol Nascente S.A.;Sol Nascente;99.158.453/0001-00;Transportes e Logística;Média;Cuiabá;MT;1998-10-25;16487082.26;71;Ativa;2025-05-31
+EMP0448;Químicos Vanguarda LTDA;Vanguarda;99.095.789/0001-00;Indústria;Micro;Vitória;ES;2013-09-02;2326600.47;8;Ativa;2025-06-05
+EMP0449;Metalúrgica Jacarandá LTDA;Jacarandá;99.547.318/0001-00;Indústria;Pequena;Cuiabá;MT;2016-10-16;9787502.39;28;Ativa;2025-06-05
+EMP0450;Lojas Rio Claro S.A.;Rio Claro;99.471.143/0001-00;Comércio e Varejo;Pequena;Maringá;Paraná;2008-11-21;3147917.61;12;Ativa;2025-06-06
+EMP0451;metalúrgica rio claro ltda;Rio Claro;99.605.631/0001-00;Indústria;Micro;Porto Alegre;RS;1996-07-04;2222502.28;6;Ativa;2025-06-06
+EMP0452;Químicos Cruzeiro Industrial LTDA;Cruzeiro Industrial;99.637.734/0001-00;Indústria;Micro;Rio Verde;GO;2005-09-07;1701384.04;4;Ativa;2025-06-06
+EMP0453;Atacado Imperial Participações S.A.;Imperial Participações;99.611.040/0001-00;Comércio e Varejo;Micro;Maringá;PR;13-04-03;1136778.37;3;Ativa;2025-06-11
+EMP0454;Engenharia de Manutenção Nova Era LTDA;Nova Era;99.747.721/0001-00;Prestação de Serviços;Micro;Campinas;SP;1995-11-23;839215.22;3;Ativa;2025-06-12
+EMP0455;Comercial União Industrial S.A.;União Industrial;99.653.939/0001-00;Comércio e Varejo;Pequena;Florianópolis;SC;2007-01-23;6628006.94;23;Ativa;2025-06-13
+EMP0456;Varejo Norte Forte do Brasil LTDA;Norte Forte do Brasil;99.118.159/0001-00;Comércio e Varejo;Pequena;Uberlândia;MG;2012-12-20;5468963.20;16;Ativa;2025-06-16
+EMP0457;Distribuidora Santa Clara Participações LTDA;Santa Clara Participações;99.514.195/0001-00;Distribuição de Produtos;Pequena;São Paulo;SP;1995-12-19;3930497.23;8;Ativa;2025-06-17
+EMP0458;Transportes Norte Forte Regional S.A.;Norte Forte Regional;99.963.484/0001-00;Transportes e Logística;Pequena;Joinville;SC;21/07/2009;8171069.09;35;Ativa;2025-06-21
+EMP0459;Engenharia de Manutenção Estrela do Sul Express LTDA;Estrela do Sul Express;99.675.515/0001-00;Prestação de Serviços;Pequena;Salvador;BA;2016-01-16;4832872.38;16;Ativa;2025-06-30
+EMP0460;Engenharia Aurora LTDA;Aurora;99.258.479/0001-00;Construção Civil;Pequena;Belo Horizonte;MG;2019-05-09;4467210.78;20;Ativa;2025-07-01
+EMP0461;Fazendas Vanguarda Global LTDA;Vanguarda Global;99.014.374/0001-00;Agronegócio;Pequena;Dourados;MS;2019-02-01;8043357.93;51;Ativa;2025-07-05
+EMP0462;Supermercados Águia Real LTDA;Águia Real;99.956.877/0001-00;Comércio e Varejo;Pequena;Londrina;PR;2014-12-09;;56;Ativa;2025-07-08
+EMP0463;Importadora Sol Nascente do Brasil S.A.;Sol Nascente do Brasil;99.864.000/0001-00;Distribuição de Produtos;Micro;Rio Verde;GO;2011-02-01;600000.00;3;Ativa;2025-07-09
+EMP0464;Fretes Jacarandá LTDA;Jacarandá;99.495.923/0001-00;Transportes e Logística;Micro;Campinas;SP;1999-07-28;600000.00;3;Ativa;2025-07-13
+EMP0465;Fretes Terra Nova Express LTDA;Terra Nova Express;99.265.406/0001-00;Transportes e Logística;Pequena;Belo Horizonte;MG;14-03-05;11711462.31;29;Ativa;2025-07-13
+EMP0466;Soluções Mirante S.A.;Mirante;99.949.829/0001-00;Prestação de Serviços;Pequena;Palmas;TO;2008-12-27;;14;Ativa;2025-07-22
+EMP0467;Atacado Aurora Industrial S.A.;Aurora Industrial;99.423.301/0001-00;Comércio e Varejo;Pequena;Campinas;SP;2003-08-20;14004876.41;39;Ativa;2025-07-23
+EMP0468;Incorporadora Santa Clara & Filhos LTDA;Santa Clara & Filhos;99.324.038/0001-00;Construção Civil;Média;;AM;2019-03-30;40205500.15;94;Ativa;2025-07-31
+EMP0469;Suprimentos Boa Vista Industrial LTDA;Boa Vista Industrial;99.434.977/0001-00;Distribuição de Produtos;Média;;Paraná;2002-02-10;17296747.39;98;Ativa;2025-08-02
+EMP0470;Atacado União S.A.;União;99.755.681/0001-00;COMÉRCIO E VAREJO;Pequena;Campo Grande;MS;2007-01-29;12698065.25;32;Ativa;2025-08-22
+EMP0471;Serviços Cruzeiro Regional S.A.;Cruzeiro Regional;99.332.959/0001-00;Prestação de Serviços;Média;Fortaleza;ce;2022-08-19;19740076.86;74;Ativa;2025-08-22
+EMP0472;Varejo Cruzeiro Participações LTDA;Cruzeiro Participações;99.493.152/0001-00;Comércio e Varejo;Pequena;Florianópolis;sc;2019-12-19;;98;Ativa;2025-08-28
+EMP0473;Plásticos Estrela do Sul Global LTDA;Estrela do Sul Global;99.013.408/0001-00;Indústria;Pequena;Caxias do Sul;Rio Grande do Sul;19-06-20;5393251.89;13;Ativa;2025-08-28
+EMP0474;Supermercados Três Rios S.A.;Três Rios;99.457.909/0001-00;Comércio e Varejo;Pequena;Brasília;DF;2004-12-13;3226625.76;19;Ativa;2025-09-14
+EMP0475;Fretes Imperial & Filhos LTDA;Imperial & Filhos;99.401.084/0001-00;Transportes e Logística;Pequena;São Paulo;SP;1996-11-27;2567719.76;8;Ativa;2025-09-14
+EMP0476;Engenharia de Manutenção Delta Global LTDA;Delta Global;99.699.808/0001-00;Prestação de Serviços;Pequena;Porto Alegre;RS;2001-02-13;7429553.85;16;Ativa;2025-09-14
+EMP0477;Agroindustrial Mirante LTDA;Mirante;99.772.038/0001-00;Agronegócio;Pequena;Rio de Janeiro;RJ;1999-01-06;8576110.12;50;Ativa;2025-09-16
+EMP0478;Agropecuária Cruzeiro S.A.;Cruzeiro;99.100.511/0001-00;Agronegócio;Pequena;Sinop;MT;1998-04-20;4.851.320,31;15;Suspensa;2025-09-20
+EMP0479;Magazine Imperial Premium LTDA;Imperial Premium;99.767.217/0001-00;Comércio e Varejo;Micro;Belém;PA;1999-06-15;2249188.27;10;Ativa;2025-09-21
+EMP0480;Logística União Participações LTDA;União Participações;99.902.899/0001-00;Transportes e Logística;Pequena;Ribeirão Preto;SP;2003-07-31;4320946.24;13;Ativa;2025-09-28
+EMP0481;Sementes Alvorada LTDA;Alvorada;99.233.071/0001-00;Agronegócio;Pequena;Uberaba;MG;2005-07-10;;9;Ativa;2025-10-02
+EMP0482;Metalúrgica Rio Claro Express LTDA;Rio Claro Express;99.429.182/0001-00;Indústria;Micro;Uberlândia;MG;1998-05-06;2133700.29;13;Ativa;04-10-25
+EMP0483;Importadora União LTDA;União;99.789.397/0001-00;Distribuição de Produtos;Média;Rio de Janeiro;RJ;2004-06-25;38712478.93;229;Suspensa;2025-10-16
+EMP0484;Magazine Porto Seguro Express LTDA;Porto Seguro Express;99.260.413/0001-00;Comércio e Varejo;Pequena;Recife;PE;2012-06-03;4801308.36;18;Ativa;2025-10-16
+EMP0485;Tecnologia Colina Verde LTDA;Colina Verde;99.853.698/0001-00;Prestação de Serviços;Pequena;Maringá;PR;2008-12-15;8271717.55;51;Ativa;2025-10-25
+EMP0486;Fretes União & Filhos S.A.;União & Filhos;99.890.730/0001-00;Transportes e Logística;Micro;Belo Horizonte;MG;2020-10-27;R$ 651.514,84;4;Ativa;2025-10-29
+EMP0487;Plásticos Estrela do Sul LTDA;Estrela do Sul;99.358.018/0001-00;Indústria;Micro;;São Paulo;1995-07-11;1617121.00;7;Ativa;2025-11-04
+EMP0488;Rodoviária Ipê Amarelo & Filhos S.A.;Ipê Amarelo & Filhos;99.407.953/0001-00;Transportes e Logística;Pequena;;MT;2012-10-22;3623284.78;10;Ativa;2025-11-05
+EMP0489;Engenharia Alvorada do Brasil S.A.;Alvorada do Brasil;99.714.126/0001-00;Construção Civil;Média;Porto Alegre;RS;2003-01-05;;135;Ativa;2025-11-07
+EMP0490;Engenharia de Manutenção Central S.A.;Central;99.845.510/0001-00;Prestação de Serviços;Micro;;ES;1995-07-28;1785723.54;5;Ativa;2025-11-08
+EMP0491;Distribuidora Central Industrial S.A.;Central Industrial;99.848.158/0001-00;Distribuição de Produtos;Pequena;;AM;08-06-21;R$ 4.912.308,89;23;Ativa;2025-11-19
+EMP0492;Comercial Sol Nascente LTDA;Sol Nascente;99.589.838/0001-00;Comércio e Varejo;Média-Grande;Vitória;ES;1995-05-11;207555370.70;1206;Ativa;2025-11-27
+EMP0493;Metalúrgica Brasil Sul LTDA;Brasil Sul;99.450.974/0001-00;Indústria;Pequena;Maringá;PR;2001-09-04;4182572.29;14;Ativa;2025-12-14
+EMP0494;Metalúrgica Imperial Global LTDA;Imperial Global;99.174.220/0001-00;Indústria;Micro;Palmas;TO;2008-05-01;1113260.15;4;Ativa;2025-12-22
+EMP0495;Agroindustrial Rio Claro LTDA;Rio Claro;99.172.764/0001-00;Agronegócio;Pequena;Niterói;RJ;2012-08-03;7430519.01;19;Ativa;2025-12-27
+EMP0496;Fretes Cruzeiro Express LTDA;Cruzeiro Express;99.588.843/0001-00;Transportes e Logística;Média;São Paulo;SP;2022-07-29;21742650.89;52;Ativa;2026-01-03
+EMP0497;Terraplenagem Campo Belo LTDA;Campo Belo;99.565.009/0001-00;Construção Civil;Pequena;Salvador;BA;16/06/2020;12007030.22;30;Ativa;2026-01-23
+EMP0498;Componentes Boa Vista & Filhos LTDA;Boa Vista & Filhos;99.600.019/0001-00;Indústria;Pequena;Vitória;ES;2012-10-05;R$ 6.917.996,30;27;Suspensa;2026-02-02
+EMP0499;Tecnologia Atlântica LTDA;Atlântica;99.619.430/0001-00;Prestação de Serviços;Média;Vitória;ES;1999-09-12;33712200.39;83;Ativa;2026-02-04
+EMP0500;Magazine Santa Clara S.A.;Santa Clara;99.751.331/0001-00;Comércio e Varejo;Pequena;Caxias do Sul;RS;2022-04-03;4711033.03;15;Ativa;2026-02-09
+EMP0120;Tecnologia Atlântica S.A.;Atlântica;99.120.553/0001-00;Prestação de Serviços;Pequena;Belo Horizonte;MG;2015-11-02;9675022.89;21;Ativa;2023-06-29
+EMP0453;Atacado Imperial Participações S.A.;Imperial Participações;99.611.040/0001-00;Comércio e Varejo;Micro;Maringá;PR;2003-04-13;1136778.37;3;Ativa;2025-06-11
+EMP0243;Lojas Serra Dourada Premium LTDA;Serra Dourada Premium;99.118.850/0001-00;Comércio e Varejo;Micro;Belo Horizonte;MG;2021-06-04;1823944.22;6;Ativa;2024-01-18
+EMP0399;Logística Estrela do Sul Industrial LTDA;Estrela do Sul Industrial;99.431.475/0001-00;Transportes e Logística;Pequena;Curitiba;PR;2020-11-16;3737664.35;20;Ativa;2024-12-24
+EMP0426;Transportes Sol Nascente Participações LTDA;Sol Nascente Participações;99.015.561/0001-00;Transportes e Logística;Micro;Goiânia;GO;2018-11-28;1493124.62;5;Ativa;2025-03-15
+EMP0194;Embalagens Nova Era Global LTDA;Nova Era Global;99.691.523/0001-00;Indústria;Pequena;Londrina;PR;2001-08-29;5252716.95;12;Ativa;2023-11-11
+EMP0071;Sementes Terra Nova Premium S.A.;Terra Nova Premium;99.594.256/0001-00;Agronegócio;Pequena;Ribeirão Preto;SP;2007-04-20;8071463.81;32;Ativa;2023-04-12
+EMP0155;Empreendimentos Brasil Sul LTDA;Brasil Sul;99.142.587/0001-00;Construção Civil;Pequena;Curitiba;PR;2008-05-21;3360011.38;8;Ativa;2023-08-18
+EMP0171;Agropecuária União LTDA;União;99.232.186/0001-00;Agronegócio;Pequena;Cuiabá;MT;2014-05-06;14104684.77;32;Ativa;2023-09-18
+EMP0084;Consultoria Porto Seguro LTDA;Porto Seguro;99.039.394/0001-00;Prestação de Serviços;Média;Ribeirão Preto;SP;2016-05-22;18123148.63;62;Ativa;2023-04-27
+EMP0225;Armazéns Mirante Industrial LTDA;Mirante Industrial;99.975.124/0001-00;Transportes e Logística;Pequena;Manaus;AM;2001-11-27;3402339.16;21;Ativa;2023-12-25
+EMP0497;Terraplenagem Campo Belo LTDA;Campo Belo;99.565.009/0001-00;Construção Civil;Pequena;Salvador;BA;2020-06-16;12007030.22;30;Ativa;2026-01-23
+EMP0203;Consultoria Três Rios LTDA;Três Rios;99.158.733/0001-00;Prestação de Serviços;Pequena;Campo Grande;MS;2019-12-05;9570264.32;52;Ativa;2023-11-25
+EMP0212;Varejo Delta Global LTDA;Delta Global;99.081.882/0001-00;Comércio e Varejo;Pequena;Caxias do Sul;RS;1996-11-08;2484700.69;7;Ativa;2023-12-03
+EMP0246;Cargas Sol Nascente S.A.;Sol Nascente;99.384.506/0001-00;Transportes e Logística;Média-Grande;Ribeirão Preto;SP;2013-12-24;109562016.81;270;Ativa;2024-01-22
+EMP0414;Consultoria Brasil Sul LTDA;Brasil Sul;99.802.431/0001-00;Prestação de Serviços;Pequena;Dourados;MS;2004-11-02;5645224.24;26;Ativa;2025-02-08
+EMP0377;Lojas União Express LTDA;União Express;99.150.263/0001-00;Comércio e Varejo;Pequena;Ribeirão Preto;SP;1996-07-09;6183618.27;20;Ativa;2024-10-18
+EMP0023;Soluções Sol Nascente S.A.;Sol Nascente;99.024.219/0001-00;Prestação de Serviços;Pequena;Belo Horizonte;MG;2019-05-02;9991700.85;29;Ativa;2023-02-07
+EMP0198;Supermercados Rio Claro LTDA;Rio Claro;99.133.951/0001-00;Comércio e Varejo;Pequena;Curitiba;PR;2008-06-13;10766390.83;37;Ativa;2023-11-18
+EMP0303;Atacado Serra Dourada S.A.;Serra Dourada;99.088.921/0001-00;Comércio e Varejo;Micro;São Paulo;SP;2003-05-22;1568369.17;9;Ativa;2024-05-05
+EMP0495;Agroindustrial Rio Claro LTDA;Rio Claro;99.172.764/0001-00;Agronegócio;Pequena;Niterói;RJ;2012-08-03;7430519.01;19;Ativa;2025-12-27
+EMP0440;Lojas Progresso do Brasil S.A.;Progresso do Brasil;99.880.156/0001-00;Comércio e Varejo;Pequena;Goiânia;GO;2022-07-04;9697364.50;26;Ativa;2025-05-13
+EMP0180;Fretes Monte Azul LTDA;Monte Azul;99.828.580/0001-00;Transportes e Logística;Micro;Londrina;PR;2017-04-30;1245342.66;4;Ativa;2023-10-05
+EMP0124;Agroindustrial Horizonte LTDA;Horizonte;99.623.756/0001-00;Agronegócio;Micro;Vitória;ES;1995-02-17;1362172.11;3;Ativa;2023-07-06
+EMP0025;Cooperativa Agrícola Delta S.A.;Delta;99.921.122/0001-00;Agronegócio;Micro;Niterói;RJ;2007-05-14;1389364.90;3;Ativa;2023-02-07
+EMP0409;Distribuidora Litoral Global LTDA;Litoral Global;99.132.670/0001-00;Distribuição de Produtos;Micro;Rio de Janeiro;RJ;2011-11-06;1996510.26;4;Ativa;2025-01-24
+EMP0126;Tecnologia Monte Azul LTDA;Monte Azul;99.276.505/0001-00;Prestação de Serviços;Pequena;São Paulo;SP;2019-01-14;13551362.96;44;Ativa;2023-07-08
+EMP0199;Sementes União LTDA;União;99.660.134/0001-00;Agronegócio;Média;Ribeirão Preto;SP;2022-11-23;33893059.93;130;Ativa;2023-11-19
+EMP0361;Consultoria Boa Vista Participações S.A.;Boa Vista Participações;99.918.566/0001-00;Prestação de Serviços;Média;Rio Verde;GO;2019-01-10;20651397.29;127;Ativa;2024-09-13
+EMP0355;Metalúrgica Brasil Sul Premium LTDA;Brasil Sul Premium;99.782.758/0001-00;Indústria;Pequena;Uberlândia;MG;1997-04-11;7314261.85;18;Ativa;2024-09-01
+EMP0501;FRETES MONTE AZUL LTDA;Monte Azul;99.828.580/0001-00;Transportes e Logística;Micro;Londrina;PR;2017-04-30;1245342.66;4;Ativa;2023-10-05
+EMP0502;EMBALAGENS PORTO SEGURO PARTICIPAÇÕES LTDA;Porto Seguro Participações;99.978.895/0001-00;Indústria;Média;Uberlândia;MG;2014-11-20;71506514.76;270;Ativa;2025-05-19
+EMP0503;GRÃOS BRASIL SUL LTDA;Brasil Sul;99.304.636/0001-00;Agronegócio;Pequena;Sinop;MT;2007-04-08;7941322.94;20;Ativa;2023-08-27
+EMP0504;TECNOLOGIA RIO CLARO LTDA;Rio Claro;99.120.132/0001-00;Prestação de Serviços;Pequena;Londrina;PR;2004-01-01;7704729.40;24;Ativa;2023-02-11
+EMP0505;COMÉRCIO ATACADISTA TRÊS RIOS EXPRESS LTDA;Três Rios Express;99.518.695/0001-00;Distribuição de Produtos;Média;Campo Grande;MS;1998-01-26;20294341.05;84;Ativa;2024-01-26
+EMP0506;FACILITIES BRASIL SUL PARTICIPAÇÕES S.A.;Brasil Sul Participações;99.230.305/0001-00;Prestação de Serviços;Pequena;Vitória;ES;2020-01-04;4490811.64;13;Baixada;2023-07-07
+EMP0507;EMBALAGENS SANTA CLARA INDUSTRIAL LTDA;Santa Clara Industrial;99.981.575/0001-00;Indústria;Média;Niterói;RJ;2000-11-25;27873774.92;73;Ativa;2024-04-12
+EMP0508;GRÃOS SOL NASCENTE INDUSTRIAL LTDA;Sol Nascente Industrial;99.173.772/0001-00;Agronegócio;Micro;Rio Verde;GO;1996-03-08;630304.44;3;Ativa;2024-02-15
+EMP0509;ARMAZÉNS SOL NASCENTE S.A.;Sol Nascente;99.158.453/0001-00;Transportes e Logística;Média;Cuiabá;MT;1998-10-25;16487082.26;71;Ativa;2025-05-31
+EMP0510;VAREJO MIRANTE PREMIUM LTDA;Mirante Premium;99.885.308/0001-00;Comércio e Varejo;Pequena;Porto Alegre;RS;2020-01-26;6839444.41;21;Ativa;2023-02-25
+EMP0511;CONSULTORIA PORTO SEGURO LTDA;Porto Seguro;99.039.394/0001-00;Prestação de Serviços;Média;Ribeirão Preto;SP;2016-05-22;18123148.63;62;Ativa;2023-04-27
+EMP0512;EMBALAGENS PIONEIRA LTDA;Pioneira;99.349.449/0001-00;Indústria;Média;Curitiba;PR;1996-01-17;26167822.37;129;Ativa;2023-07-26
+EMP0513;ABASTECEDORA ALVORADA DO BRASIL LTDA;Alvorada do Brasil;99.661.584/0001-00;Distribuição de Produtos;Pequena;Porto Alegre;RS;1995-01-05;6887684.55;15;Ativa;2024-01-23
+EMP0514;CARGAS BRASIL SUL INDUSTRIAL LTDA;Brasil Sul Industrial;99.089.556/0001-00;Transportes e Logística;Pequena;Campo Grande;MS;2000-07-28;3291296.31;7;Ativa;2024-12-20
+EMP0515;TRANSPORTES ESTRELA DO SUL S.A.;Estrela do Sul;99.194.595/0001-00;Transportes e Logística;Média;Brasília;DF;2012-06-08;18323235.29;72;Ativa;2023-09-04
+EMP0516;CONSTRUTORA PIONEIRA LTDA;Pioneira;99.386.029/0001-00;Construção Civil;Pequena;Rio Verde;GO;1995-01-25;13477585.96;46;Ativa;2023-02-22
+EMP0517;ENGENHARIA DE MANUTENÇÃO ESTRELA DO SUL PARTICIPAÇÕES LTDA;Estrela do Sul Participações;99.993.259/0001-00;Prestação de Serviços;Média;Belo Horizonte;MG;2020-03-20;16313143.80;39;Ativa;2024-07-24
+EMP0518;EMBALAGENS ATLÂNTICA REGIONAL LTDA;Atlântica Regional;99.325.984/0001-00;Indústria;Pequena;Cuiabá;MT;1995-02-07;3803517.51;8;Ativa;2023-03-23
+EMP0519;PRÉ-MOLDADOS VALE VERDE S.A.;Vale Verde;99.196.757/0001-00;Construção Civil;Pequena;Curitiba;PR;2009-01-18;4395648.17;17;Ativa;2023-06-30
+EMP0520;ABASTECEDORA NOVA ERA PARTICIPAÇÕES S.A.;Nova Era Participações;99.932.502/0001-00;Distribuição de Produtos;Micro;Vitória;ES;1996-01-08;1579814.61;8;Ativa;2023-01-17

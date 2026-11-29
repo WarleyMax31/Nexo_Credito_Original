@@ -1,0 +1,318 @@
+﻿renegociacao_id;contrato_id;data_renegociacao;saldo_anterior;valor_renegociado;novo_prazo_meses;nova_taxa_mensal;motivo_renegociacao;status_renegociacao
+REN0001;CTR0018;2023-10-10;1711600.00;1943564.94;18;2.47;Atraso de recebíveis de clientes;Concluída
+REN0002;CTR0024;2023-10-21;236100.00;271068.41;12;4.07;Atraso de recebíveis de clientes;Concluída
+REN0003;CTR0012;28/10/2023;99143.48;112949.65;6;4.35;Reestruturação de passivos;Concluída
+REN0004;CTR0047;2023-11-30;5940943.33;6758097.32;9;2.23;Eventos climáticos;Concluída
+REN0005;CTR0029;2023-12-05;568496.39;594605.29;6;1.89;Perda de contrato relevante;Descumprida
+REN0006;CTR0042;2023-12-18;1094754.13;1245117.43;36;2.42;Atraso de recebíveis de clientes;  Em  Andamento
+REN0007;CTR0059;2023-12-22;260900.00;275752.76;18;1.95;Queda de faturamento;Descumprida
+REN0008;CTR9011;2024-01-26;80498.70;83248.60;9;4.27;Reestruturação de passivos;Descumprida
+REN0009;CTR0054;2024-02-27;1666971.70;1826416.03;36;3.87;Queda de faturamento;Em Andamento
+REN0010;CTR0027;2024-03-02;936562.96;973186.15;6;4.00;Eventos climáticos;Concluída
+REN0011;CTR0115;2024-03-06;296307.15;303931.16;36;1.35;Perda de contrato relevante;Em Andamento
+REN0012;CTR0088;2024-03-16;140087.81;157090.35;6;2.93;Reestruturação de passivos;concluída
+REN0013;CTR0021;2024-03-19;1548231.95;R$ 1.626.556,82;24;1.98;Queda de faturamento;Descumprida
+REN0014;CTR0053;2024-03-20;66860.25;69.363,08;6;3.33;Sazonalidade do setor;Concluída
+REN0015;CTR0019;2024-03-22;R$ 3.282,07;3588.35;36;2.79;Perda de contrato relevante;Em Andamento
+REN0016;CTR0044;2024-03-30;43052.91;45743.51;9;2.74;Eventos climáticos;Descumprida
+REN0017;CTR0143;2024-04-08;27745.55;31422.30;24;1.59;Atraso de recebíveis de clientes;Descumprida
+REN0018;CTR0100;09/04/2024;75839.57;84045.06;6;2.65;Queda de faturamento;Descumprida
+REN0019;CTR0041;2024-04-20;370009.68;425053.64;6;3.70;Atraso de recebíveis de clientes;Concluída
+REN0020;CTR0092;2024-04-21;249791.10;286955.09;12;1.40;Sazonalidade do setor;descumprida
+REN0021;CTR0155;2024-05-01;243800.00;255191.27;24;1.85;Queda de faturamento;DESCUMPRIDA
+REN0022;CTR0010;2024-05-10;5644.85;5867.82;36;2.62;Atraso de recebíveis de clientes;Em Andamento
+REN0023;CTR0061;2024-05-19;5.980.764,61;6743237.39;36;1.37;Perda de contrato relevante;Em Andamento
+REN0024;CTR0079;2024-05-23;108795.06;34055.05;24;3.24;Sazonalidade do setor;Concluída
+REN0025;CTR0098;24-05-24;144521.89;162784.55;6;3.30;Eventos climáticos;Concluída
+REN0026;CTR0114;2024-05-26;19320.88;21.312,26;36;2.86;Eventos climáticos;Em Andamento
+REN0027;CTR0045;2024-06-01;184811.95;192856.88;12;4.25;Reestruturação de passivos;Concluída
+REN0028;CTR0065;2024-06-04;244412.97;255103.06;24;2.38;Perda de contrato relevante;Descumprida
+REN0029;CTR9002;2024-06-05;1881553.42;1937915.85;24;2.63;Reestruturação de passivos;Descumprida
+REN0030;CTR0189;2024-06-24;44654.16;49790.32;12;2.97;Sazonalidade do setor;concluída
+REN0031;CTR0204;2024-06-26;119721.18;126324.19;6;3.92;Atraso de recebíveis de clientes;Descumprida
+REN0032;CTR0203;2024-06-28;449465.46;472245.04;24;3.26;Eventos climáticos;Descumprida
+REN0033;CTR0080;2024-06-30;136651.47;55622.35;6;1.94;Sazonalidade do setor;Descumprida
+REN0034;CTR9001;2024-07-01;199863.83;228219.83;9;4.62;Queda de faturamento;Concluída
+REN0035;CTR0016;2024-07-06;384516.27;403151.63;12;2.28;Queda de faturamento;Concluída
+REN0036;CTR0048;09/07/2024;1329203.54;1370555.28;9;2.32;Sazonalidade do setor;Concluída
+REN0037;CTR0198;2024-07-09;81146.02;89244.16;18;3.75;Reestruturação de passivos;Descumprida
+REN0038;CTR0052;2024-07-12;104247.39;119361.17;36;4.07;Reestruturação de passivos;em andamento
+REN0039;CTR0131;2024-07-21;53607.48;13349.20;9;3.70;Queda de faturamento;Descumprida
+REN0040;CTR0159;2024-07-22;34490.82;36155.48;6;4.07;Queda de faturamento;Concluída
+REN0041;CTR0262;2024-07-27;395264.31;439260.24;12;2.73;Queda de faturamento;Descumprida
+REN0042;CTR0012;2024-07-28;45556.31;47093.08;24;4.60;Sazonalidade do setor;Concluída
+REN0043;CTR0107;2024-07-29;846644.78;924286.36;18;1.72;Perda de contrato relevante;Descumprida  
+REN0044;CTR0118;2024-07-30;759084.91;794186.33;36;3.35;Reestruturação de passivos;Em Andamento
+REN0045;CTR0245;2024-08-01;338432.45;364827.49;9;3.33;Reestruturação de passivos;concluída
+REN0046;CTR0035;2024-08-03;14092.49;5018.86;18;3.73;Perda de contrato relevante;Descumprida
+REN0047;CTR0181;2024-08-12;115221.63;127644.76;12;1.88;Atraso de recebíveis de clientes;  Descumprida
+REN0048;CTR0097;2024-08-14;187808.00;206685.59;18;2.82;Reestruturação de passivos;Concluída
+REN0049;CTR0276;2024-08-14;146978.67;164356.51;24;2.52;Eventos climáticos;Descumprida
+REN0050;CTR0100;2024-08-17;16.083,67;17941.05;18;2.98;Atraso de recebíveis de clientes;Concluída
+REN0051;CTR0130;2024-08-23;382866.14;392266.49;18;3.09;Queda de faturamento;descumprida
+REN0052;CTR0121;2024-08-27;268.230,21;286016.25;36;2.91;Reestruturação de passivos;Em Andamento
+REN0053;CTR9015;2024-08-28;11985.09;13779.30;9;1.60;Reestruturação de passivos;Descumprida
+REN0054;CTR0033;2024-09-05;1597401.92;1.708.976,31;18;2.19;Perda de contrato relevante;Concluída
+REN0055;CTR0082;2024-09-05;144341.22;157.372,96;9;2.79;Queda de faturamento;Descumprida
+REN0056;CTR0251;2024-09-05;784981.16;841740.18;6;2.63;Sazonalidade do setor;Concluída
+REN0057;CTR0021;2024-09-10;464239.96;523916.31;9;2.16;Atraso de recebíveis de clientes;Concluída
+REN0058;CTR0249;2024-09-12;244199.36;252536.66;18;2.00;Eventos climáticos;Descumprida
+REN0059;CTR0098;2024-09-17;120580.26;35105.61;24;3.23;Atraso de recebíveis de clientes;Concluída
+REN0060;CTR0246;2024-09-19;64173.15;67243.11;9;2.05;Reestruturação de passivos;Descumprida
+REN0061;CTR0158;21/09/2024;390571.21;401242.37;18;1.48;Atraso de recebíveis de clientes;Descumprida
+REN0062;CTR0170;2024-09-21;8498.43;9032.28;18;3.78;Perda de contrato relevante;Concluída
+REN0063;CTR0178;2024-09-24;29258.96;32350.46;9;4.67;Reestruturação de passivos;Descumprida
+REN0064;CTR0123;2024-09-25;101696.99;105912.57;12;3.34;Queda de faturamento;Concluída
+REN0065;CTR0173;2024-09-27;12093.72;13406.85;6;2.76;Eventos climáticos;Concluída
+REN0066;CTR0301;2024-09-28;56090.47;19020.43;18;2.23;Perda de contrato relevante;Concluída
+REN0067;CTR0268;2024-09-29;611231.11;676746.09;24;2.13;Queda de faturamento;Concluída
+REN0068;CTR0156;2024-09-30;64707.61;70764.31;9;3.43;Reestruturação de passivos;Concluída
+REN0069;CTR0026;07-10-24;32214.88;35626.77;6;2.71;Reestruturação de passivos;Concluída
+REN0070;CTR0253;2024-10-08;380861.68;395996.00;6;4.55;Atraso de recebíveis de clientes;Concluída
+REN0071;CTR0211;2024-10-09;193987.04;201234.44;12;2.70;Reestruturação de passivos;Concluída
+REN0072;CTR0113;2024-10-20;2553841.43;2.829.381,90;12;4.04;Perda de contrato relevante;Concluída
+REN0073;CTR0227;2024-10-20;514233.69;232081.41;18;4.79;Sazonalidade do setor;Descumprida
+REN0074;CTR0017;2024-10-22;31030.70;31971.67;12;2.46;Sazonalidade do setor;Concluída
+REN0075;CTR0159;24-10-24;9110.92;9854.37;36;3.94;Perda de contrato relevante;Em Andamento
+REN0076;CTR0193;2024-10-24;20327.57;22455.78;18;3.18;Eventos climáticos;Concluída
+REN0077;CTR0280;2024-10-27;429785.29;R$ 473.933,80;24;2.79;Perda de contrato relevante;Em Andamento
+REN0078;CTR0076;2024-10-28;12929.09;14218.80;18;2.01;Perda de contrato relevante;Concluída
+REN0079;CTR0165;2024-10-28;R$ 146.806,57;167904.27;6;1.23;Queda de faturamento;Concluída
+REN0080;CTR0048;2024-11-01;1113315.86;1.183.396,09;36;2.14;Sazonalidade do setor;Em Andamento
+REN0081;CTR0332;2024-11-05;1829382.15;2102288.81;9;2.42;Queda de faturamento;Descumprida
+REN0082;CTR0143;2024-11-07;13310.45;13986.50;6;1.67;Reestruturação de passivos;Concluída  
+REN0083;CTR0203;2024-11-10;96217.76;108.110,60;36;3.82;Sazonalidade do setor;Em Andamento
+REN0084;CTR0051;2024-11-12;194008.83;208135.21;9;2.26;Queda de faturamento;Concluída
+REN0085;CTR0245;2024-11-12;221307.08;253033.44;6;3.47;Reestruturação de passivos;descumprida
+REN0086;CTR0215;2024-11-13;5901.19;6422.29;24;2.11;Perda de contrato relevante;Em Andamento
+REN0087;CTR0356;14/11/2024;928687.99;1005009.17;6;2.03;Queda de faturamento;Concluída
+REN0088;CTR0381;2024-11-20;117722.86;129759.29;12;1.73;Sazonalidade do setor;CONCLUÍDA
+REN0089;CTR0254;2024-11-21;R$ 168.821,08;172384.07;6;1.46;Sazonalidade do setor;Concluída
+REN0090;CTR0185;23/11/2024;60331.21;64389.87;36;2.03;Reestruturação de passivos;Em Andamento
+REN0091;CTR0244;2024-12-03;41007.24;42525.58;6;2.79;Queda de faturamento;Concluída
+REN0092;CTR0337;08/12/2024;166116.89;171289.51;9;3.14;Reestruturação de passivos;Descumprida
+REN0093;CTR0016;2024-12-13;179.715,51;194455.53;6;1.95;Sazonalidade do setor;Concluída
+REN0094;CTR0187;2024-12-16;1837820.49;1876720.54;24;1.32;Reestruturação de passivos;Em Andamento
+REN0095;CTR0161;2024-12-18;88100.06;94370.93;9;2.06;Atraso de recebíveis de clientes;CONCLUÍDA
+REN0096;CTR0251;2024-12-19;617743.64;630325.09;36;2.59;Perda de contrato relevante;Em Andamento
+REN0097;CTR0357;2024-12-25;427.606,67;455125.41;36;4.77;Queda de faturamento;Em Andamento
+REN0098;CTR0340;27/12/2024;8874.31;10068.65;12;2.19;Eventos climáticos;Concluída
+REN0099;CTR0355;28-12-24;250353.43;258512.00;12;2.48;Atraso de recebíveis de clientes;Concluída
+REN0100;CTR9013;2025-01-09;52454.45;56179.68;18;5.15;Eventos climáticos;Descumprida
+REN0101;CTR0333;2025-01-10;509770.24;547736.05;6;3.77;Eventos climáticos;Descumprida
+REN0102;CTR0368;2025-01-13;355965.93;392673.50;18;1.82;Sazonalidade do setor;Concluída
+REN0103;CTR0406;2025-01-14;138673.75;144282.77;24;1.68;Atraso de recebíveis de clientes;Em Andamento
+REN0104;CTR0318;2025-01-20;R$ 17.797,11;20370.37;18;3.59;Atraso de recebíveis de clientes;Concluída
+REN0105;CTR9016;2025-01-21;152512.45;169359.05;36;2.58;Atraso de recebíveis de clientes;Em Andamento
+REN0106;CTR0130;2025-01-23;240165.44;268172.87;36;2.92;Reestruturação de passivos;Em Andamento
+REN0107;CTR0239;2025-02-02;109046.58;114779.39;24;4.58;Sazonalidade do setor;Descumprida
+REN0108;CTR0280;2025-02-04;R$ 193.647,42;199076.28;18;2.36;Eventos climáticos;Concluída
+REN0109;CTR0290;2025-02-07;83942.72;88197.82;24;2.93;Queda de faturamento;Em Andamento
+REN0110;CTR0228;2025-02-09;425095.58;488486.75;9;2.69;Queda de faturamento;Concluída
+REN0111;CTR0449;2025-02-10;20.472,49;21403.77;18;3.47;Reestruturação de passivos;Concluída
+REN0112;CTR0374;2025-02-11;97928.92;105067.64;9;3.27;Eventos climáticos;Concluída
+REN0113;CTR0011;2025-02-12;6160.62;6495.67;6;2.65;Atraso de recebíveis de clientes;Concluída
+REN0114;CTR0218;2025-02-15;100554.41;104868.11;12;4.10;Perda de contrato relevante;Descumprida
+REN0115;CTR0265;2025-02-21;13825.76;14404.21;12;1.46;Atraso de recebíveis de clientes;Concluída
+REN0116;CTR0442;2025-02-22;814100.00;927014.82;18;1.80;Sazonalidade do setor;Descumprida
+REN0117;CTR0201;2025-02-25;R$ 334.373,04;373642.93;12;2.66;Atraso de recebíveis de clientes;Concluída
+REN0118;CTR0268;2025-02-25;440576.95;176450.73;24;1.73;Sazonalidade do setor;Descumprida
+REN0119;CTR0060;2025-02-27;18370.32;21018.57;36;2.57;Atraso de recebíveis de clientes;Em Andamento
+REN0120;CTR0076;2025-02-27;7473.15;8019.66;12;1.78;Reestruturação de passivos;Descumprida
+REN0121;CTR0066;2025-02-28;137679.96;153528.55;18;3.24;Perda de contrato relevante;Concluída
+REN0122;CTR0140;28-02-25;91239.01;96677.00;12;2.86;Queda de faturamento;Concluída
+REN0123;CTR0186;2025-03-02;79641.29;89135.76;12;2.72;Eventos climáticos;Descumprida
+REN0124;CTR0391;2025-03-04;30288.49;R$ 31.889,95;9;3.29;Queda de faturamento;Concluída
+REN0125;CTR0149;2025-03-06;67503.50;76470.65;18;3.49;Perda de contrato relevante;Concluída
+REN0126;CTR9010;2025-03-11;87447.41;90183.14;6;3.35;Sazonalidade do setor;Descumprida
+REN0127;CTR0319;2025-03-12;163.916,15;180150.63;9;2.26;Queda de faturamento;Concluída
+REN0128;CTR0399;2025-03-12;1308147.86;R$ 1.412.174,78;18;3.03;Atraso de recebíveis de clientes;Descumprida
+REN0129;CTR0415;20-03-25;8910.06;9512.14;24;4.11;Sazonalidade do setor;Em Andamento
+REN0130;CTR9004;2025-03-21;95021.39;104575.61;12;4.74;Atraso de recebíveis de clientes;Concluída
+REN0131;CTR0227;2025-03-21;417057.05;458309.36;9;4.63;Perda de contrato relevante;Descumprida
+REN0132;CTR0237;2025-03-22;122901.64;136612.43;6;1.65;Queda de faturamento;Concluída
+REN0133;CTR0195;23-03-25;20871.18;22737.93;12;2.03;Perda de contrato relevante;Concluída
+REN0134;CTR0457;2025-03-25;1617845.20;R$ 1.841.201,36;6;1.94;Perda de contrato relevante;Concluída
+REN0135;CTR0393;2025-03-30;2038163.78;2150869.57;12;2.41;Eventos climáticos;DESCUMPRIDA
+REN0136;CTR0444;2025-03-30;139833.37;152773.64;6;4.26;Atraso de recebíveis de clientes;Concluída
+REN0137;CTR0255;2025-03-31;707050.88;747403.99;12;1.98;Sazonalidade do setor;Concluída
+REN0138;CTR0189;2025-04-06;9306.37;10229.35;12;2.94;Queda de faturamento;Concluída
+REN0139;CTR0456;2025-04-07;36749.06;42214.19;9;2.62;Eventos climáticos;Descumprida
+REN0140;CTR0216;2025-04-12;710544.62;758801.53;12;2.19;Perda de contrato relevante;Concluída
+REN0141;CTR0293;2025-04-12;441220.00;450615.85;24;2.54;Perda de contrato relevante;Em Andamento
+REN0142;CTR0308;2025-04-12;13366.08;15211.17;24;2.10;Sazonalidade do setor;Em Andamento
+REN0143;CTR0487;2025-04-12;102519.83;114628.24;24;4.14;Perda de contrato relevante;Em Andamento
+REN0144;CTR0358;2025-04-17;307196.99;336275.17;9;2.98;Queda de faturamento;Descumprida
+REN0145;CTR0361;2025-04-20;20576.68;22858.21;18;1.48;Sazonalidade do setor;Descumprida
+REN0146;CTR0063;2025-04-22;31.675,93;32625.67;12;2.45;Reestruturação de passivos;Concluída
+REN0147;CTR0443;2025-04-23;34167.79;36416.66;6;2.75;Reestruturação de passivos;Concluída
+REN0148;CTR0470;2025-04-27;591463.81;660909.58;9;2.94;Eventos climáticos;Concluída
+REN0149;CTR0298;2025-04-28;197690.67;56404.93;12;1.70;Atraso de recebíveis de clientes;Concluída
+REN0150;CTR0223;2025-04-29;138525.18;142364.27;18;3.87;Queda de faturamento;Em Andamento
+REN0151;CTR0362;2025-05-07;17.378,25;19078.55;18;1.81;Queda de faturamento;Em Andamento
+REN0152;CTR0508;2025-05-08;850980.04;907255.96;6;2.31;Reestruturação de passivos;Concluída
+REN0153;CTR0225;2025-05-20;831.686,20;887955.27;6;3.09;Perda de contrato relevante;Concluída
+REN0154;CTR9012;2025-05-21;14597.88;16427.80;12;2.29;Atraso de recebíveis de clientes;Concluída
+REN0155;CTR0449;2025-05-21;18.715,83;20574.10;18;4.01;Atraso de recebíveis de clientes;Em Andamento
+REN0156;CTR0388;2025-05-26;94239.48;100007.85;12;3.01;Queda de faturamento;Descumprida
+REN0157;CTR0060;2025-05-29;4770.15;5110.49;36;2.81;Eventos climáticos;Em Andamento
+REN0158;CTR0484;2025-06-02;330812.50;352.204,14;36;3.67;Perda de contrato relevante;Descumprida
+REN0159;CTR0328;2025-06-04;27472.49;30925.48;18;4.71;Sazonalidade do setor;Em Andamento
+REN0160;CTR0396;05-06-25;7055381.17;7196753.66;6;1.89;Sazonalidade do setor;Concluída
+REN0161;CTR0526;2025-06-07;1582600.51;1.676.662,46;6;2.33;Perda de contrato relevante;Concluída
+REN0162;CTR0391;2025-06-09;24607.41;6503.69;12;2.94;Sazonalidade do setor;Concluída
+REN0163;CTR0051;2025-06-11;154.593,69;177074.94;18;2.27;Atraso de recebíveis de clientes;Em Andamento
+REN0164;CTR0341;2025-06-12;43.255,92;45938.59;6;3.50;Atraso de recebíveis de clientes;Concluída
+REN0165;CTR0098;2025-06-13;34334.39;38683.48;9;2.74;Queda de faturamento;Concluída
+REN0166;CTR0004;2025-06-14;609356.78;622306.39;12;2.32;Reestruturação de passivos;Concluída
+REN0167;CTR0246;2025-06-15;7719.72;7971.27;36;1.78;Queda de faturamento;Em Andamento
+REN0168;CTR0286;2025-06-22;8438.37;8675.93;6;4.17;Reestruturação de passivos;  Concluída
+REN0169;CTR9003;2025-06-23;30836.63;32340.93;9;3.32;Sazonalidade do setor;Concluída
+REN0170;CTR0461;25-06-25;16929.87;19346.15;9;1.48;Eventos climáticos;Concluída
+REN0171;CTR0268;2025-06-26;329772.99;376982.88;36;1.82;Eventos climáticos;Em Andamento
+REN0172;CTR0290;2025-07-02;55116.72;60940.69;6;2.81;Perda de contrato relevante;Concluída
+REN0173;CTR0358;2025-07-16;184009.81;210544.47;18;3.42;Eventos climáticos;Em Andamento  
+REN0174;CTR0501;2025-07-18;71798.07;77122.63;9;2.12;Queda de faturamento;  Concluída
+REN0175;CTR0389;2025-07-21;79744.01;88437.97;36;3.05;Eventos climáticos;Em Andamento  
+REN0176;CTR0366;2025-07-22;187760.11;209328.08;24;3.77;Perda de contrato relevante;Em Andamento
+REN0177;CTR0487;26/07/2025;70583.85;78242.63;12;4.33;Sazonalidade do setor;Concluída
+REN0178;CTR0465;2025-07-28;40375.46;45196.29;36;1.78;Reestruturação de passivos;em andamento
+REN0179;CTR0349;2025-08-14;41271.83;44.605,62;9;2.61;Atraso de recebíveis de clientes;Descumprida
+REN0180;CTR0510;2025-08-14;8498.44;9735.18;24;2.93;Reestruturação de passivos;Em Andamento
+REN0181;CTR0352;2025-08-16;404707.21;421234.02;12;2.11;Reestruturação de passivos;Descumprida
+REN0182;CTR0151;2025-08-26;280106.65;315017.09;24;3.19;Reestruturação de passivos;Em Andamento
+REN0183;CTR0363;2025-08-28;42872.41;15291.53;18;4.41;Atraso de recebíveis de clientes;Descumprida
+REN0184;CTR0299;2025-08-29;9007.02;10282.65;6;1.65;Eventos climáticos;Concluída
+REN0185;CTR0447;2025-09-02;749942.70;861361.27;6;3.42;Queda de faturamento;Descumprida
+REN0186;CTR0253;2025-09-06;133434.59;51454.30;9;4.30;Perda de contrato relevante;Concluída
+REN0187;CTR0444;2025-09-14;R$ 129.671,71;141179.55;24;4.68;Sazonalidade do setor;Em Andamento
+REN0188;CTR0570;2025-09-14;153663.98;174776.78;24;4.95;Sazonalidade do setor;Em Andamento
+REN0189;CTR0546;2025-09-15;2350589.35;2617629.11;18;2.03;Eventos climáticos;Em Andamento
+REN0190;CTR0275;20/09/2025;213574.41;227240.13;18;1.39;Queda de faturamento;Em Andamento
+REN0191;CTR0569;2025-09-21;40488.04;43479.29;12;3.37;Sazonalidade do setor;Concluída
+REN0192;CTR0508;2025-09-24;682781.05;745293.13;36;2.31;Queda de faturamento;Em Andamento
+REN0193;CTR0356;08-10-25;420930.64;473540.39;24;2.22;Reestruturação de passivos;Em Andamento
+REN0194;CTR0520;2025-10-08;235532.51;R$ 241.371,14;9;2.47;Queda de faturamento;Concluída
+REN0195;CTR0428;12/10/2025;373193.31;382749.71;12;4.37;Queda de faturamento;Concluída
+REN0196;CTR0290;2025-10-13;35840.70;37614.52;18;2.42;Sazonalidade do setor;Em Andamento
+REN0197;CTR0400;2025-10-13;1126331.35;1248455.82;36;3.19;Atraso de recebíveis de clientes;Em Andamento
+REN0198;CTR0437;2025-10-13;15021.57;16737.16;9;2.44;Atraso de recebíveis de clientes;Concluída
+REN0199;CTR0244;2025-10-14;31680.09;33961.40;36;2.66;Reestruturação de passivos;Em Andamento
+REN0200;CTR0573;2025-10-15;301995.06;310954.53;18;3.47;Eventos climáticos;Em Andamento
+REN0201;CTR0048;2025-10-17;97045.01;104781.00;12;2.31;Queda de faturamento;Descumprida
+REN0202;CTR0483;22/10/2025;122230.80;134054.11;6;3.16;Atraso de recebíveis de clientes;Descumprida
+REN0203;CTR0522;2025-10-23;1037802.08;1126164.79;9;2.33;Reestruturação de passivos;Descumprida
+REN0204;CTR9006;2025-10-24;28497.92;32766.98;36;1.84;Reestruturação de passivos;Em Andamento
+REN0205;CTR0457;2025-10-25;688499.00;R$ 737.577,73;18;1.87;Atraso de recebíveis de clientes;Em Andamento
+REN0206;CTR0532;2025-10-28;60524.26;67287.53;12;2.41;Reestruturação de passivos;Em Andamento
+REN0207;CTR0454;2025-10-30;27212.34;28.963,47;24;4.04;Queda de faturamento;Descumprida
+REN0208;CTR0243;2025-11-02;8337.59;9191.73;6;4.72;Reestruturação de passivos;Descumprida
+REN0209;CTR0368;2025-11-07;R$ 160.323,52;163878.39;18;1.78;Sazonalidade do setor;Em Andamento
+REN0210;CTR0544;2025-11-07;309675.33;333955.65;36;3.03;Eventos climáticos;Descumprida
+REN0211;CTR0497;2025-11-08;78608.57;84074.76;24;1.76;Atraso de recebíveis de clientes;Descumprida
+REN0212;CTR0227;2025-11-11;268765.47;297595.93;24;4.13;Queda de faturamento;Descumprida  
+REN0213;CTR0549;2025-11-11;16584.76;18547.06;6;2.60;Sazonalidade do setor;Concluída
+REN0214;CTR0439;2025-11-15;100.858,17;111465.68;24;1.72;Perda de contrato relevante;Em Andamento
+REN0215;CTR0484;2025-11-17;61027.30;63096.41;6;3.85;Perda de contrato relevante;Descumprida
+REN0216;CTR0590;2025-11-19;33560.65;35030.06;6;3.14;Reestruturação de passivos;Descumprida
+REN0217;CTR0536;2025-11-22;151086.27;164732.26;18;3.00;Atraso de recebíveis de clientes;Em Andamento
+REN0218;CTR0414;2025-11-26;238021.33;265489.48;18;1.94;Eventos climáticos;Em Andamento
+REN0219;CTR0187;2025-12-02;622319.34;670338.49;12;1.50;Sazonalidade do setor;Em Andamento
+REN0220;CTR0567;2025-12-09;1369146.10;1494528.92;12;1.26;Sazonalidade do setor;Em Andamento
+REN0221;CTR0094;2025-12-10;7202.40;7447.68;24;1.41;Perda de contrato relevante;Em Andamento  
+REN0222;CTR0334;2025-12-12;461533.81;R$ 482.843,71;24;1.87;Perda de contrato relevante;Em Andamento
+REN0223;CTR0511;2025-12-12;1766241.27;1993356.02;9;1.48;Reestruturação de passivos;Concluída  
+REN0224;CTR0555;2025-12-12;98.972,49;106915.58;12;3.48;Queda de faturamento;Em Andamento
+REN0225;CTR0609;2025-12-17;486207.67;543237.82;24;3.21;Eventos climáticos;Em Andamento
+REN0226;CTR0465;18/12/2025;15785.95;16712.52;36;1.46;Eventos climáticos;Em Andamento
+REN0227;CTR0479;18/12/2025;113662.80;116421.90;9;2.68;Atraso de recebíveis de clientes;Concluída
+REN0228;CTR0571;2025-12-18;211924.50;229597.23;24;2.27;Perda de contrato relevante;Em Andamento
+REN0229;CTR0275;2025-12-22;158929.83;177543.79;24;1.56;Reestruturação de passivos;Em Andamento
+REN0230;CTR0105;25/12/2025;234427.99;249816.12;6;2.79;Sazonalidade do setor;Descumprida
+REN0231;CTR0383;2025-12-26;469215.07;491695.27;6;1.26;Queda de faturamento;Descumprida
+REN0232;CTR0584;2026-01-03;82450.80;91423.79;18;1.91;Eventos climáticos;Descumprida
+REN0233;CTR0553;2026-01-07;5358.30;5894.53;24;3.45;Queda de faturamento;Em Andamento
+REN0234;CTR0599;2026-01-07;483400.00;520895.49;36;3.99;Atraso de recebíveis de clientes;Em Andamento
+REN0235;CTR0508;2026-01-09;496.395,25;555263.98;24;2.37;Perda de contrato relevante;Descumprida
+REN0236;CTR0618;2026-01-11;71.395,81;81225.25;6;1.43;Eventos climáticos;Concluída
+REN0237;CTR0299;2026-01-14;3.099,87;3530.54;6;1.73;Reestruturação de passivos;Concluída
+REN0238;CTR0496;2026-01-18;26924.97;28883.17;12;3.22;Sazonalidade do setor;Em Andamento
+REN0239;CTR9005;2026-01-26;86643.91;96379.97;6;1.98;Perda de contrato relevante;Concluída
+REN0240;CTR0595;2026-02-02;1811725.34;1.995.097,08;24;4.40;Eventos climáticos;Em Andamento
+REN0241;CTR0440;2026-02-03;3584787.98;4059341.73;36;2.69;Sazonalidade do setor;Em Andamento
+REN0242;CTR0428;2026-02-06;242729.29;58713.08;6;4.51;Perda de contrato relevante;Descumprida
+REN0243;CTR0341;07/02/2026;24412.82;26431.90;18;3.59;Eventos climáticos;Em Andamento
+REN0244;CTR0554;2026-02-28;7476.84;8.316,24;18;2.82;Queda de faturamento;Em Andamento
+REN0245;CTR9008;2026-03-05;103354.14;114081.88;12;1.98;Eventos climáticos;Descumprida
+REN0246;CTR0598;2026-03-08;1.399.546,66;1604010.84;9;3.00;Sazonalidade do setor;Em Andamento
+REN0247;CTR0523;2026-03-09;25237.61;26584.56;24;2.53;Sazonalidade do setor;Em Andamento
+REN0248;CTR0540;2026-03-12;3.723.068,39;4006737.29;18;2.32;Eventos climáticos;Em Andamento
+REN0249;CTR0473;2026-03-13;4042.36;4557.44;36;3.10;Perda de contrato relevante;em andamento
+REN0250;CTR0569;2026-03-15;11204.63;12033.77;9;3.31;Eventos climáticos;Em Andamento
+REN0251;CTR0491;2026-03-17;346646.82;378779.36;9;3.98;Atraso de recebíveis de clientes;Descumprida
+REN0252;CTR0449;18/03/2026;6121.67;6458.25;6;3.54;Eventos climáticos;Concluída
+REN0253;CTR9009;2026-03-19;2941.20;3250.59;6;2.19;Queda de faturamento;Concluída
+REN0254;CTR0403;2026-03-22;75557.77;79759.28;24;2.80;Queda de faturamento;Em Andamento
+REN0255;CTR0597;2026-03-26;108498.25;122122.65;18;4.58;Perda de contrato relevante;  Em  Andamento
+REN0256;CTR0579;30/03/2026;274008.47;306780.59;9;2.21;Eventos climáticos;Em Andamento
+REN0257;CTR0592;2026-03-30;851615.26;899217.55;24;2.63;Reestruturação de passivos;Em Andamento
+REN0258;CTR0178;2026-04-04;16981.84;19228.93;6;4.43;Atraso de recebíveis de clientes;Concluída
+REN0259;CTR0450;2026-04-06;R$ 1.471.593,15;1630676.13;18;2.41;Sazonalidade do setor;Descumprida
+REN0260;CTR0275;2026-04-16;81955.53;89465.56;24;1.71;Atraso de recebíveis de clientes;Em Andamento
+REN0261;CTR0658;2026-04-16;103553.15;111205.36;12;1.94;Atraso de recebíveis de clientes;Em Andamento
+REN0262;CTR0631;2026-04-24;15278.94;16816.01;18;1.81;Queda de faturamento;Em Andamento
+REN0263;CTR0634;2026-05-04;1445016.47;370707.84;18;3.18;Queda de faturamento;Em Andamento
+REN0264;CTR0244;06-05-26;23517.44;24139.32;6;2.42;Perda de contrato relevante;Em Andamento
+REN0265;CTR0655;06/05/2026;1252372.52;1282994.17;12;2.55;Atraso de recebíveis de clientes;Descumprida
+REN0266;CTR0413;2026-05-12;145128.08;159554.85;6;1.73;Eventos climáticos;Em Andamento
+REN0267;CTR0656;2026-05-12;31875.61;34774.49;24;2.91;Sazonalidade do setor;Em Andamento
+REN0268;CTR0681;2026-05-15;285315.92;311404.73;24;1.83;Sazonalidade do setor;Em Andamento
+REN0269;CTR0440;2026-05-16;3154416.94;3268380.83;12;2.73;Sazonalidade do setor;Em Andamento
+REN0270;CTR0428;2026-05-17;R$ 129.140,56;142561.86;12;4.73;Eventos climáticos;Em Andamento
+REN0271;CTR0456;2026-05-21;17.481,54;19589.25;12;2.55;Queda de faturamento;Em Andamento
+REN0272;CTR0692;2026-06-05;23927.30;27166.86;24;4.07;Atraso de recebíveis de clientes;Em Andamento
+REN0273;CTR0584;2026-06-06;38418.59;41265.99;6;1.84;Reestruturação de passivos;Em Andamento
+REN0274;CTR0095;2026-06-08;426766.70;446273.34;24;1.37;Queda de faturamento;Em Andamento
+REN0275;CTR0496;2026-06-11;19870.73;6025.65;9;2.82;Perda de contrato relevante;Em Andamento
+REN0276;CTR0683;17/06/2026;161807.08;169915.43;24;4.23;Atraso de recebíveis de clientes;Em Andamento
+REN0277;CTR0537;2026-06-19;2411553.07;2733802.32;36;2.66;Perda de contrato relevante;Em Andamento
+REN0278;CTR0661;2026-06-23;213924.73;232814.43;18;2.71;Sazonalidade do setor;Em Andamento
+REN0279;CTR0365;2026-06-26;90705.63;103370.11;36;2.39;Queda de faturamento;Em Andamento
+REN0280;CTR0444;2026-06-29;104320.54;R$ 108.942,13;36;4.27;Eventos climáticos;Em Andamento
+REN0281;CTR0684;2026-07-01;128677.97;132809.11;24;3.66;Reestruturação de passivos;Em Andamento
+REN0282;CTR0664;2026-07-09;54082.83;61.646,30;12;2.99;Eventos climáticos;Em Andamento
+REN0283;CTR0125;2026-07-16;568.736,12;635663.83;18;2.61;Perda de contrato relevante;Em Andamento
+REN0284;CTR0514;2026-07-18;234248.44;242872.20;6;2.40;Atraso de recebíveis de clientes;Em Andamento
+REN0285;CTR0497;2026-07-19;49421.77;56.499,57;9;1.88;Reestruturação de passivos;Em Andamento
+REN0286;CTR0242;2026-07-30;92961.10;102307.62;18;1.96;Reestruturação de passivos;Em Andamento
+REN0287;CTR0433;2026-07-30;49852.85;53850.71;6;4.13;Sazonalidade do setor;Em Andamento
+REN0288;CTR0555;2026-07-31;47978.15;10172.74;6;2.85;Eventos climáticos;Em Andamento
+REN0289;CTR0462;2026-08-08;768274.93;874806.38;12;2.23;Atraso de recebíveis de clientes;descumprida
+REN0290;CTR0698;2026-08-09;271862.41;296231.75;36;3.21;Queda de faturamento;Descumprida
+REN0291;CTR0635;2026-08-12;191386.85;210186.99;6;4.26;Atraso de recebíveis de clientes;Em Andamento
+REN0292;CTR0317;2026-08-14;515.22;238.19;24;2.00;Queda de faturamento;Em Andamento
+REN0293;CTR0348;2026-08-16;241067.00;55214.72;12;1.92;Reestruturação de passivos;Em Andamento
+REN0294;CTR0660;2026-08-20;2819512.42;2955814.04;36;2.45;Perda de contrato relevante;Em Andamento  
+REN0295;CTR0656;2026-08-22;14423.70;15649.09;18;2.61;Reestruturação de passivos;Em Andamento
+REN0296;CTR0674;2026-08-24;54924.74;61476.44;12;3.81;Eventos climáticos;em andamento
+REN0297;CTR0440;2026-08-30;2795215.34;2852117.31;6;3.02;Reestruturação de passivos;Em Andamento
+REN0298;CTR0404;2026-09-15;4340.39;4527.62;12;3.56;Eventos climáticos;Em Andamento
+REN0299;CTR0592;2026-09-16;668439.88;226279.04;12;2.57;Sazonalidade do setor;Em Andamento
+REN0300;CTR0665;2026-09-16;544453.98;612401.49;24;3.18;Reestruturação de passivos;  Em  Andamento
+REN0301;CTR0584;2026-09-21;9.884,59;10880.68;6;2.07;Reestruturação de passivos;Em Andamento
+REN0302;CTR0472;2026-09-22;234619.36;247.361,16;12;1.50;Atraso de recebíveis de clientes;Em Andamento
+REN0303;CTR0645;2026-09-27;431733.18;484781.72;6;2.98;Queda de faturamento;Em Andamento
+REN0304;CTR9007;2026-09-29;50665.11;57932.22;18;4.01;Perda de contrato relevante;Em Andamento
+REN0305;CTR0663;2026-09-30;978334.06;1088431.19;6;1.93;Perda de contrato relevante;Em Andamento
+REN0306;CTR0715;03/10/2026;193874.20;202464.18;36;1.93;Atraso de recebíveis de clientes;Em Andamento
+REN0307;CTR0692;2026-10-05;16482.00;3414.92;18;4.66;Eventos climáticos;Em Andamento
+REN0308;CTR9014;2026-10-06;182108.61;209108.85;36;2.16;Queda de faturamento;Em Andamento
+REN0309;CTR0310;2026-10-19;25228.92;27.634,34;12;1.94;Reestruturação de passivos;Em Andamento
+REN0310;CTR0624;2026-10-19;16125.64;17438.56;9;3.77;Atraso de recebíveis de clientes;Em Andamento
+REN0311;CTR0661;2026-10-20;153248.89;173558.30;18;3.06;Eventos climáticos;Em Andamento
+REN0312;CTR0733;20-10-26;42439.59;47308.83;18;2.64;Reestruturação de passivos;Em Andamento
+REN0313;CTR0564;2026-10-21;32075.78;35156.97;6;4.19;Queda de faturamento;  Em  Andamento
+REN0314;CTR0664;2026-10-21;33319.47;37963.38;6;2.67;Queda de faturamento;Em Andamento
+REN0315;CTR0546;2026-10-22;1579490.16;1646617.18;24;2.07;Sazonalidade do setor;Em Andamento
+REN0316;CTR0746;2026-10-22;190400.00;198257.53;36;3.70;Eventos climáticos;em andamento
+REN0317;CTR0681;2026-10-23;255666.11;284297.66;9;2.08;Atraso de recebíveis de clientes;Em Andamento

@@ -1,0 +1,121 @@
+﻿Meta Id;Mes Referencia;Indicador;Meta Valor;Resultado Valor;Unidade Medida
+MET001;2024-11-01;Volume Liberado;24483927.13;21.875.500,00;BRL
+MET002;2024-11-01;Operações Liberadas;31.01;29,00;qtd
+MET003;2024-11-01;Taxa de Aprovação;75.00;R$ 93,94;%
+MET004;2024-11-01;Inadimplência de Parcelas (valor);R$ 8,00;4.31;%
+MET005;2024-11-01;Receita Financeira Líquida;2102641.05;R$ 2.263.872,65;BRL
+MET006;2024-12-01;Volume Liberado;24413098.64;23.214.400,00;BRL
+MET007;2024-12-01;Operações Liberadas;18.33;R$ 19,00;qtd
+MET008;2024-12-01;Taxa de Aprovação;75.00;90.00;%
+MET009;2024-12-01;Inadimplência de Parcelas (valor);8.00;5.07;%
+MET010;2024-12-01;Receita Financeira Líquida;17246391.86;15351600.46;BRL
+MET011;2025-01-01;Volume Liberado;16925508.78;15764900.00;BRL
+MET012;2025-01-01;Operações Liberadas;26.75;26.00;qtd
+MET013;2025-01-01;Taxa de Aprovação;75.00;80.65;%
+MET014;2025-01-01;Inadimplência de Parcelas (valor);8.00;4.87;%
+MET015;2025-01-01;Receita Financeira Líquida;R$ 219.822,30;217260.61;BRL
+MET016;2025-02-01;Volume Liberado;5894544.95;5561200.00;BRL
+MET017;2025-02-01;Operações Liberadas;17.03;15.00;qtd
+MET018;2025-02-01;Taxa de Aprovação;75.00;72.41;%
+MET019;01-02-25;Inadimplência de Parcelas (valor);8.00;6.13;%
+MET020;2025-02-01;Receita Financeira Líquida;189031.32;198167.25;BRL
+MET021;01/03/2025;Volume Liberado;18317206.81;18021900.00;BRL
+MET022;2025-03-01;Operações Liberadas;20.20;R$ 20,00;qtd
+MET023;2025-03-01;Taxa de Aprovação;75.00;95.24;%
+MET024;2025-03-01;Inadimplência de Parcelas (valor);8,00;4.44;%
+MET025;2025-03-01;Receita Financeira Líquida;R$ 535.037,21;468200.91;BRL
+MET026;2025-04-01;Volume Liberado;16044648.92;16728400.00;BRL
+MET027;01-04-25;Operações Liberadas;12.63;13.00;qtd
+MET028;2025-04-01;Taxa de Aprovação;R$ 75,00;88.24;%
+MET029;2025-04-01;Inadimplência de Parcelas (valor);8,00;5.18;%
+MET030;2025-04-01;Receita Financeira Líquida;434995.57;379787.47;BRL
+MET031;2025-05-01;Volume Liberado;R$ 27.111.005,65;25922500.00;BRL
+MET032;2025-05-01;Operações Liberadas;27,84;25.00;qtd
+MET033;01-05-25;Taxa de Aprovação;75.00;88.46;%
+MET034;2025-05-01;Inadimplência de Parcelas (valor);8.00;6.81;%
+MET035;2025-05-01;Receita Financeira Líquida;3460632.43;3056061.19;BRL
+MET036;2025-06-01;Volume Liberado;4301011.23;4614500.00;BRL
+MET037;2025-06-01;Operações Liberadas;18.01;R$ 16,00;qtd
+MET038;2025-06-01;Taxa de Aprovação;75.00;78.26;%
+MET039;2025-06-01;Inadimplência de Parcelas (valor);8.00;2.84;%
+MET040;2025-06-01;Receita Financeira Líquida;19300206.14;17492778.02;BRL
+MET041;2025-07-01;Volume Liberado;R$ 7.357.410,39;8132100.00;BRL
+MET042;01/07/2025;Operações Liberadas;12.59;12.00;qtd
+MET043;2025-07-01;Taxa de Aprovação;75.00;77.78;%
+MET044;2025-07-01;Inadimplência de Parcelas (valor);8.00;3.30;%
+MET045;2025-07-01;Receita Financeira Líquida;200226.47;192907.54;BRL
+MET046;2025-08-01;Volume Liberado;6.807.862,78;7116600.00;BRL
+MET047;2025-08-01;Operações Liberadas;12.19;R$ 12,00;qtd
+MET048;2025-08-01;Taxa de Aprovação;75.00;68.42;%
+MET049;01/08/2025;Inadimplência de Parcelas (valor);8.00;4.46;%
+MET050;2025-08-01;Receita Financeira Líquida;122630.16;127724.47;BRL
+MET051;01-09-25;Volume Liberado;9678578.54;8708600.00;BRL
+MET052;2025-09-01;Operações Liberadas;13.65;15.00;qtd
+MET053;2025-09-01;Taxa de Aprovação;75.00;66.67;%
+MET054;2025-09-01;Inadimplência de Parcelas (valor);8.00;3.88;%
+MET055;2025-09-01;Receita Financeira Líquida;328236.88;300.293,07;BRL
+MET056;2025-10-01;Volume Liberado;8002527.33;8356300.00;BRL
+MET057;2025-10-01;Operações Liberadas;19.66;18.00;qtd
+MET058;2025-10-01;Taxa de Aprovação;75.00;83.33;%
+MET059;2025-10-01;Inadimplência de Parcelas (valor);8.00;4.85;%
+MET060;2025-10-01;Receita Financeira Líquida;1168707.22;1043698.21;BRL
+MET061;2025-11-01;Volume Liberado;4669988.09;4.153.300,00;BRL
+MET062;2025-11-01;Operações Liberadas;11.01;R$ 11,00;qtd
+MET063;2025-11-01;Taxa de Aprovação;75.00;78.95;%
+MET064;2025-11-01;Inadimplência de Parcelas (valor);8,00;6.95;%
+MET065;2025-11-01;Receita Financeira Líquida;R$ 2.301.105,78;2486493.98;BRL
+MET066;01-12-25;Volume Liberado;6398149.51;5792900.00;BRL
+MET067;2025-12-01;Operações Liberadas;15.61;16.00;qtd
+MET068;2025-12-01;Taxa de Aprovação;75.00;78,95;%
+MET069;01-12-25;Inadimplência de Parcelas (valor);8.00;6.75;%
+MET070;2025-12-01;Receita Financeira Líquida;18924631.28;16781958.72;BRL
+MET071;2026-01-01;Volume Liberado;R$ 23.283.225,68;24563300.00;BRL
+MET072;2026-01-01;Operações Liberadas;13.65;14,00;qtd
+MET073;2026-01-01;Taxa de Aprovação;75.00;93.33;%
+MET074;2026-01-01;Inadimplência de Parcelas (valor);8.00;6.45;%
+MET075;2026-01-01;Receita Financeira Líquida;255.812,48;244464.68;BRL
+MET076;2026-02-01;Volume Liberado;20549901.67;19907200.00;BRL
+MET077;2026-02-01;Operações Liberadas;7.39;7.00;qtd
+MET078;2026-02-01;Taxa de Aprovação;75.00;46.67;%
+MET079;01-02-26;Inadimplência de Parcelas (valor);8.00;9.80;%
+MET080;01/02/2026;Receita Financeira Líquida;252171.31;233551.12;BRL
+MET081;01/03/2026;Volume Liberado;6035114.02;5906700.00;BRL
+MET082;2026-03-01;Operações Liberadas;18.09;16.00;qtd
+MET083;01-03-26;Taxa de Aprovação;75.00;85.71;%
+MET084;2026-03-01;Inadimplência de Parcelas (valor);8.00;R$ 9,65;%
+MET085;2026-03-01;Receita Financeira Líquida;R$ 185.681,22;174471.18;BRL
+MET086;2026-04-01;Volume Liberado;6078012.19;6649900.00;BRL
+MET087;2026-04-01;Operações Liberadas;13.63;R$ 12,00;qtd
+MET088;01/04/2026;Taxa de Aprovação;75.00;85.71;%
+MET089;2026-04-01;Inadimplência de Parcelas (valor);8.00;10.32;%
+MET090;2026-04-01;Receita Financeira Líquida;443447.06;480558.28;BRL
+MET091;2026-05-01;Volume Liberado;13121355.86;11557400.00;BRL
+MET092;01/05/2026;Operações Liberadas;10.01;11.00;qtd
+MET093;2026-05-01;Taxa de Aprovação;75.00;91.67;%
+MET094;01/05/2026;Inadimplência de Parcelas (valor);8.00;9.58;%
+MET095;2026-05-01;Receita Financeira Líquida;1296361.45;1278563.22;BRL
+MET096;2026-06-01;Volume Liberado;R$ 7.228.745,98;7050900.00;BRL
+MET097;2026-06-01;Operações Liberadas;8.89;R$ 9,00;qtd
+MET098;01/06/2026;Taxa de Aprovação;75.00;81.82;%
+MET099;2026-06-01;Inadimplência de Parcelas (valor);8.00;6.75;%
+MET100;2026-06-01;Receita Financeira Líquida;14147266.26;14795488.93;BRL
+MET101;2026-07-01;Volume Liberado;860051.68;871200.00;BRL
+MET102;2026-07-01;Operações Liberadas;6.96;7.00;qtd
+MET103;2026-07-01;Taxa de Aprovação;75.00;77.78;%
+MET104;2026-07-01;Inadimplência de Parcelas (valor);8,00;10.20;%
+MET105;2026-07-01;Receita Financeira Líquida;57428.15;59928.45;BRL
+MET106;2026-08-01;Volume Liberado;1372198.06;R$ 1.365.300,00;BRL
+MET107;2026-08-01;Operações Liberadas;7.40;7.00;qtd
+MET108;2026-08-01;Taxa de Aprovação;75.00;80.00;%
+MET109;01-08-26;Inadimplência de Parcelas (valor);8.00;13.23;%
+MET110;2026-08-01;Receita Financeira Líquida;R$ 185.854,35;190935.66;BRL
+MET111;2026-09-01;Volume Liberado;4550675.44;4033500.00;BRL
+MET112;2026-09-01;Operações Liberadas;10.00;9.00;qtd
+MET113;2026-09-01;Taxa de Aprovação;75,00;83.33;%
+MET114;01/09/2026;Inadimplência de Parcelas (valor);8.00;11.57;%
+MET115;2026-09-01;Receita Financeira Líquida;2684462.37;2375016.74;BRL
+MET116;01-10-26;Volume Liberado;4024135.88;4232700.00;BRL
+MET117;01/10/2026;Operações Liberadas;4.51;4.00;qtd
+MET118;2026-10-01;Taxa de Aprovação;75.00;R$ 100,00;%
+MET119;2026-10-01;Inadimplência de Parcelas (valor);R$ 8,00;16.18;%
+MET120;2026-10-01;Receita Financeira Líquida;5581982.54;5663307.54;BRL

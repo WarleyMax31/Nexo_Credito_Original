@@ -1,0 +1,2001 @@
+﻿despesa_id;data_despesa;categoria_despesa;descricao;departamento;valor_despesa;status_pagamento
+DES0001;2023-01-03;aluguel e condomínio;Condomínio e IPTU;Administrativo;42421.86;Pago
+DES0002;2023-01-04;Despesas Gerais;Serviços gerais;Administrativo;10820.11;Pago
+DES0003;2023-01-04;Despesas Gerais;Serviços gerais;Administrativo;7282.56;Pago  
+DES0004;2023-01-05;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;R$ 33.781,22;Pago
+DES0005;2023-01-05;Despesas Gerais;Viagens;Administrativo;7427.25;Pago  
+DES0006;2023-01-05;Marketing e Eventos;Campanha digital;Comercial;14152.10;Pago
+DES0007;2023-01-06;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;11089.87;Pago
+DES0008;2023-01-06;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;10359.26;Pago
+DES0009;2023-01-06;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;9804.76;Pago
+DES0010;2023-01-06;Despesas Gerais;Viagens;Administrativo;26359.99;Pago
+DES0011;2023-01-07;Despesas Gerais;Viagens;Administrativo;2562.81;Pago
+DES0012;2023-01-08;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;R$ 16.294,52;Pago
+DES0013;2023-01-08;Impostos e Taxas;Tributos diversos;Financeiro;21846.66;Pago
+DES0014;08/01/2023;Marketing e Eventos;Material institucional;Comercial;23180.58;Pago
+DES0015;2023-01-09;Folha de Pagamento;13º proporcional;Recursos Humanos;198529.51;Pago
+DES0016;2023-01-10;Auditoria e Consultoria;Consultoria regulatória;Controladoria;29665.98;Pago
+DES0017;2023-01-10;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;18832.58;Pago
+DES0018;2023-01-11;Impostos e Taxas;Taxas de fiscalização;Financeiro;23023.55;Pago
+DES0019;2023-01-12;  Serviços  Jurídicos;Custas processuais;Jurídico;8344.13;Pago
+DES0020;2023-01-12;Tecnologia e Software;Licenças de software;Tecnologia;23825.64;Pago
+DES0021;2023-01-13;Marketing e Eventos;Feira setorial;Comercial;16830.57;Pago
+DES0022;2023-01-14;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;40399.43;Pago
+DES0023;2023-01-14;Marketing e Eventos;Material institucional;Comercial;15.463,13;Pago
+DES0024;2023-01-17;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;19182.75;Pago
+DES0025;2023-01-18;Auditoria e Consultoria;Auditoria independente;Controladoria;27154.75;Pago
+DES0026;2023-01-18;Auditoria e Consultoria;Consultoria regulatória;Controladoria;35313.30;Pago
+DES0027;2023-01-18;Despesas Gerais;Serviços gerais;Administrativo;6552.08;Pago
+DES0028;2023-01-18;Tecnologia e Software;Licenças de software;Tecnologia;R$ 26.049,24;Pago
+DES0029;2023-01-19;Auditoria e Consultoria;Auditoria independente;Controladoria;48067.62;Pago
+DES0030;2023-01-19;Serviços Jurídicos;Honorários advocatícios;Jurídico;24804.31;Pago
+DES0031;2023-01-20;Despesas Gerais;Material de escritório;Administrativo;4.717,66;Pago
+DES0032;2023-01-21;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;18304.95;Pago
+DES0033;2023-01-21;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;28561.63;Pago
+DES0034;2023-01-21;Folha de Pagamento;13º proporcional;Recursos Humanos;170172.39;Pago
+DES0035;2023-01-22;Impostos e Taxas;Tributos diversos;Financeiro;17132.63;Pago  
+DES0036;2023-01-23;Serviços Jurídicos;Honorários advocatícios;Jurídico;R$ 27.986,78;Pago
+DES0037;24/01/2023;Auditoria e Consultoria;Auditoria independente;Controladoria;21297.51;Pago
+DES0038;2023-01-24;Auditoria e Consultoria;Consultoria regulatória;Controladoria;49975.97;Pago
+DES0039;24-01-23;Impostos e Taxas;Tributos diversos;Financeiro;39385.42;Pago
+DES0040;2023-01-25;ANÁLISE DE CRÉDITO E BUREAUS;Consultas a bureaus;Crédito;18879.87;Pago
+DES0041;2023-01-25;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;15912.70;Pago
+DES0042;2023-01-26;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;12879.49;pago
+DES0043;26/01/2023;Marketing e Eventos;Material institucional;Comercial;20695.47;Pago
+DES0044;2023-01-26;Serviços Jurídicos;Custas processuais;Jurídico;23976.25;pago
+DES0045;2023-01-26;Tecnologia e Software;Licenças de software;Tecnologia;15997.27;Pago
+DES0046;2023-01-27;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;11267.51;Pago
+DES0047;2023-01-27;Tecnologia e Software;Suporte de TI;Tecnologia;38411.88;Pago
+DES0048;2023-01-28;Auditoria e Consultoria;Consultoria regulatória;Controladoria;31.105,78;Pago
+DES0049;2023-01-29;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;5158.14;Pago
+DES0050;2023-01-29;Folha de Pagamento;13º proporcional;Recursos Humanos;R$ 275.300,45;Pago
+DES0051;2023-01-29;Marketing e Eventos;Feira setorial;Comercial;5604.81;Pago
+DES0052;2023-01-29;Marketing e Eventos;Material institucional;Comercial;15777.94;Pago
+DES0053;2023-01-29;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;20845.30;Pago  
+DES0054;2023-01-30;  Cobrança  e Recuperação;Notificações extrajudiciais;Cobrança;8328.61;Pago
+DES0055;2023-01-30;Despesas Gerais;Viagens;Administrativo;R$ 4.135,07;Pago
+DES0056;2023-01-30;Serviços Jurídicos;Honorários advocatícios;Jurídico;47685.99;Pago
+DES0057;2023-01-31;Auditoria e Consultoria;Consultoria regulatória;Controladoria;59752.35;Pago
+DES0058;2023-01-31;Tecnologia e Software  ;Licenças de software;Tecnologia;48280.53;Pago
+DES0059;2023-02-02;Serviços Jurídicos;Custas processuais;Jurídico;17470.68;Pago
+DES0060;2023-02-05;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;13.267,70;Pago
+DES0061;2023-02-05;Marketing e Eventos;Material institucional;Comercial;20517.81;Pago
+DES0062;06/02/2023;Tecnologia e Software;Suporte de TI;Tecnologia;18777.42;Pago
+DES0063;2023-02-09;Análise de Crédito e Bureaus  ;Relatórios setoriais;Crédito;13398.84;Pago
+DES0064;2023-02-09;análise de crédito e bureaus;Consultas a bureaus;Crédito;17046.77;Pago
+DES0065;2023-02-10;Análise de Crédito e Bureaus  ;Relatórios setoriais;Crédito;17022.70;Pago
+DES0066;2023-02-10;Folha de Pagamento;Salários e encargos;Recursos Humanos;284745.97;Pago
+DES0067;2023-02-12;Serviços Jurídicos;Honorários advocatícios;Jurídico;31038.89;Pago
+DES0068;2023-02-12;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;18696.76;Pago
+DES0069;2023-02-13;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;6689.08;Pago
+DES0070;13/02/2023;Marketing e Eventos;Material institucional;Comercial;10069.13;Pago
+DES0071;2023-02-14;Folha de Pagamento;Salários e encargos;Recursos Humanos;177232.59;Pago
+DES0072;14-02-23;Impostos e Taxas;Tributos diversos;Financeiro;33917.70;Pago
+DES0073;2023-02-15;Folha de Pagamento;13º proporcional;Recursos Humanos;163780.04;Pago
+DES0074;2023-02-16;Impostos e Taxas;Taxas de fiscalização;Financeiro;25.757,42;Pago
+DES0075;2023-02-17;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;11038.69;PAGO
+DES0076;2023-02-18;Serviços Jurídicos;Custas processuais;Jurídico;44581.40;Pago
+DES0077;2023-02-21;marketing e eventos;Feira setorial;Comercial;7123.61;Pago
+DES0078;2023-02-21;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 33.962,92;Pago
+DES0079;2023-02-22;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;24754.22;Pago
+DES0080;2023-02-22;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;8682.60;Pago  
+DES0081;2023-02-24;COBRANÇA E RECUPERAÇÃO;Notificações extrajudiciais;Cobrança;12428.10;Pago
+DES0082;26/02/2023;Despesas Gerais;Material de escritório;Administrativo;7208.71;Pago
+DES0083;2023-02-28;ALUGUEL E CONDOMÍNIO;Condomínio e IPTU;Administrativo;53209.21;Pago
+DES0084;2023-03-01;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;6602.53;Pago
+DES0085;2023-03-01;Folha de Pagamento;13º proporcional;Recursos Humanos;R$ 156.704,05;Pago
+DES0086;2023-03-05;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;53085.60;Pago
+DES0087;2023-03-06;Tecnologia e Software;Licenças de software;Tecnologia;48208.75;Pago
+DES0088;2023-03-09;Folha de Pagamento;Salários e encargos;Recursos Humanos;148830.20;Pago
+DES0089;2023-03-09;Marketing e Eventos;Material institucional;Comercial;18471.68;Pago
+DES0090;2023-03-10;COBRANÇA E RECUPERAÇÃO;Notificações extrajudiciais;Cobrança;5562.35;Pago
+DES0091;2023-03-10;Impostos e Taxas;Tributos diversos;Financeiro;22.940,46;Pago
+DES0092;2023-03-12;Despesas Gerais;Material de escritório;Administrativo;2112.34;Pago
+DES0093;2023-03-13;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;R$ 8.083,07;Pago
+DES0094;2023-03-14;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;7576.17;Pago
+DES0095;2023-03-15;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;5762.08;Pago
+DES0096;2023-03-15;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;20984.70;Pago
+DES0097;15/03/2023;Marketing e Eventos;Feira setorial;Comercial;30149.92;Pago
+DES0098;15/03/2023;Tecnologia e Software;Suporte de TI;Tecnologia;41807.88;Pago
+DES0099;2023-03-16;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;11.114,28;Pago
+DES0100;2023-03-16;Tecnologia e Software;Licenças de software;Tecnologia;39842.12;  Pago
+DES0101;18/03/2023;Folha de Pagamento;Salários e encargos;Recursos Humanos;173919.39;Pago
+DES0102;2023-03-18;Impostos e Taxas;Taxas de fiscalização;Financeiro;68579.18;Pago
+DES0103;2023-03-19;ANÁLISE DE CRÉDITO E BUREAUS;Consultas a bureaus;Crédito;13946.70;Pago
+DES0104;2023-03-20;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;8435.77;Pago  
+DES0105;2023-03-20;Folha de Pagamento;Salários e encargos;Recursos Humanos;148186.16;Cancelado
+DES0106;2023-03-21;Impostos e Taxas;Tributos diversos;Financeiro;14945.03;PAGO
+DES0107;2023-03-22;tecnologia e software;Hospedagem em nuvem;Tecnologia;38113.63;Pago
+DES0108;2023-03-23;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;60064.08;Pago
+DES0109;23/03/2023;Folha de Pagamento;Benefícios;Recursos Humanos;198794.08;Pago
+DES0110;2023-03-25;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;37316.22;Pago
+DES0111;2023-03-26;Auditoria e Consultoria;Consultoria regulatória;Controladoria;R$ 25.114,77;Pago
+DES0112;29/03/2023;Folha de Pagamento;Salários e encargos;Recursos Humanos;161927.17;Pago
+DES0113;2023-03-29;Serviços Jurídicos;Honorários advocatícios;Jurídico;11610.78;Pago
+DES0114;2023-03-29;TECNOLOGIA E SOFTWARE;Licenças de software;Tecnologia;61377.85;Pago
+DES0115;2023-03-31;Despesas Gerais;Serviços gerais;Administrativo;6840.93;PAGO
+DES0116;2023-03-31;Folha de Pagamento;Benefícios;Recursos Humanos;158889.07;Pago
+DES0117;2023-04-01;Serviços Jurídicos;Honorários advocatícios;Jurídico;74809.50;Pago
+DES0118;2023-04-02;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;12887.53;Pago
+DES0119;2023-04-02;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;16543.72;Pago
+DES0120;2023-04-02;  Análise  de Crédito e Bureaus;Consultas a bureaus;Crédito;15757.02;Pago
+DES0121;2023-04-03;Marketing e Eventos;Campanha digital;Comercial;47270.73;Pago
+DES0122;2023-04-04;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;22026.37;pago
+DES0123;2023-04-04;Marketing e Eventos  ;Feira setorial;Comercial;26804.08;Pago
+DES0124;2023-04-05;Aluguel e Condomínio;Aluguel da sede;Administrativo;39441.12;Pago
+DES0125;2023-04-05;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;27831.48;Pago
+DES0126;2023-04-05;Impostos e Taxas;Tributos diversos;Financeiro;20853.10;Pago
+DES0127;2023-04-06;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;R$ 24.218,67;Pago
+DES0128;2023-04-07;Impostos e Taxas;Taxas de fiscalização;Financeiro;22439.84;Pago
+DES0129;2023-04-08;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;23131.17;Pago
+DES0130;2023-04-08;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;17010.60;  Pago
+DES0131;2023-04-09;Despesas Gerais;Serviços gerais;Administrativo;18415.22;  Pago
+DES0132;2023-04-09;Tecnologia e Software;Suporte de TI;Tecnologia;8236.19;Pago
+DES0133;2023-04-10;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;16155.08;PAGO
+DES0134;2023-04-10;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;9925.62;Pago
+DES0135;2023-04-11;Marketing e Eventos;Feira setorial;Comercial;R$ 31.237,71;Pago
+DES0136;2023-04-12;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;8383.42;Pago  
+DES0137;12/04/2023;Folha de Pagamento;13º proporcional;Recursos Humanos;195978.13;Pago
+DES0138;2023-04-13;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;R$ 12.378,17;Pago
+DES0139;2023-04-14;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;15739.18;Pago
+DES0140;2023-04-15;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;5.411,29;Pago
+DES0141;15/04/2023;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;9117.21;Pago
+DES0142;2023-04-16;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;6118.37;Pago
+DES0143;2023-04-16;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;12636.01;  Pago
+DES0144;2023-04-17;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;18202.24;Pago
+DES0145;2023-04-17;Folha de Pagamento;Salários e encargos;Recursos Humanos;198.546,70;Pago
+DES0146;2023-04-18;despesas gerais;Material de escritório;Administrativo;8801.19;Pago
+DES0147;2023-04-20;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;15796.55;Pago
+DES0148;20-04-23;Auditoria e Consultoria;Consultoria regulatória;Controladoria;70495.67;Pago
+DES0149;2023-04-20;Despesas Gerais;Viagens;Administrativo;15778.83;Pago
+DES0150;2023-04-20;Impostos e Taxas;Tributos diversos;Financeiro;27675.22;Pago
+DES0151;21-04-23;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;44444.46;Pago
+DES0152;2023-04-21;Despesas Gerais;Material de escritório;Administrativo;42687.33;Pago
+DES0153;2023-04-22;Despesas Gerais;Serviços gerais;Administrativo;6509.47;Pago
+DES0154;2023-04-22;Serviços Jurídicos;Custas processuais;Jurídico;52945.10;Pago
+DES0155;2023-04-23;Auditoria e Consultoria;Consultoria regulatória;Controladoria;33079.48;Pago
+DES0156;2023-04-25;Aluguel e Condomínio;Aluguel da sede;Administrativo;44740.21;Pago
+DES0157;2023-04-25;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;R$ 27.600,61;Pago
+DES0158;2023-04-25;Despesas Gerais;Viagens;Administrativo;3570.10;Pago
+DES0159;26/04/2023;Auditoria e Consultoria;Consultoria regulatória;Controladoria;57103.63;Pago
+DES0160;26/04/2023;Impostos e Taxas;Taxas de fiscalização;Financeiro;45645.21;Pago
+DES0161;2023-04-27;Marketing e Eventos;Campanha digital;Comercial;25.074,23;Pago
+DES0162;2023-04-28;Aluguel e Condomínio;Aluguel da sede;Administrativo;37607.11;Pago
+DES0163;28/04/2023;Aluguel e Condomínio;Aluguel da sede;Administrativo;47122.19;Pago
+DES0164;2023-04-28;Marketing e Eventos;Material institucional;Comercial;24156.29;Pago
+DES0165;2023-04-29;COBRANÇA E RECUPERAÇÃO;Assessoria de cobrança;Cobrança;25167.60;Pago
+DES0166;2023-04-29;Folha de Pagamento;Benefícios;Recursos Humanos;213154.53;Pago
+DES0167;2023-04-29;Folha de Pagamento;13º proporcional;Recursos Humanos;121664.41;Pago
+DES0168;2023-04-29;Marketing e Eventos;Campanha digital;Comercial;45254.46;Pago
+DES0169;2023-05-01;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;16587.37;Pago
+DES0170;2023-05-01;Marketing e Eventos;Feira setorial;Comercial;12201.20;Pago
+DES0171;02/05/2023;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;27583.15;Pago
+DES0172;2023-05-04;Folha de Pagamento;Salários e encargos;Recursos Humanos;R$ 126.023,45;Pago
+DES0173;2023-05-04;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;19890.16;Pago
+DES0174;2023-05-05;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;55485.16;pago
+DES0175;2023-05-05;Folha de Pagamento;Benefícios;Recursos Humanos;181093.84;Pago
+DES0176;2023-05-05;Marketing e Eventos;Material institucional;Comercial;15411.43;pago
+DES0177;2023-05-05;Tecnologia e Software  ;Hospedagem em nuvem;Tecnologia;8112.44;Pago
+DES0178;2023-05-07;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;50956.75;Pago
+DES0179;2023-05-07;Cobrança e Recuperação  ;Assessoria de cobrança;Cobrança;22088.65;Pago
+DES0180;2023-05-07;Marketing e Eventos;Feira setorial;Comercial;17.891,51;Pago
+DES0181;2023-05-07;  Tecnologia  e Software;Suporte de TI;Tecnologia;53468.59;Pago
+DES0182;2023-05-09;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;53852.65;Pago
+DES0183;2023-05-10;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;48282.87;  Pago
+DES0184;2023-05-11;Aluguel e Condomínio;Aluguel da sede;Administrativo;46884.46;Pago
+DES0185;2023-05-11;Auditoria e Consultoria;Consultoria regulatória;Controladoria;34693.37;Pago
+DES0186;12/05/2023;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;9476.14;Pago
+DES0187;2023-05-12;Despesas Gerais;Viagens;Administrativo;R$ 11.131,06;Pago
+DES0188;2023-05-13;COBRANÇA E RECUPERAÇÃO;Assessoria de cobrança;Cobrança;23777.38;Pago
+DES0189;2023-05-13;  Marketing  e Eventos;Material institucional;Comercial;19862.11;Pago
+DES0190;2023-05-14;folha de pagamento;13º proporcional;Recursos Humanos;138307.24;Pago
+DES0191;2023-05-14;Serviços Jurídicos;Custas processuais;Jurídico;21378.73;Pago
+DES0192;2023-05-16;Despesas Gerais;Material de escritório;Administrativo;12799.09;pago
+DES0193;2023-05-17;Tecnologia e Software;Suporte de TI;Tecnologia;38056.52;Pago
+DES0194;18-05-23;Auditoria e Consultoria;Consultoria regulatória;Controladoria;37680.26;Pago
+DES0195;2023-05-18;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;14701.76;Pago
+DES0196;2023-05-18;Despesas Gerais;Serviços gerais;Administrativo;5137.82;PAGO
+DES0197;2023-05-19;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;24328.54;Pago
+DES0198;2023-05-19;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 83.080,49;Pago
+DES0199;2023-05-20;Auditoria e Consultoria;Auditoria independente;Controladoria;45574.95;Pago
+DES0200;2023-05-20;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;27072.51;Pago
+DES0201;2023-05-20;Despesas Gerais;Material de escritório;Administrativo;8538.86;Pago
+DES0202;2023-05-21;Serviços Jurídicos;Honorários advocatícios;Jurídico;10182.07;Pago
+DES0203;21/05/2023;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;14642.71;Pago
+DES0204;2023-05-23;Despesas Gerais;Serviços gerais;Administrativo;2364.22;Pago
+DES0205;2023-05-24;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;14779.21;Pago
+DES0206;2023-05-24;Despesas Gerais;Serviços gerais;Administrativo;20797.31;Pago
+DES0207;2023-05-25;Despesas Gerais;Viagens;Administrativo;9451.11;Pago
+DES0208;2023-05-25;folha de pagamento;13º proporcional;Recursos Humanos;134569.63;Pago
+DES0209;2023-05-25;Folha de Pagamento;Salários e encargos;Recursos Humanos;R$ 215.333,33;Pago
+DES0210;2023-05-26;Cobrança e Recuperação  ;Notificações extrajudiciais;Cobrança;10172.11;Pago
+DES0211;2023-05-27;Despesas Gerais;Material de escritório;Administrativo;7824.00;Pago
+DES0212;2023-05-28;aluguel e condomínio;Condomínio e IPTU;Administrativo;42915.95;Pago
+DES0213;2023-05-28;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;10245.03;Pago
+DES0214;2023-05-28;Impostos e Taxas;Tributos diversos;Financeiro;13487.85;Pago
+DES0215;2023-05-31;COBRANÇA E RECUPERAÇÃO;Notificações extrajudiciais;Cobrança;16127.35;Pago
+DES0216;2023-05-31;Folha de Pagamento;Salários e encargos;Recursos Humanos;167412.32;Pago
+DES0217;2023-05-31;Folha de Pagamento;13º proporcional;Recursos Humanos;155989.41;Pago
+DES0218;2023-05-31;Tecnologia e Software;Licenças de software;Tecnologia;33012.67;Pago
+DES0219;2023-06-02;Marketing e Eventos;Campanha digital;Comercial;23532.20;Pago
+DES0220;2023-06-04;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;9037.10;Pago
+DES0221;2023-06-04;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;8491.79;Pago
+DES0222;2023-06-04;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;13786.93;Pago
+DES0223;2023-06-04;Folha de Pagamento;Benefícios;Recursos Humanos;230799.76;Pago
+DES0224;2023-06-05;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;R$ 49.267,54;Pago
+DES0225;2023-06-05;Aluguel e Condomínio;Aluguel da sede;Administrativo;42357.32;Pago
+DES0226;2023-06-05;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;13.512,44;Pago
+DES0227;2023-06-05;  Análise  de Crédito e Bureaus;Relatórios setoriais;Crédito;12039.99;Pago
+DES0228;2023-06-05;impostos e taxas;Taxas de fiscalização;Financeiro;15841.23;Pago
+DES0229;2023-06-05;Impostos e Taxas;Taxas de fiscalização;Financeiro;R$ 29.226,96;Pago
+DES0230;2023-06-05;Serviços Jurídicos;Honorários advocatícios;Jurídico;11307.11;Cancelado
+DES0231;2023-06-06;Folha de Pagamento  ;Salários e encargos;Recursos Humanos;142601.59;Pago
+DES0232;2023-06-06;Impostos e Taxas;Taxas de fiscalização;Financeiro;40022.05;Pago
+DES0233;2023-06-07;Auditoria e Consultoria;Consultoria regulatória;Controladoria;22154.55;  Pago
+DES0234;2023-06-09;Despesas Gerais;Viagens;Administrativo;2456.53;Pago
+DES0235;2023-06-09;marketing e eventos;Campanha digital;Comercial;64569.86;Pago
+DES0236;2023-06-09;Tecnologia e Software;Suporte de TI;Tecnologia;50412.20;Pago
+DES0237;2023-06-11;Auditoria e Consultoria;Consultoria regulatória;Controladoria;51750.13;Pago
+DES0238;12/06/2023;Marketing e Eventos;Feira setorial;Comercial;28418.00;Pago
+DES0239;2023-06-13;Impostos e Taxas;Tributos diversos;Financeiro;20815.14;Pago
+DES0240;2023-06-13;Tecnologia e Software  ;Hospedagem em nuvem;Tecnologia;32880.74;Pago
+DES0241;2023-06-14;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;41387.93;Pago
+DES0242;2023-06-14;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;16267.25;  Pago
+DES0243;2023-06-14;DESPESAS GERAIS;Serviços gerais;Administrativo;6395.57;Pago
+DES0244;2023-06-14;Tecnologia e Software;Licenças de software;Tecnologia;28.876,55;Pago
+DES0245;2023-06-15;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;11249.71;Pago
+DES0246;2023-06-15;Auditoria e Consultoria;Consultoria regulatória;Controladoria;16.686,81;Pago
+DES0247;2023-06-15;auditoria e consultoria;Consultoria regulatória;Controladoria;35064.89;Pago
+DES0248;2023-06-15;Marketing e Eventos;Material institucional;Comercial;7335.89;Pago
+DES0249;2023-06-16;Marketing e Eventos;Feira setorial;Comercial;19310.48;Pago
+DES0250;2023-06-18;  Análise  de Crédito e Bureaus;Consultas a bureaus;Crédito;10813.13;Pago
+DES0251;2023-06-18;  Auditoria  e Consultoria;Consultoria regulatória;Controladoria;48199.65;Pago
+DES0252;2023-06-18;Marketing e Eventos;Feira setorial;Comercial;11268.74;Pago
+DES0253;2023-06-19;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;R$ 41.168,66;Pago
+DES0254;2023-06-20;Impostos e Taxas;Tributos diversos;Financeiro;39.152,73;Pago
+DES0255;2023-06-20;Serviços Jurídicos;Custas processuais;Jurídico;17.938,75;Pago
+DES0256;2023-06-21;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;-15513.98;Pago
+DES0257;2023-06-21;Impostos e Taxas;Tributos diversos;Financeiro;R$ 18.775,74;Pago
+DES0258;2023-06-23;Impostos e Taxas;Taxas de fiscalização;Financeiro;R$ 12.021,52;Pago
+DES0259;2023-06-24;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;17448.88;Pago
+DES0260;2023-06-24;Marketing e Eventos;Feira setorial;Comercial;21.496,14;Pago
+DES0261;2023-06-25;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;5396.85;Pago
+DES0262;2023-06-25;Serviços Jurídicos;Custas processuais;Jurídico;16040.16;  Pago
+DES0263;2023-06-26;Serviços Jurídicos;Honorários advocatícios;Jurídico;22147.10;Pago
+DES0264;2023-06-26;serviços jurídicos;Custas processuais;Jurídico;35766.17;Pago
+DES0265;2023-06-27;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;31281.85;Pago
+DES0266;2023-06-27;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;44052.73;Pago
+DES0267;2023-06-29;Impostos e Taxas;Tributos diversos;Financeiro;19580.87;Pago
+DES0268;2023-07-02;Auditoria e Consultoria;Consultoria regulatória;Controladoria;23575.25;Pago
+DES0269;2023-07-03;  Análise  de Crédito e Bureaus;Consultas a bureaus;Crédito;10995.18;Pago
+DES0270;2023-07-04;Despesas Gerais;Material de escritório;Administrativo;4418.48;Pago
+DES0271;2023-07-04;Impostos e Taxas;Tributos diversos;Financeiro;18226.40;Pago
+DES0272;2023-07-06;Análise de Crédito e Bureaus  ;Consultas a bureaus;Crédito;20394.95;Pago
+DES0273;2023-07-06;AUDITORIA E CONSULTORIA;Auditoria independente;Controladoria;44366.37;Pago
+DES0274;2023-07-07;Folha de Pagamento;Benefícios;Recursos Humanos;174405.14;Pago
+DES0275;07/07/2023;Tecnologia e Software;Suporte de TI;Tecnologia;32222.26;Pago
+DES0276;2023-07-08;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;22.163,69;Pago
+DES0277;2023-07-08;Serviços Jurídicos;Custas processuais;Jurídico;12652.13;Pago
+DES0278;2023-07-10;tecnologia e software;Hospedagem em nuvem;Tecnologia;R$ 26.975,88;Pago
+DES0279;2023-07-12;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;16941.60;Pago
+DES0280;13-07-23;Folha de Pagamento;Salários e encargos;Recursos Humanos;155828.28;Pago
+DES0281;2023-07-13;Marketing e Eventos;Feira setorial;Comercial;9.951,53;Pago
+DES0282;2023-07-13;Serviços Jurídicos;Custas processuais;Jurídico;33131.63;  Pago
+DES0283;2023-07-15;Despesas Gerais;Serviços gerais;Administrativo;6080.83;Pago
+DES0284;2023-07-15;Serviços Jurídicos;Honorários advocatícios;Jurídico;17.709,76;Pago
+DES0285;2023-07-16;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;7091.55;Pago
+DES0286;2023-07-16;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;R$ 5.298,64;Pago
+DES0287;16/07/2023;Marketing e Eventos;Campanha digital;Comercial;4988.68;Pago
+DES0288;2023-07-16;Serviços Jurídicos;Honorários advocatícios;Jurídico;30479.02;Pago
+DES0289;2023-07-16;Tecnologia e Software;Suporte de TI;Tecnologia;40673.52;Pago
+DES0290;2023-07-17;Aluguel e Condomínio  ;Condomínio e IPTU;Administrativo;53707.27;Pago
+DES0291;2023-07-17;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;10840.87;Pago
+DES0292;17/07/2023;Tecnologia e Software;Licenças de software;Tecnologia;14751.44;Pago
+DES0293;18-07-23;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;29499.02;Pago
+DES0294;2023-07-18;Impostos e Taxas;Taxas de fiscalização;Financeiro;16051.09;Pago
+DES0295;2023-07-18;  Serviços  Jurídicos;Honorários advocatícios;Jurídico;-18160.86;Pago
+DES0296;2023-07-19;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;6243.95;Pago
+DES0297;2023-07-19;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;R$ 9.747,25;Pago
+DES0298;2023-07-19;Despesas Gerais;Viagens;Administrativo;3967.90;Pago
+DES0299;2023-07-20;Despesas Gerais;Serviços gerais;Administrativo;14512.42;Pago
+DES0300;2023-07-20;Folha de Pagamento;13º proporcional;Recursos Humanos;212527.88;Pago  
+DES0301;2023-07-21;Aluguel e Condomínio;Aluguel da sede;Administrativo;34083.86;Pago
+DES0302;2023-07-21;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;R$ 7.288,21;Pago
+DES0303;21/07/2023;Folha de Pagamento;Benefícios;Recursos Humanos;192428.45;Pago
+DES0304;21/07/2023;Impostos e Taxas;Taxas de fiscalização;Financeiro;22420.62;Pago
+DES0305;2023-07-22;Auditoria e Consultoria  ;Consultoria regulatória;Controladoria;108.703,04;Pago
+DES0306;2023-07-22;Tecnologia e Software;Suporte de TI;Tecnologia;R$ 24.736,90;Pago
+DES0307;2023-07-22;Tecnologia e Software;Suporte de TI;Tecnologia;R$ 32.503,27;Pago
+DES0308;2023-07-23;Tecnologia e Software;Licenças de software;Tecnologia;34730.20;Pago
+DES0309;2023-07-26;Auditoria e Consultoria;Consultoria regulatória;Controladoria;16599.62;Pago
+DES0310;2023-07-26;Serviços Jurídicos;Custas processuais;Jurídico;38493.23;Pago
+DES0311;27-07-23;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;11464.55;Cancelado
+DES0312;2023-07-28;Marketing e Eventos;Material institucional;Comercial;23.613,55;Pago
+DES0313;2023-07-28;Marketing e Eventos;Feira setorial;Comercial;16756.71;Pago
+DES0314;2023-07-29;Folha de Pagamento;Benefícios;Recursos Humanos;143005.89;Pago
+DES0315;2023-07-30;Aluguel e Condomínio;Aluguel da sede;Administrativo;47467.04;Pago
+DES0316;2023-07-31;COBRANÇA E RECUPERAÇÃO;Assessoria de cobrança;Cobrança;8.994,50;Pago
+DES0317;2023-08-02;Auditoria e Consultoria;Consultoria regulatória;Controladoria;27001.24;Pago
+DES0318;2023-08-02;Folha de Pagamento;13º proporcional;Recursos Humanos;265447.74;Pago
+DES0319;2023-08-02;Impostos e Taxas;Tributos diversos;Financeiro;32564.30;Pago
+DES0320;2023-08-02;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;28133.46;Pago
+DES0321;2023-08-03;Auditoria e Consultoria;Auditoria independente;Controladoria;33341.30;Pago
+DES0322;2023-08-04;Folha de Pagamento;Salários e encargos;Recursos Humanos;258175.78;Cancelado  
+DES0323;2023-08-06;Despesas Gerais;Material de escritório;Administrativo;4889.54;Pago
+DES0324;2023-08-07;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;18637.19;Pago
+DES0325;2023-08-07;Marketing e Eventos;Feira setorial;Comercial;4581.10;Pago
+DES0326;2023-08-08;Marketing e Eventos;Feira setorial;Comercial;20996.25;Pago
+DES0327;2023-08-09;Folha de Pagamento;13º proporcional;Recursos Humanos;115820.40;Pago
+DES0328;2023-08-11;Folha de Pagamento;Salários e encargos;Recursos Humanos;R$ 171.438,22;Pago
+DES0329;2023-08-13;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;32944.90;Pago
+DES0330;2023-08-13;cobrança e recuperação;Notificações extrajudiciais;Cobrança;42635.25;Pago
+DES0331;13/08/2023;Impostos e Taxas;Taxas de fiscalização;Financeiro;17735.46;Pago
+DES0332;13-08-23;Serviços Jurídicos;Honorários advocatícios;Jurídico;8160.94;Pago
+DES0333;2023-08-13;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;54926.64;Pago
+DES0334;2023-08-15;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;34507.64;Pago
+DES0335;2023-08-16;Serviços Jurídicos;Honorários advocatícios;Jurídico;15756.92;Pago
+DES0336;2023-08-17;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;18226.78;Pago
+DES0337;2023-08-18;Análise de Crédito e Bureaus  ;Consultas a bureaus;Crédito;17131.96;Pago
+DES0338;2023-08-18;Auditoria e Consultoria;Consultoria regulatória;Controladoria;17225.63;Pago
+DES0339;2023-08-19;Auditoria e Consultoria;Consultoria regulatória;Controladoria;41219.78;Pago
+DES0340;2023-08-19;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;R$ 7.756,98;Pago
+DES0341;19/08/2023;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;10649.07;Pago
+DES0342;2023-08-21;Auditoria e Consultoria;Auditoria independente;Controladoria;27400.58;Pago
+DES0343;22/08/2023;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;5478.36;Pago
+DES0344;2023-08-23;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;8507.22;  Pago
+DES0345;2023-08-23;Auditoria e Consultoria;Consultoria regulatória;Controladoria;90688.77;  Pago
+DES0346;2023-08-23;Despesas Gerais;Material de escritório;Administrativo;4151.21;Pago
+DES0347;2023-08-23;Marketing e Eventos;Campanha digital;Comercial;12038.02;Pago
+DES0348;2023-08-23;Tecnologia e Software  ;Licenças de software;Tecnologia;14993.01;Pago
+DES0349;2023-08-24;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;13555.36;Pago
+DES0350;2023-08-25;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;46416.05;Pago
+DES0351;2023-08-25;Tecnologia e Software;Licenças de software;Tecnologia;60576.10;Pago
+DES0352;2023-08-26;Impostos e Taxas;Tributos diversos;Financeiro;75751.04;Pago
+DES0353;2023-08-26;Tecnologia e Software;Suporte de TI;Tecnologia;17358.98;Pago
+DES0354;2023-08-27;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;7833.69;Pago
+DES0355;2023-08-27;  Impostos  e Taxas;Taxas de fiscalização;Financeiro;29423.88;Pago
+DES0356;2023-08-28;Aluguel e Condomínio  ;Condomínio e IPTU;Administrativo;50732.26;Pago
+DES0357;2023-08-29;Auditoria e Consultoria;Consultoria regulatória;Controladoria;57014.65;pago
+DES0358;2023-08-30;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;10043.33;Pago
+DES0359;30/08/2023;Despesas Gerais;Viagens;Administrativo;6032.55;Pago
+DES0360;2023-08-31;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;11447.71;Pago
+DES0361;2023-09-03;Marketing e Eventos;Feira setorial;Comercial;40549.26;Pago
+DES0362;2023-09-04;Despesas Gerais;Material de escritório;Administrativo;6.185,48;Pago
+DES0363;2023-09-04;Serviços Jurídicos;Custas processuais;Jurídico;64.438,13;Pago
+DES0364;2023-09-07;Despesas Gerais;Viagens;Administrativo;4.655,07;Pago
+DES0365;2023-09-07;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;34613.75;Pago
+DES0366;2023-09-08;Análise de Crédito e Bureaus  ;Relatórios setoriais;Crédito;6473.33;Pago
+DES0367;2023-09-08;  Serviços  Jurídicos;Honorários advocatícios;Jurídico;7419.91;Pago
+DES0368;2023-09-11;Despesas Gerais;Viagens;Administrativo;1762.48;Pago
+DES0369;2023-09-12;Folha de Pagamento;13º proporcional;Recursos Humanos;159662.69;Pago
+DES0370;2023-09-13;análise de crédito e bureaus;Relatórios setoriais;Crédito;7049.04;Pago
+DES0371;2023-09-13;Despesas Gerais;Material de escritório;Administrativo;7770.83;Pago
+DES0372;2023-09-14;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;22890.84;Pago
+DES0373;2023-09-14;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;18.544,83;Pago
+DES0374;2023-09-15;Serviços Jurídicos;Honorários advocatícios;Jurídico;6465.54;Pago
+DES0375;2023-09-15;Tecnologia e Software;Suporte de TI;Tecnologia;R$ 63.268,15;Pago
+DES0376;2023-09-16;Auditoria e Consultoria;Consultoria regulatória;Controladoria;46294.97;Pago
+DES0377;2023-09-16;Serviços Jurídicos;Custas processuais;Jurídico;37298.56;Pago
+DES0378;2023-09-17;  Marketing  e Eventos;Feira setorial;Comercial;23672.06;Pago
+DES0379;2023-09-18;Marketing e Eventos;Feira setorial;Comercial;10173.02;Pago
+DES0380;2023-09-21;folha de pagamento;Salários e encargos;Recursos Humanos;144121.76;Pago
+DES0381;2023-09-21;Serviços Jurídicos;Honorários advocatícios;Jurídico;18.601,58;Pago
+DES0382;2023-09-21;Serviços Jurídicos;Honorários advocatícios;Jurídico;14101.08;Pago
+DES0383;2023-09-22;Despesas Gerais;Serviços gerais;Administrativo;10435.13;Pago
+DES0384;23-09-23;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;25943.59;Pago
+DES0385;2023-09-24;Marketing e Eventos;Feira setorial;Comercial;68601.63;Pago
+DES0386;24-09-23;Marketing e Eventos;Material institucional;Comercial;21923.96;Pago
+DES0387;2023-09-25;FOLHA DE PAGAMENTO;Salários e encargos;Recursos Humanos;179232.63;Pago
+DES0388;2023-09-26;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;7439.14;pago
+DES0389;2023-09-27;Aluguel e Condomínio;Aluguel da sede;Administrativo;53394.57;Pago
+DES0390;2023-09-27;auditoria e consultoria;Auditoria independente;Controladoria;25906.45;Pago
+DES0391;2023-09-27;Serviços Jurídicos;Honorários advocatícios;Jurídico;36909.97;Pago
+DES0392;2023-09-28;  Aluguel  e Condomínio;Aluguel da sede;Administrativo;43612.88;Pago
+DES0393;2023-10-01;Despesas Gerais;Serviços gerais;Administrativo;1860.27;Pago
+DES0394;2023-10-01;Folha de Pagamento;13º proporcional;Recursos Humanos;112328.52;Pago
+DES0395;2023-10-01;Marketing e Eventos;Feira setorial;Comercial;37451.34;Pago
+DES0396;2023-10-03;Folha de Pagamento;Salários e encargos;Recursos Humanos;206959.08;  Pago
+DES0397;2023-10-04;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;6446.29;Pago
+DES0398;2023-10-05;Auditoria e Consultoria;Consultoria regulatória;Controladoria;58457.67;Pago
+DES0399;2023-10-05;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;8157.67;Pago
+DES0400;2023-10-05;Despesas Gerais;Material de escritório;Administrativo;5560.63;Cancelado
+DES0401;2023-10-05;Impostos e Taxas;Tributos diversos;Financeiro;R$ 16.066,99;Pago
+DES0402;2023-10-07;Serviços Jurídicos;Custas processuais;Jurídico;-42755.40;Pago
+DES0403;2023-10-07;TECNOLOGIA E SOFTWARE;Hospedagem em nuvem;Tecnologia;19410.83;Pago
+DES0404;2023-10-08;Folha de Pagamento;13º proporcional;Recursos Humanos;89308.68;Pago
+DES0405;2023-10-10;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;2268.09;Pago
+DES0406;2023-10-10;Despesas Gerais;Serviços gerais;Administrativo;4269.08;Pago
+DES0407;2023-10-11;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;R$ 3.659,14;Pago
+DES0408;2023-10-12;  Serviços  Jurídicos;Custas processuais;Jurídico;48388.77;Pago
+DES0409;14/10/2023;Tecnologia e Software;Licenças de software;Tecnologia;48239.17;Pago
+DES0410;2023-10-19;Impostos e Taxas;Tributos diversos;Financeiro;22406.74;Pago
+DES0411;2023-10-19;  Marketing  e Eventos;Campanha digital;Comercial;13355.70;Pago
+DES0412;2023-10-19;Marketing e Eventos;Feira setorial;Comercial;10.334,95;Pago
+DES0413;2023-10-19;Serviços Jurídicos;Honorários advocatícios;Jurídico;26102.81;Pago
+DES0414;20/10/2023;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;15897.23;Pago
+DES0415;2023-10-22;Marketing e Eventos;Feira setorial;Comercial;37135.20;Pago
+DES0416;2023-10-24;Folha de Pagamento;Salários e encargos;Recursos Humanos;332700.24;Pago
+DES0417;2023-10-25;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;8626.79;pago
+DES0418;2023-10-27;  Despesas  Gerais;Material de escritório;Administrativo;5374.21;Pago
+DES0419;2023-10-27;  Serviços  Jurídicos;Honorários advocatícios;Jurídico;16229.69;Pago
+DES0420;2023-10-27;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;33977.60;Pago
+DES0421;2023-10-28;Impostos e Taxas;Taxas de fiscalização;Financeiro;R$ 40.495,41;Pago
+DES0422;29/10/2023;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;14608.78;Pago
+DES0423;2023-10-30;Despesas Gerais;Viagens;Administrativo;8740.84;Pago
+DES0424;30/10/2023;Serviços Jurídicos;Honorários advocatícios;Jurídico;29418.46;Cancelado
+DES0425;2023-10-30;Serviços Jurídicos;Honorários advocatícios;Jurídico;15204.48;Pago
+DES0426;01/11/2023;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;32179.02;Pago
+DES0427;2023-11-01;Marketing e Eventos;Material institucional;Comercial;36940.23;Pago
+DES0428;2023-11-01;Serviços Jurídicos;Custas processuais;Jurídico;42161.83;Pago
+DES0429;2023-11-01;  Tecnologia  e Software;Licenças de software;Tecnologia;20290.24;Pago
+DES0430;2023-11-01;  Tecnologia  e Software;Hospedagem em nuvem;Tecnologia;38735.96;Pago
+DES0431;02/11/2023;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;13170.37;Pago
+DES0432;2023-11-02;Folha de Pagamento;Benefícios;Recursos Humanos;149986.37;Pago
+DES0433;2023-11-02;Marketing e Eventos;Material institucional;Comercial;24.272,44;Pago
+DES0434;2023-11-03;Tecnologia e Software;Licenças de software;Tecnologia;17266.99;Pago
+DES0435;2023-11-04;Folha de Pagamento;Salários e encargos;Recursos Humanos;236951.87;Pago
+DES0436;2023-11-04;Folha de Pagamento;13º proporcional;Recursos Humanos;192581.28;pago
+DES0437;2023-11-04;Impostos e Taxas;Taxas de fiscalização;Financeiro;34965.00;Pago
+DES0438;2023-11-05;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;8936.89;Pago
+DES0439;2023-11-05;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;27178.52;Pago
+DES0440;2023-11-07;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;10820.65;Pago
+DES0441;2023-11-08;Folha de Pagamento;Salários e encargos;Recursos Humanos;172867.64;Pago
+DES0442;2023-11-10;Aluguel e Condomínio  ;Aluguel da sede;Administrativo;37198.22;Pago
+DES0443;2023-11-10;Impostos e Taxas;Tributos diversos;Financeiro;25.347,33;Pago
+DES0444;2023-11-12;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;38163.24;pago
+DES0445;2023-11-12;Impostos e Taxas;Taxas de fiscalização;Financeiro;8206.15;Pago
+DES0446;2023-11-12;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;18877.17;Pago
+DES0447;2023-11-13;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;12506.39;Pago
+DES0448;2023-11-13;Marketing e Eventos;Campanha digital;Comercial;12.139,39;Pago
+DES0449;2023-11-14;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;9515.32;Pago
+DES0450;2023-11-14;Marketing e Eventos;Material institucional;Comercial;12819.21;Pago
+DES0451;2023-11-17;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;20.091,07;Pago
+DES0452;18/11/2023;Despesas Gerais;Serviços gerais;Administrativo;4013.99;Pago
+DES0453;2023-11-19;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;11656.77;Pago
+DES0454;19-11-23;Marketing e Eventos;Campanha digital;Comercial;22463.16;Pago
+DES0455;2023-11-19;Marketing e Eventos;Feira setorial;Comercial;19225.41;Pago
+DES0456;2023-11-19;Serviços Jurídicos;Honorários advocatícios;Jurídico;52846.59;Pago
+DES0457;2023-11-19;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;28026.03;Pago
+DES0458;2023-11-20;Impostos e Taxas;Taxas de fiscalização;Financeiro;23116.83;Pago
+DES0459;2023-11-21;  Cobrança  e Recuperação;Assessoria de cobrança;Cobrança;13514.09;Pago
+DES0460;2023-11-22;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;8021.21;Pago
+DES0461;2023-11-22;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;5262.79;Pago
+DES0462;2023-11-23;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;15729.95;Pago
+DES0463;2023-11-23;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;10042.22;Pago
+DES0464;2023-11-23;Despesas Gerais;Serviços gerais;Administrativo;R$ 6.883,02;Pago
+DES0465;24/11/2023;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;15956.76;Pago
+DES0466;25-11-23;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;44469.09;Pago
+DES0467;2023-11-25;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;48.944,61;Pago
+DES0468;2023-11-25;Tecnologia e Software;Licenças de software;Tecnologia;R$ 45.266,43;Pago
+DES0469;2023-11-26;Marketing e Eventos;Feira setorial;Comercial;31199.30;pago
+DES0470;2023-11-26;Tecnologia e Software;Suporte de TI;Tecnologia;R$ 32.266,49;Pago
+DES0471;2023-11-27;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;6834.28;Pago
+DES0472;2023-11-27;Despesas Gerais;Viagens;Administrativo;6734.23;PAGO
+DES0473;2023-11-27;Folha de Pagamento;Benefícios;Recursos Humanos;190476.09;Pago
+DES0474;2023-11-27;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;52.634,17;Pago
+DES0475;2023-11-28;Folha de Pagamento;Salários e encargos;Recursos Humanos;170476.14;Pago
+DES0476;2023-11-28;Tecnologia e Software;Licenças de software;Tecnologia;29478.04;Pago
+DES0477;2023-11-28;Tecnologia e Software;Licenças de software;Tecnologia;48.308,84;Pago
+DES0478;2023-11-29;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;R$ 35.827,79;Pago
+DES0479;2023-12-01;Auditoria e Consultoria;Consultoria regulatória;Controladoria;R$ 37.475,62;Pago
+DES0480;2023-12-01;Tecnologia e Software;Suporte de TI;Tecnologia;31161.74;Pago
+DES0481;2023-12-02;SERVIÇOS JURÍDICOS;Custas processuais;Jurídico;34903.30;Pago
+DES0482;2023-12-03;Marketing e Eventos;Feira setorial;Comercial;R$ 12.577,16;Pago
+DES0483;2023-12-04;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;18493.25;Pago
+DES0484;2023-12-06;Aluguel e Condomínio  ;Aluguel da sede;Administrativo;47930.24;Pago
+DES0485;2023-12-06;Despesas Gerais;Viagens;Administrativo;R$ 26.854,09;Pago
+DES0486;2023-12-08;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;14583.36;Pago
+DES0487;2023-12-09;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;18213.25;Pago
+DES0488;09-12-23;Tecnologia e Software;Suporte de TI;Tecnologia;59637.10;Pago
+DES0489;2023-12-10;Marketing e Eventos;Material institucional;Comercial;53554.75;Pago
+DES0490;2023-12-11;Folha de Pagamento;Salários e encargos;Recursos Humanos;193381.40;Pago
+DES0491;2023-12-12;Serviços Jurídicos;Custas processuais;Jurídico;6829.84;Pago
+DES0492;2023-12-14;despesas gerais;Viagens;Administrativo;3199.92;Pago
+DES0493;2023-12-17;ANÁLISE DE CRÉDITO E BUREAUS;Consultas a bureaus;Crédito;22231.26;Pago
+DES0494;2023-12-17;Despesas Gerais;Material de escritório;Administrativo;6228.65;Pago
+DES0495;2023-12-19;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;5052.71;Pago
+DES0496;2023-12-21;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;26202.19;Pago
+DES0497;2023-12-21;Tecnologia e Software;Suporte de TI;Tecnologia;R$ 63.323,15;Pago
+DES0498;2023-12-22;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;10193.48;PAGO
+DES0499;2023-12-22;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;5541.17;PAGO
+DES0500;2023-12-23;Aluguel e Condomínio;Aluguel da sede;Administrativo;50647.45;Pago
+DES0501;2023-12-23;Despesas Gerais;Material de escritório;Administrativo;7155.27;Pago
+DES0502;2023-12-26;Folha de Pagamento;Benefícios;Recursos Humanos;199747.89;Pago
+DES0503;2023-12-28;Auditoria e Consultoria  ;Auditoria independente;Controladoria;27056.74;Pago
+DES0504;2023-12-28;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;41471.66;Pago
+DES0505;2023-12-28;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;29.271,72;Cancelado
+DES0506;2023-12-29;Despesas Gerais;Material de escritório;Administrativo;5179.04;Pago
+DES0507;2023-12-29;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;24359.97;Pago
+DES0508;2023-12-31;Serviços Jurídicos;Custas processuais;Jurídico;R$ 30.438,12;Pago
+DES0509;2024-01-02;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;11499.54;Pago
+DES0510;2024-01-03;Despesas Gerais;Serviços gerais;Administrativo;6575.98;Pago
+DES0511;2024-01-03;Serviços Jurídicos;Honorários advocatícios;Jurídico;15678.57;Pago
+DES0512;2024-01-04;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;8.272,86;Pago
+DES0513;04/01/2024;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;23298.33;Pago
+DES0514;2024-01-04;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;26031.63;Pago
+DES0515;2024-01-04;Tecnologia e Software;Licenças de software;Tecnologia;37223.96;Pago
+DES0516;2024-01-05;Marketing e Eventos;Campanha digital;Comercial;18987.90;Pago
+DES0517;2024-01-06;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;9284.25;Pago
+DES0518;2024-01-06;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;-39495.78;Pago
+DES0519;2024-01-08;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;16035.88;Pago
+DES0520;2024-01-09;Auditoria e Consultoria;Auditoria independente;Controladoria;12945.92;Pago
+DES0521;2024-01-09;Marketing e Eventos;Material institucional;Comercial;38214.83;Pago
+DES0522;2024-01-11;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;8042.32;Pago
+DES0523;2024-01-11;Marketing e Eventos;Feira setorial;Comercial;9.663,57;Pago
+DES0524;2024-01-12;MARKETING E EVENTOS;Material institucional;Comercial;14588.94;Pago
+DES0525;2024-01-12;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;23644.85;Pago
+DES0526;2024-01-13;Aluguel e Condomínio;Aluguel da sede;Administrativo;41624.67;Pago
+DES0527;14-01-24;Análise de Crédito e Bureaus  ;Consultas a bureaus;Crédito;19727.98;Pago
+DES0528;2024-01-14;Auditoria e Consultoria;Auditoria independente;Controladoria;19338.06;Pago
+DES0529;2024-01-16;  Análise  de Crédito e Bureaus;Relatórios setoriais;Crédito;9763.24;Pago
+DES0530;2024-01-16;Tecnologia e Software;Suporte de TI;Tecnologia;69593.45;Pago
+DES0531;17-01-24;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;15676.61;Pago
+DES0532;2024-01-18;Despesas Gerais;Viagens;Administrativo;2.838,01;Pago
+DES0533;2024-01-20;Auditoria e Consultoria;Auditoria independente;Controladoria;23312.71;Pago
+DES0534;20-01-24;Despesas Gerais;Viagens;Administrativo;8391.06;Pago
+DES0535;2024-01-20;Marketing e Eventos;Campanha digital;Comercial;24438.94;Pago
+DES0536;2024-01-21;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;13487.06;Pago
+DES0537;2024-01-21;Folha de Pagamento;13º proporcional;Recursos Humanos;200.580,74;Pago
+DES0538;2024-01-22;  Despesas  Gerais;Serviços gerais;Administrativo;2837.52;Pago
+DES0539;2024-01-23;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;9254.49;Pago
+DES0540;2024-01-24;  Análise  de Crédito e Bureaus;Relatórios setoriais;Crédito;22889.66;Pago
+DES0541;2024-01-24;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;15425.54;pago
+DES0542;2024-01-24;Folha de Pagamento;Salários e encargos;Recursos Humanos;147263.38;PAGO
+DES0543;2024-01-24;Folha de Pagamento;13º proporcional;Recursos Humanos;230460.80;Pago
+DES0544;2024-01-25;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;50124.07;Pago
+DES0545;2024-01-25;Tecnologia e Software;Licenças de software;Tecnologia;55420.15;Pago
+DES0546;2024-01-26;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;56859.95;Pago
+DES0547;2024-01-26;Marketing e Eventos;Feira setorial;Comercial;11618.15;Pago
+DES0548;2024-01-27;Impostos e Taxas;Taxas de fiscalização;Financeiro;18834.49;PAGO
+DES0549;2024-01-27;Marketing e Eventos;Feira setorial;Comercial;10553.86;Pago  
+DES0550;2024-01-28;  Impostos  e Taxas;Taxas de fiscalização;Financeiro;21774.28;Pago
+DES0551;2024-01-28;Tecnologia e Software;Suporte de TI;Tecnologia;34472.16;PAGO
+DES0552;2024-01-30;Serviços Jurídicos;Custas processuais;Jurídico;13709.32;Pago
+DES0553;2024-01-30;Serviços Jurídicos;Custas processuais;Jurídico;12457.60;Pago
+DES0554;2024-01-31;Auditoria e Consultoria;Auditoria independente;Controladoria;20960.49;Pago
+DES0555;2024-02-01;Despesas Gerais;Serviços gerais;Administrativo;7849.35;Pago
+DES0556;2024-02-02;Despesas Gerais;Viagens;Administrativo;7259.99;Pago
+DES0557;2024-02-02;despesas gerais;Viagens;Administrativo;3679.35;Pago
+DES0558;2024-02-04;Marketing e Eventos;Material institucional;Comercial;15434.91;Pago
+DES0559;2024-02-04;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;20547.32;Pago
+DES0560;2024-02-05;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;11.828,33;Pago
+DES0561;2024-02-06;FOLHA DE PAGAMENTO;Benefícios;Recursos Humanos;162168.78;Pago
+DES0562;2024-02-07;Folha de Pagamento;Salários e encargos;Recursos Humanos;228412.16;Pago
+DES0563;2024-02-07;Marketing e Eventos;Material institucional;Comercial;9401.60;Pago
+DES0564;2024-02-10;Tecnologia e Software;Licenças de software;Tecnologia;12960.03;PAGO
+DES0565;2024-02-12;Tecnologia e Software;Suporte de TI;Tecnologia;35355.41;Pago
+DES0566;2024-02-13;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;9887.80;Pago
+DES0567;2024-02-13;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;18360.86;Pago
+DES0568;13/02/2024;Impostos e Taxas;Tributos diversos;Financeiro;21638.03;Pago
+DES0569;2024-02-13;Tecnologia e Software;Licenças de software;Tecnologia;48861.89;Pago
+DES0570;2024-02-14;Folha de Pagamento;Benefícios;Recursos Humanos;204172.88;Pago
+DES0571;2024-02-15;Despesas Gerais;Material de escritório;Administrativo;1019.56;Pago
+DES0572;15/02/2024;Marketing e Eventos;Campanha digital;Comercial;58932.93;Pago
+DES0573;15/02/2024;Serviços Jurídicos;Honorários advocatícios;Jurídico;13793.45;Pago
+DES0574;2024-02-16;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;10068.40;Pago
+DES0575;2024-02-17;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;15797.93;Pago
+DES0576;2024-02-17;tecnologia e software;Hospedagem em nuvem;Tecnologia;R$ 17.417,34;Pago
+DES0577;2024-02-18;Despesas Gerais;Material de escritório;Administrativo;R$ 3.258,43;Pago
+DES0578;2024-02-18;  Impostos  e Taxas;Taxas de fiscalização;Financeiro;40209.03;Pago
+DES0579;18/02/2024;Impostos e Taxas;Tributos diversos;Financeiro;15018.76;Pago
+DES0580;2024-02-19;Impostos e Taxas  ;Taxas de fiscalização;Financeiro;16161.00;Pago
+DES0581;2024-02-20;ANÁLISE DE CRÉDITO E BUREAUS;Relatórios setoriais;Crédito;7728.42;Pago
+DES0582;2024-02-21;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;17163.35;Pago
+DES0583;2024-02-21;Folha de Pagamento;Benefícios;Recursos Humanos;194303.62;Pago
+DES0584;2024-02-22;análise de crédito e bureaus;Relatórios setoriais;Crédito;11523.90;Pago
+DES0585;22/02/2024;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;20628.17;Pago
+DES0586;2024-02-23;Despesas Gerais;Serviços gerais;Administrativo;4081.43;PAGO
+DES0587;2024-02-23;Folha de Pagamento;Benefícios;Recursos Humanos;168392.42;Pago
+DES0588;2024-02-23;Folha de Pagamento;Salários e encargos;Recursos Humanos;168390.71;Pago
+DES0589;23-02-24;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;33766.33;Pago
+DES0590;25/02/2024;Folha de Pagamento;Salários e encargos;Recursos Humanos;228496.79;Pago
+DES0591;2024-02-25;Tecnologia e Software;Licenças de software;Tecnologia;33096.81;  Pago
+DES0592;2024-02-26;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;18675.68;Pago
+DES0593;2024-02-27;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;23617.62;Pago
+DES0594;27-02-24;Despesas Gerais;Serviços gerais;Administrativo;12991.04;Pago
+DES0595;2024-02-27;Marketing e Eventos;Feira setorial;Comercial;29328.98;Pago
+DES0596;2024-02-28;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;8660.08;Pago
+DES0597;2024-02-28;Cobrança e Recuperação  ;Assessoria de cobrança;Cobrança;13647.47;Pago
+DES0598;2024-03-01;Folha de Pagamento;13º proporcional;Recursos Humanos;195549.21;Pago
+DES0599;2024-03-01;Folha de Pagamento;13º proporcional;Recursos Humanos;256366.85;Pago
+DES0600;2024-03-02;Auditoria e Consultoria;Auditoria independente;Controladoria;21.816,64;Pago
+DES0601;2024-03-03;tecnologia e software;Hospedagem em nuvem;Tecnologia;76515.39;Pago
+DES0602;04/03/2024;Serviços Jurídicos;Custas processuais;Jurídico;12682.90;Pago
+DES0603;2024-03-04;Tecnologia e Software;Suporte de TI;Tecnologia;18151.21;Pago
+DES0604;2024-03-05;Tecnologia e Software;Suporte de TI;Tecnologia;11385.79;Pago
+DES0605;06-03-24;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;54625.44;Pago
+DES0606;2024-03-06;Impostos e Taxas;Taxas de fiscalização;Financeiro;23105.74;Pago
+DES0607;2024-03-07;Despesas Gerais;Material de escritório;Administrativo;3679.44;Pago
+DES0608;2024-03-09;Aluguel e Condomínio;Aluguel da sede;Administrativo;38819.96;Pago
+DES0609;2024-03-09;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;7248.89;Pago
+DES0610;10/03/2024;Folha de Pagamento;Benefícios;Recursos Humanos;198395.77;Pago
+DES0611;2024-03-10;Marketing e Eventos;Feira setorial;Comercial;40669.91;Pago
+DES0612;2024-03-12;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;4925.28;Pago
+DES0613;2024-03-12;Impostos e Taxas;Tributos diversos;Financeiro;R$ 19.193,41;Pago
+DES0614;14-03-24;Aluguel e Condomínio;Aluguel da sede;Administrativo;38097.53;Pago
+DES0615;2024-03-14;Tecnologia e Software;Suporte de TI;Tecnologia;20239.13;Pago
+DES0616;15-03-24;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;7487.50;Pago
+DES0617;2024-03-15;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;7.400,22;Pago
+DES0618;2024-03-16;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;6249.85;Pago
+DES0619;2024-03-16;Despesas Gerais;Viagens;Administrativo;2869.72;Pago
+DES0620;2024-03-18;Despesas Gerais;Viagens;Administrativo;8614.97;Pago
+DES0621;2024-03-18;Impostos e Taxas;Tributos diversos;Financeiro;20.832,24;Cancelado
+DES0622;19/03/2024;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;43936.76;Pago
+DES0623;20/03/2024;Folha de Pagamento;Salários e encargos;Recursos Humanos;168847.73;Pago
+DES0624;2024-03-21;tecnologia e software;Hospedagem em nuvem;Tecnologia;34425.74;Pago
+DES0625;2024-03-22;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;R$ 12.475,32;Pago
+DES0626;23-03-24;Aluguel e Condomínio;Aluguel da sede;Administrativo;46547.12;Pago
+DES0627;2024-03-23;  Aluguel  e Condomínio;Aluguel da sede;Administrativo;46191.34;Pago
+DES0628;24/03/2024;Marketing e Eventos;Campanha digital;Comercial;9246.41;Pago
+DES0629;2024-03-25;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;54357.82;Pago
+DES0630;25/03/2024;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;5229.10;Pago
+DES0631;2024-03-25;Impostos e Taxas;Taxas de fiscalização;Financeiro;14944.03;Pago
+DES0632;2024-03-26;Impostos e Taxas;Tributos diversos;Financeiro;19865.35;Pago
+DES0633;2024-03-27;Tecnologia e Software  ;Hospedagem em nuvem;Tecnologia;31188.53;Pago
+DES0634;2024-03-28;Despesas Gerais;Serviços gerais;Administrativo;9667.69;Pago
+DES0635;2024-03-29;Despesas Gerais;Serviços gerais;Administrativo;5.238,38;Pago
+DES0636;2024-03-30;Tecnologia e Software;Licenças de software;Tecnologia;28368.44;Pago
+DES0637;2024-03-31;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;8735.13;pago
+DES0638;2024-03-31;Folha de Pagamento;13º proporcional;Recursos Humanos;142679.07;pago
+DES0639;2024-04-01;Despesas Gerais;Material de escritório;Administrativo;7146.39;Pago
+DES0640;2024-04-02;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;6013.26;Pago
+DES0641;2024-04-02;Auditoria e Consultoria;Auditoria independente;Controladoria;29.956,31;Pago
+DES0642;02/04/2024;Serviços Jurídicos;Honorários advocatícios;Jurídico;104586.41;Pago
+DES0643;2024-04-06;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;7.445,11;Pago
+DES0644;2024-04-06;Impostos e Taxas;Tributos diversos;Financeiro;33529.99;Pago
+DES0645;2024-04-07;Marketing e Eventos;Material institucional;Comercial;R$ 11.996,22;Pago
+DES0646;08-04-24;Aluguel e Condomínio;Aluguel da sede;Administrativo;40818.74;Pago
+DES0647;2024-04-09;MARKETING E EVENTOS;Feira setorial;Comercial;19436.63;Pago
+DES0648;2024-04-10;folha de pagamento;13º proporcional;Recursos Humanos;153679.55;Pago
+DES0649;2024-04-11;Despesas Gerais;Material de escritório;Administrativo;3766.82;Pago
+DES0650;2024-04-14;Despesas Gerais;Serviços gerais;Administrativo;6582.87;Pago
+DES0651;2024-04-16;Auditoria e Consultoria;Consultoria regulatória;Controladoria;45022.16;Pago
+DES0652;2024-04-17;Aluguel e Condomínio;Aluguel da sede;Administrativo;57112.15;Pago
+DES0653;2024-04-17;Aluguel e Condomínio;Aluguel da sede;Administrativo;35098.07;Pago
+DES0654;2024-04-19;Despesas Gerais;Viagens;Administrativo;22379.68;Pago
+DES0655;2024-04-19;Impostos e Taxas;Tributos diversos;Financeiro;43268.13;PAGO
+DES0656;2024-04-20;Folha de Pagamento;13º proporcional;Recursos Humanos;215646.62;Pago
+DES0657;20-04-24;Marketing e Eventos;Feira setorial;Comercial;19613.99;Pago
+DES0658;2024-04-21;Despesas Gerais;Serviços gerais;Administrativo;10383.02;Pago
+DES0659;2024-04-23;Serviços Jurídicos;Honorários advocatícios;Jurídico;9903.62;Pago
+DES0660;2024-04-24;Despesas Gerais;Material de escritório;Administrativo;7368.62;Pago
+DES0661;2024-04-24;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;8603.34;Pago
+DES0662;24/04/2024;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;44072.76;Pago
+DES0663;2024-04-25;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;51494.60;Pago
+DES0664;2024-04-26;análise de crédito e bureaus;Consultas a bureaus;Crédito;13577.75;Pago
+DES0665;2024-04-26;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;23442.87;pago
+DES0666;2024-04-27;Folha de Pagamento;13º proporcional;Recursos Humanos;185001.20;  Pago
+DES0667;27-04-24;Impostos e Taxas;Tributos diversos;Financeiro;38541.81;Pago
+DES0668;2024-04-27;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 57.701,74;Pago
+DES0669;2024-04-28;Impostos e Taxas;Taxas de fiscalização;Financeiro;R$ 10.175,77;Pago
+DES0670;2024-04-29;Marketing e Eventos;Campanha digital;Comercial;28392.49;Pago
+DES0671;2024-04-30;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;17920.43;Pago
+DES0672;2024-05-01;Impostos e Taxas;Tributos diversos;Financeiro;27907.00;Pago
+DES0673;2024-05-01;Tecnologia e Software;Suporte de TI;Tecnologia;17091.99;Pago
+DES0674;2024-05-03;Despesas Gerais;Material de escritório;Administrativo;11838.10;Pago
+DES0675;2024-05-04;Despesas Gerais;Material de escritório;Administrativo;10.160,20;Pago
+DES0676;2024-05-04;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;39382.25;Pago
+DES0677;2024-05-05;Despesas Gerais;Viagens;Administrativo;4545.92;Pago
+DES0678;2024-05-05;Marketing e Eventos;Feira setorial;Comercial;14027.41;Pago
+DES0679;05/05/2024;Serviços Jurídicos;Custas processuais;Jurídico;19888.65;Pago
+DES0680;2024-05-06;Folha de Pagamento;Salários e encargos;Recursos Humanos;392211.66;Pago
+DES0681;2024-05-06;Serviços Jurídicos;Honorários advocatícios;Jurídico;23186.36;Pago
+DES0682;2024-05-07;Auditoria e Consultoria;Auditoria independente;Controladoria;34.911,56;Pago
+DES0683;2024-05-08;Auditoria e Consultoria;Auditoria independente;Controladoria;27134.15;Pago
+DES0684;2024-05-09;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;15437.42;Pago
+DES0685;2024-05-09;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;28.088,56;Pago
+DES0686;09/05/2024;Marketing e Eventos;Campanha digital;Comercial;8371.87;Pago
+DES0687;2024-05-09;Marketing e Eventos  ;Material institucional;Comercial;43882.72;Pago
+DES0688;2024-05-09;Serviços Jurídicos;Honorários advocatícios;Jurídico;31694.98;Pago
+DES0689;2024-05-09;Serviços Jurídicos;Honorários advocatícios;Jurídico;19837.87;Pago
+DES0690;2024-05-10;Despesas Gerais;Serviços gerais;Administrativo;5822.38;Pago
+DES0691;2024-05-10;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;64573.60;Pago
+DES0692;2024-05-11;Despesas Gerais;Serviços gerais;Administrativo;29914.07;Pago  
+DES0693;2024-05-12;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;8568.49;Pago
+DES0694;2024-05-12;Auditoria e Consultoria;Auditoria independente;Controladoria;48414.50;Pago
+DES0695;2024-05-12;Despesas Gerais;Material de escritório;Administrativo;4453.22;Pago
+DES0696;2024-05-13;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;-11499.60;Pago
+DES0697;2024-05-13;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;12865.48;Pago
+DES0698;14-05-24;Tecnologia e Software;Suporte de TI;Tecnologia;24.864,16;Pago
+DES0699;2024-05-16;ANÁLISE DE CRÉDITO E BUREAUS;Consultas a bureaus;Crédito;15059.89;Pago
+DES0700;2024-05-16;Despesas Gerais;Material de escritório;Administrativo;R$ 6.827,19;Pago
+DES0701;16/05/2024;Tecnologia e Software;Licenças de software;Tecnologia;47127.90;Pago
+DES0702;2024-05-17;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;15476.34;Pago
+DES0703;2024-05-19;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;16985.28;Pago
+DES0704;2024-05-19;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;27954.58;Pago
+DES0705;2024-05-19;Tecnologia e Software;Licenças de software;Tecnologia;6505.28;Pago
+DES0706;2024-05-20;Folha de Pagamento;13º proporcional;Recursos Humanos;161976.83;Pago
+DES0707;2024-05-20;Marketing e Eventos;Feira setorial;Comercial;R$ 16.283,80;Pago
+DES0708;2024-05-20;Serviços Jurídicos;Honorários advocatícios;Jurídico;34916.59;Pago
+DES0709;2024-05-22;Despesas Gerais;Viagens;Administrativo;6669.88;Pago
+DES0710;2024-05-24;Marketing e Eventos;Campanha digital;Comercial;12451.12;Pago
+DES0711;2024-05-25;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;21603.40;Pago
+DES0712;2024-05-25;  Marketing  e Eventos;Feira setorial;Comercial;20349.16;Pago
+DES0713;2024-05-25;Marketing e Eventos;Campanha digital;Comercial;12238.67;Pago
+DES0714;2024-05-25;Serviços Jurídicos;Honorários advocatícios;Jurídico;50677.94;Pago  
+DES0715;25-05-24;Serviços Jurídicos;Custas processuais;Jurídico;39057.12;Pago
+DES0716;2024-05-26;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;8642.87;Pago  
+DES0717;2024-05-27;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;6920.46;pago
+DES0718;2024-05-27;Folha de Pagamento;Salários e encargos;Recursos Humanos;R$ 164.223,89;Pago
+DES0719;29/05/2024;Impostos e Taxas;Taxas de fiscalização;Financeiro;74100.15;Pago
+DES0720;2024-05-29;  Tecnologia  e Software;Suporte de TI;Tecnologia;32452.38;Pago
+DES0721;2024-05-30;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;R$ 6.794,46;Pago
+DES0722;2024-05-30;Tecnologia e Software;Licenças de software;Tecnologia;31191.37;Pago
+DES0723;2024-05-31;Auditoria e Consultoria;Consultoria regulatória;Controladoria;-18138.40;Pago
+DES0724;2024-05-31;Despesas Gerais;Material de escritório;Administrativo;6968.91;Pago
+DES0725;2024-05-31;Despesas Gerais  ;Serviços gerais;Administrativo;5899.76;Pago
+DES0726;2024-05-31;Impostos e Taxas;Tributos diversos;Financeiro;12774.41;pago
+DES0727;2024-06-01;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;R$ 18.480,86;Pago
+DES0728;2024-06-02;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;39967.13;Pago
+DES0729;2024-06-03;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;11351.19;Pago
+DES0730;2024-06-03;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;R$ 13.568,99;Pago
+DES0731;2024-06-04;  Folha  de Pagamento;Benefícios;Recursos Humanos;139969.13;Pago
+DES0732;2024-06-05;Tecnologia e Software  ;Hospedagem em nuvem;Tecnologia;22213.52;Pago
+DES0733;2024-06-06;Folha de Pagamento;Benefícios;Recursos Humanos;126955.00;Pago
+DES0734;2024-06-08;Despesas Gerais;Serviços gerais;Administrativo;9686.46;Pago  
+DES0735;2024-06-10;Aluguel e Condomínio;Aluguel da sede;Administrativo;47947.58;Pago
+DES0736;2024-06-10;Auditoria e Consultoria;Consultoria regulatória;Controladoria;R$ 22.916,65;Pago
+DES0737;2024-06-11;Aluguel e Condomínio;Aluguel da sede;Administrativo;49724.00;Pago
+DES0738;2024-06-11;Marketing e Eventos;Feira setorial;Comercial;17170.22;Pago
+DES0739;2024-06-15;Despesas Gerais;Serviços gerais;Administrativo;35929.51;Pago
+DES0740;2024-06-16;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;48427.56;Pago
+DES0741;2024-06-16;Folha de Pagamento;Benefícios;Recursos Humanos;163137.79;Pago
+DES0742;2024-06-17;Folha de Pagamento;Benefícios;Recursos Humanos;224089.08;Pago
+DES0743;2024-06-17;Serviços Jurídicos;Honorários advocatícios;Jurídico;22386.26;Pago
+DES0744;2024-06-18;cobrança e recuperação;Assessoria de cobrança;Cobrança;31452.48;Pago
+DES0745;2024-06-18;Despesas Gerais;Material de escritório;Administrativo;R$ 8.262,53;Pago
+DES0746;2024-06-18;Folha de Pagamento;Salários e encargos;Recursos Humanos;137432.48;Pago
+DES0747;18-06-24;Folha de Pagamento;Benefícios;Recursos Humanos;286636.26;Pago
+DES0748;2024-06-18;Marketing e Eventos;Campanha digital;Comercial;43.835,72;Pago
+DES0749;2024-06-19;marketing e eventos;Material institucional;Comercial;21125.15;Pago
+DES0750;2024-06-19;Marketing e Eventos;Material institucional;Comercial;6400.33;Pago
+DES0751;2024-06-20;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;9290.95;Pago
+DES0752;2024-06-21;  Cobrança  e Recuperação;Assessoria de cobrança;Cobrança;28308.75;Pago
+DES0753;2024-06-23;auditoria e consultoria;Auditoria independente;Controladoria;24519.22;Pago
+DES0754;2024-06-23;Auditoria e Consultoria;Consultoria regulatória;Controladoria;20838.91;Pago
+DES0755;25/06/2024;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;15911.80;Pago
+DES0756;2024-06-27;Despesas Gerais;Viagens;Administrativo;7674.43;Pago
+DES0757;2024-06-27;Despesas Gerais;Material de escritório;Administrativo;R$ 1.202,94;Pago
+DES0758;27/06/2024;Tecnologia e Software;Licenças de software;Tecnologia;31840.60;Pago
+DES0759;2024-06-28;Folha de Pagamento;13º proporcional;Recursos Humanos;R$ 192.625,10;Pago
+DES0760;29/06/2024;Tecnologia e Software;Licenças de software;Tecnologia;37883.79;Pago
+DES0761;2024-06-30;Despesas Gerais;Viagens;Administrativo;18382.43;Pago  
+DES0762;2024-07-01;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;44480.39;Pago  
+DES0763;2024-07-02;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;6117.33;Pago
+DES0764;03/07/2024;Tecnologia e Software;Licenças de software;Tecnologia;46317.47;Pago
+DES0765;2024-07-04;Auditoria e Consultoria;Consultoria regulatória;Controladoria;90008.82;Pago
+DES0766;04-07-24;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;5442.57;Pago
+DES0767;2024-07-04;Marketing e Eventos;Campanha digital;Comercial;12598.75;Pago
+DES0768;05/07/2024;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;5251.92;Pago
+DES0769;2024-07-05;Despesas Gerais;Viagens;Administrativo;6133.91;Pago
+DES0770;2024-07-05;Despesas Gerais;Serviços gerais;Administrativo;3017.74;  Pago
+DES0771;2024-07-05;Despesas Gerais;Material de escritório;Administrativo;7.270,56;Pago
+DES0772;06-07-24;Auditoria e Consultoria;Consultoria regulatória;Controladoria;41686.54;Pago
+DES0773;2024-07-08;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;11.947,16;Pago
+DES0774;2024-07-08;Tecnologia e Software;Licenças de software;Tecnologia;22179.40;Pago
+DES0775;2024-07-09;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;12591.76;Pago
+DES0776;2024-07-09;Marketing e Eventos;Material institucional;Comercial;33667.90;Pago
+DES0777;2024-07-10;Auditoria e Consultoria;Auditoria independente;Controladoria;53624.82;Pago
+DES0778;2024-07-11;ALUGUEL E CONDOMÍNIO;Condomínio e IPTU;Administrativo;53561.03;Pago
+DES0779;2024-07-11;cobrança e recuperação;Assessoria de cobrança;Cobrança;18200.06;Pago
+DES0780;11/07/2024;Serviços Jurídicos;Custas processuais;Jurídico;30410.22;Pago
+DES0781;2024-07-12;Serviços Jurídicos;Custas processuais;Jurídico;8482.25;Pago
+DES0782;2024-07-13;Despesas Gerais;Material de escritório;Administrativo;7574.36;Pago
+DES0783;2024-07-14;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;16848.65;pago
+DES0784;2024-07-14;Marketing e Eventos;Material institucional;Comercial;31638.99;Pago
+DES0785;2024-07-15;  Análise  de Crédito e Bureaus;Relatórios setoriais;Crédito;5308.11;Pago
+DES0786;2024-07-15;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;14079.30;PAGO
+DES0787;2024-07-16;Despesas Gerais;Viagens;Administrativo;25902.36;Pago
+DES0788;2024-07-17;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;8926.97;Pago
+DES0789;2024-07-17;Despesas Gerais;Serviços gerais;Administrativo;1935.70;Pago
+DES0790;2024-07-18;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;8767.91;PAGO
+DES0791;2024-07-18;Impostos e Taxas;Taxas de fiscalização;Financeiro;29737.25;Pago
+DES0792;2024-07-19;Marketing e Eventos;Feira setorial;Comercial;27236.68;Pago
+DES0793;21/07/2024;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;8286.81;Pago
+DES0794;2024-07-22;Marketing e Eventos;Feira setorial;Comercial;R$ 32.231,13;Pago
+DES0795;2024-07-22;Marketing e Eventos;Feira setorial;Comercial;62203.12;Pago
+DES0796;2024-07-23;Marketing e Eventos;Material institucional;Comercial;25924.19;Pago
+DES0797;2024-07-25;Aluguel e Condomínio;Aluguel da sede;Administrativo;45177.62;Pago
+DES0798;25/07/2024;Auditoria e Consultoria;Consultoria regulatória;Controladoria;29183.22;Pago
+DES0799;2024-07-26;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;8077.25;Pago
+DES0800;2024-07-26;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;9389.18;Pago
+DES0801;2024-07-26;Tecnologia e Software;Suporte de TI;Tecnologia;13.923,84;Pago
+DES0802;27/07/2024;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;12096.39;Pago
+DES0803;2024-07-28;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;41016.34;Pago
+DES0804;2024-07-28;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;5986.60;pago
+DES0805;2024-07-28;Folha de Pagamento;Salários e encargos;Recursos Humanos;R$ 157.916,49;Pago
+DES0806;2024-07-28;Tecnologia e Software  ;Suporte de TI;Tecnologia;15881.14;Pago
+DES0807;30/07/2024;Marketing e Eventos;Campanha digital;Comercial;9085.25;Pago
+DES0808;2024-07-31;Tecnologia e Software;Licenças de software;Tecnologia;12822.95;Pago
+DES0809;2024-08-01;Folha de Pagamento;Salários e encargos;Recursos Humanos;134.679,99;Pago
+DES0810;2024-08-02;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;15829.63;Pago
+DES0811;2024-08-02;Tecnologia e Software;Licenças de software;Tecnologia;55218.50;Pago
+DES0812;2024-08-03;Serviços Jurídicos;Honorários advocatícios;Jurídico;24973.40;PAGO
+DES0813;2024-08-04;Folha de Pagamento;Benefícios;Recursos Humanos;355578.18;Pago
+DES0814;2024-08-04;  Tecnologia  e Software;Suporte de TI;Tecnologia;41661.82;Pago
+DES0815;2024-08-06;Auditoria e Consultoria;Auditoria independente;Controladoria;30968.99;Pago
+DES0816;2024-08-06;Auditoria e Consultoria;Auditoria independente;Controladoria;9294.21;Pago
+DES0817;2024-08-08;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;14717.02;Pago
+DES0818;2024-08-08;Folha de Pagamento;13º proporcional;Recursos Humanos;278867.33;  Pago
+DES0819;2024-08-08;impostos e taxas;Taxas de fiscalização;Financeiro;36991.44;Pago
+DES0820;2024-08-08;Marketing e Eventos;Feira setorial;Comercial;8288.46;Pago
+DES0821;2024-08-08;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;21118.43;Pago
+DES0822;2024-08-09;Despesas Gerais;Material de escritório;Administrativo;8.984,56;Pago
+DES0823;09/08/2024;Impostos e Taxas;Tributos diversos;Financeiro;48061.74;Pago
+DES0824;2024-08-09;Serviços Jurídicos  ;Custas processuais;Jurídico;11738.93;Pago
+DES0825;2024-08-09;Tecnologia e Software;Suporte de TI;Tecnologia;21009.77;Pago
+DES0826;2024-08-10;  Serviços  Jurídicos;Honorários advocatícios;Jurídico;20761.79;Pago
+DES0827;2024-08-11;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;9434.65;Pago
+DES0828;2024-08-12;Impostos e Taxas;Taxas de fiscalização;Financeiro;24.539,07;Pago
+DES0829;2024-08-12;Tecnologia e Software;Suporte de TI;Tecnologia;24702.98;Pago
+DES0830;2024-08-13;Tecnologia e Software;Licenças de software;Tecnologia;17070.58;PAGO
+DES0831;2024-08-14;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;5133.69;PAGO
+DES0832;16/08/2024;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;15608.08;Pago
+DES0833;2024-08-16;Despesas Gerais;Material de escritório;Administrativo;5811.70;pago
+DES0834;2024-08-17;Despesas Gerais;Serviços gerais;Administrativo;3625.19;Pago  
+DES0835;2024-08-19;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;17444.65;Pago
+DES0836;2024-08-19;Auditoria e Consultoria;Auditoria independente;Controladoria;41137.44;Pago
+DES0837;2024-08-19;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;3.894,54;Pago
+DES0838;19/08/2024;Folha de Pagamento;Benefícios;Recursos Humanos;226798.13;Pago
+DES0839;2024-08-19;SERVIÇOS JURÍDICOS;Custas processuais;Jurídico;14587.47;Pago
+DES0840;19-08-24;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;28746.19;Pago
+DES0841;20-08-24;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;43644.86;Pago
+DES0842;2024-08-20;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;6623.58;Pago
+DES0843;2024-08-20;Auditoria e Consultoria;Consultoria regulatória;Controladoria;39650.38;Pago
+DES0844;2024-08-21;folha de pagamento;Benefícios;Recursos Humanos;255143.99;Pago
+DES0845;2024-08-21;Tecnologia e Software  ;Licenças de software;Tecnologia;19053.39;Pago
+DES0846;2024-08-21;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;38149.60;Pago
+DES0847;2024-08-22;Aluguel e Condomínio;Aluguel da sede;Administrativo;35144.75;Pago
+DES0848;2024-08-23;Impostos e Taxas;Taxas de fiscalização;Financeiro;50712.32;Pago
+DES0849;2024-08-23;Tecnologia e Software;Suporte de TI;Tecnologia;34536.14;Pago
+DES0850;2024-08-24;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;4101.42;Pago
+DES0851;25-08-24;Marketing e Eventos;Material institucional;Comercial;15550.31;Pago
+DES0852;29-08-24;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;7086.37;Cancelado
+DES0853;2024-08-29;Despesas Gerais  ;Material de escritório;Administrativo;11137.33;Pago
+DES0854;2024-08-29;Folha de Pagamento;13º proporcional;Recursos Humanos;165834.51;Pago
+DES0855;31/08/2024;Aluguel e Condomínio;Aluguel da sede;Administrativo;53945.82;Pago
+DES0856;2024-08-31;Auditoria e Consultoria;Consultoria regulatória;Controladoria;40683.23;Pago
+DES0857;2024-08-31;Auditoria e Consultoria;Consultoria regulatória;Controladoria;25147.91;Pago
+DES0858;2024-08-31;Impostos e Taxas;Taxas de fiscalização;Financeiro;18.828,92;Pago
+DES0859;31-08-24;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;44196.07;Pago
+DES0860;2024-09-04;Auditoria e Consultoria;Auditoria independente;Controladoria;33122.04;Pago
+DES0861;2024-09-06;DESPESAS GERAIS;Material de escritório;Administrativo;3643.64;Pago
+DES0862;2024-09-07;Impostos e Taxas;Tributos diversos;Financeiro;26021.71;  Pago
+DES0863;2024-09-08;Impostos e Taxas;Tributos diversos;Financeiro;18730.00;Pago
+DES0864;2024-09-08;Tecnologia e Software;Suporte de TI;Tecnologia;50543.53;Pago
+DES0865;2024-09-08;Tecnologia e Software;Licenças de software;Tecnologia;31495.36;Pago
+DES0866;2024-09-09;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;R$ 45.145,06;Cancelado
+DES0867;2024-09-09;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;29.143,76;Pago
+DES0868;2024-09-11;Folha de Pagamento;Benefícios;Recursos Humanos;139209.31;Pago
+DES0869;2024-09-12;Tecnologia e Software;Licenças de software;Tecnologia;39709.23;Pago
+DES0870;2024-09-13;Impostos e Taxas;Taxas de fiscalização;Financeiro;26.377,59;Pago
+DES0871;2024-09-14;Aluguel e Condomínio;Aluguel da sede;Administrativo;44817.19;Pago
+DES0872;2024-09-14;Auditoria e Consultoria;Consultoria regulatória;Controladoria;56617.39;Pago
+DES0873;2024-09-14;Impostos e Taxas  ;Taxas de fiscalização;Financeiro;21576.58;Pago
+DES0874;2024-09-15;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;6182.69;PAGO
+DES0875;2024-09-15;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 32.683,34;Pago
+DES0876;2024-09-15;Tecnologia e Software;Suporte de TI;Tecnologia;27590.02;Pago
+DES0877;2024-09-18;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;9867.85;pago
+DES0878;2024-09-19;Serviços Jurídicos;Custas processuais;Jurídico;R$ 32.468,20;Pago
+DES0879;2024-09-19;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 37.911,67;Pago
+DES0880;2024-09-20;Despesas Gerais;Viagens;Administrativo;11.516,39;Pago
+DES0881;2024-09-21;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;45675.72;Pago
+DES0882;2024-09-21;Impostos e Taxas;Taxas de fiscalização;Financeiro;16703.05;Pago
+DES0883;2024-09-21;Impostos e Taxas;Tributos diversos;Financeiro;28151.67;Pago
+DES0884;2024-09-22;Impostos e Taxas;Taxas de fiscalização;Financeiro;12276.36;Pago
+DES0885;2024-09-22;Marketing e Eventos  ;Material institucional;Comercial;57313.03;Pago
+DES0886;23/09/2024;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;27625.22;Pago
+DES0887;2024-09-25;Auditoria e Consultoria;Consultoria regulatória;Controladoria;26.537,78;Pago
+DES0888;2024-09-26;ANÁLISE DE CRÉDITO E BUREAUS;Relatórios setoriais;Crédito;10023.68;Pago
+DES0889;2024-09-27;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;8426.73;Pago
+DES0890;2024-09-27;TECNOLOGIA E SOFTWARE;Hospedagem em nuvem;Tecnologia;76736.30;Pago
+DES0891;28-09-24;Aluguel e Condomínio;Aluguel da sede;Administrativo;38018.24;Pago
+DES0892;2024-09-30;Auditoria e Consultoria;Auditoria independente;Controladoria;25016.07;Pago
+DES0893;2024-10-02;  Tecnologia  e Software;Suporte de TI;Tecnologia;27841.52;Pago
+DES0894;2024-10-03;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;12705.33;Pago
+DES0895;03-10-24;Folha de Pagamento;13º proporcional;Recursos Humanos;139850.03;Pago
+DES0896;2024-10-04;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;36198.59;Pago
+DES0897;04/10/2024;Despesas Gerais;Serviços gerais;Administrativo;3634.86;Pago
+DES0898;2024-10-04;Impostos e Taxas;Tributos diversos;Financeiro;27503.05;Pago
+DES0899;2024-10-04;tecnologia e software;Suporte de TI;Tecnologia;28183.21;Pago
+DES0900;2024-10-06;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;4965.91;Pago
+DES0901;2024-10-06;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;20.418,08;Pago
+DES0902;2024-10-08;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;11342.92;Pago
+DES0903;2024-10-08;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;12330.13;Pago  
+DES0904;2024-10-08;Serviços Jurídicos;Honorários advocatícios;Jurídico;10180.83;pago
+DES0905;2024-10-09;Marketing e Eventos;Feira setorial;Comercial;22697.14;Pago
+DES0906;2024-10-09;Marketing e Eventos;Material institucional;Comercial;42343.70;pago
+DES0907;2024-10-09;tecnologia e software;Licenças de software;Tecnologia;45633.31;Pago
+DES0908;2024-10-10;aluguel e condomínio;Condomínio e IPTU;Administrativo;47818.07;Pago
+DES0909;2024-10-10;Impostos e Taxas;Tributos diversos;Financeiro;21319.38;Pago
+DES0910;2024-10-11;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;20533.66;Pago
+DES0911;2024-10-11;TECNOLOGIA E SOFTWARE;Licenças de software;Tecnologia;27939.89;Pago
+DES0912;2024-10-12;Tecnologia e Software;Suporte de TI;Tecnologia;20739.18;Pago
+DES0913;2024-10-13;  Auditoria  e Consultoria;Consultoria regulatória;Controladoria;36033.94;Pago
+DES0914;13/10/2024;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;11033.96;Pago
+DES0915;14-10-24;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;33247.66;Pago
+DES0916;2024-10-14;Marketing e Eventos;Campanha digital;Comercial;26627.47;Pago
+DES0917;2024-10-14;Serviços Jurídicos;Honorários advocatícios;Jurídico;38239.48;pago
+DES0918;14/10/2024;Tecnologia e Software;Suporte de TI;Tecnologia;16344.35;Pago
+DES0919;2024-10-15;Despesas Gerais;Serviços gerais;Administrativo;6414.11;Pago  
+DES0920;2024-10-15;Tecnologia e Software;Suporte de TI;Tecnologia;66617.00;Pago
+DES0921;2024-10-19;Auditoria e Consultoria;Auditoria independente;Controladoria;26503.87;Pago
+DES0922;2024-10-20;Auditoria e Consultoria;Consultoria regulatória;Controladoria;47734.74;Pago
+DES0923;2024-10-20;cobrança e recuperação;Notificações extrajudiciais;Cobrança;15307.05;Pago
+DES0924;2024-10-20;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;R$ 7.131,99;Pago
+DES0925;2024-10-20;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;40233.80;Pago
+DES0926;2024-10-21;Impostos e Taxas;Taxas de fiscalização;Financeiro;63287.73;Pago
+DES0927;2024-10-21;Serviços Jurídicos;Honorários advocatícios;Jurídico;13923.53;Pago
+DES0928;2024-10-22;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;35631.62;Pago
+DES0929;2024-10-22;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;8899.52;Pago
+DES0930;2024-10-22;Despesas Gerais  ;Material de escritório;Administrativo;2654.94;Pago
+DES0931;2024-10-22;Folha de Pagamento;Salários e encargos;Recursos Humanos;R$ 271.538,17;Pago
+DES0932;2024-10-22;Serviços Jurídicos;Custas processuais;Jurídico;32315.33;Pago
+DES0933;2024-10-22;Tecnologia e Software;Suporte de TI;Tecnologia;22998.06;Pago
+DES0934;2024-10-24;  Impostos  e Taxas;Taxas de fiscalização;Financeiro;42182.33;Pago
+DES0935;2024-10-26;Auditoria e Consultoria;Auditoria independente;Controladoria;50587.31;Pago
+DES0936;2024-10-28;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;20219.15;pago
+DES0937;2024-10-28;DESPESAS GERAIS;Viagens;Administrativo;11203.92;Pago
+DES0938;2024-10-28;Folha de Pagamento;13º proporcional;Recursos Humanos;213.822,56;Pago
+DES0939;2024-10-29;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;13980.50;Cancelado
+DES0940;2024-10-29;Despesas Gerais  ;Material de escritório;Administrativo;4133.78;Pago
+DES0941;2024-10-29;Impostos e Taxas;Tributos diversos;Financeiro;30958.48;Pago
+DES0942;2024-10-30;Aluguel e Condomínio;Aluguel da sede;Administrativo;44501.48;Pago
+DES0943;2024-10-31;Auditoria e Consultoria;Auditoria independente;Controladoria;R$ 72.562,10;Pago
+DES0944;2024-10-31;Serviços Jurídicos;Custas processuais;Jurídico;14139.47;Pago
+DES0945;2024-11-01;Auditoria e Consultoria;Auditoria independente;Controladoria;26399.11;Pago
+DES0946;2024-11-01;Tecnologia e Software;Licenças de software;Tecnologia;26199.93;Pago  
+DES0947;2024-11-02;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;46.392,78;Pago
+DES0948;2024-11-02;Despesas Gerais  ;Serviços gerais;Administrativo;3334.01;Pago
+DES0949;2024-11-03;  Tecnologia  e Software;Suporte de TI;Tecnologia;13439.97;Pago
+DES0950;2024-11-04;Auditoria e Consultoria;Auditoria independente;Controladoria;49249.77;Cancelado
+DES0951;2024-11-05;Tecnologia e Software;Licenças de software;Tecnologia;13366.92;Pago
+DES0952;2024-11-06;Despesas Gerais;Serviços gerais;Administrativo;2835.92;Pago
+DES0953;2024-11-07;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;14295.76;Pago
+DES0954;07/11/2024;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;13118.11;Pago
+DES0955;07/11/2024;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;11938.40;Pago
+DES0956;08/11/2024;Folha de Pagamento;Salários e encargos;Recursos Humanos;113950.66;Pago
+DES0957;2024-11-08;Impostos e Taxas;Taxas de fiscalização;Financeiro;25506.27;Pago
+DES0958;2024-11-08;Serviços Jurídicos  ;Custas processuais;Jurídico;45593.74;Pago
+DES0959;2024-11-10;Despesas Gerais;Material de escritório;Administrativo;R$ 2.853,61;Pago
+DES0960;10/11/2024;Marketing e Eventos;Material institucional;Comercial;9037.27;Pago
+DES0961;2024-11-13;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;43419.38;Pago
+DES0962;2024-11-13;Folha de Pagamento;Benefícios;Recursos Humanos;R$ 166.879,58;Pago
+DES0963;2024-11-13;Impostos e Taxas;Tributos diversos;Financeiro;R$ 14.881,93;Pago
+DES0964;2024-11-14;Aluguel e Condomínio;Aluguel da sede;Administrativo;45530.97;Pago
+DES0965;2024-11-14;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;11036.00;Pago
+DES0966;2024-11-14;Folha de Pagamento;Salários e encargos;Recursos Humanos;134653.98;Pago
+DES0967;2024-11-15;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;R$ 22.204,64;Pago
+DES0968;2024-11-15;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;15642.12;Pago
+DES0969;2024-11-15;Impostos e Taxas;Tributos diversos;Financeiro;12521.94;Pago
+DES0970;2024-11-15;Impostos e Taxas;Taxas de fiscalização;Financeiro;37766.41;Pago
+DES0971;2024-11-16;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;21639.26;Pago
+DES0972;2024-11-17;Tecnologia e Software;Licenças de software;Tecnologia;63007.89;Pago
+DES0973;18/11/2024;Folha de Pagamento;Benefícios;Recursos Humanos;381133.08;Pago
+DES0974;2024-11-19;Serviços Jurídicos;Honorários advocatícios;Jurídico;11796.49;Pago
+DES0975;2024-11-20;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 34.184,45;Pago
+DES0976;2024-11-21;Auditoria e Consultoria;Consultoria regulatória;Controladoria;15.682,62;Pago
+DES0977;2024-11-22;Auditoria e Consultoria;Consultoria regulatória;Controladoria;35.773,72;Pago
+DES0978;2024-11-22;Folha de Pagamento;13º proporcional;Recursos Humanos;189325.62;Pago
+DES0979;2024-11-22;Impostos e Taxas;Tributos diversos;Financeiro;24692.73;Pago
+DES0980;2024-11-23;Tecnologia e Software;Licenças de software;Tecnologia;R$ 33.129,76;Pago
+DES0981;2024-11-24;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;29115.18;Pago
+DES0982;25-11-24;Despesas Gerais;Material de escritório;Administrativo;10228.07;Pago
+DES0983;2024-11-25;Serviços Jurídicos;Honorários advocatícios;Jurídico;17102.06;Pago
+DES0984;2024-11-25;Serviços Jurídicos;Custas processuais;Jurídico;26281.08;Pago
+DES0985;2024-11-26;Folha de Pagamento;Benefícios;Recursos Humanos;194999.37;Pago
+DES0986;2024-11-26;Folha de Pagamento;Benefícios;Recursos Humanos;230991.35;PAGO
+DES0987;2024-11-26;Marketing e Eventos;Campanha digital;Comercial;16264.99;Pago
+DES0988;2024-11-27;Marketing e Eventos;Feira setorial;Comercial;17492.62;Pago  
+DES0989;2024-11-28;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 41.621,20;Pago
+DES0990;2024-11-29;Impostos e Taxas;Tributos diversos;Financeiro;82321.54;Pago
+DES0991;2024-11-29;Tecnologia e Software;Licenças de software;Tecnologia;52208.28;Pago
+DES0992;01-12-24;Marketing e Eventos;Material institucional;Comercial;31234.95;Pago
+DES0993;2024-12-02;Impostos e Taxas;Tributos diversos;Financeiro;28417.26;Pago
+DES0994;2024-12-04;Folha de Pagamento;13º proporcional;Recursos Humanos;235868.65;Pago
+DES0995;2024-12-09;Auditoria e Consultoria;Auditoria independente;Controladoria;17.235,12;Pago
+DES0996;2024-12-09;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;16919.40;Pago
+DES0997;2024-12-09;Folha de Pagamento;Salários e encargos;Recursos Humanos;208085.54;Pago
+DES0998;2024-12-09;Serviços Jurídicos;Honorários advocatícios;Jurídico;32550.50;Pago
+DES0999;2024-12-11;Aluguel e Condomínio;Aluguel da sede;Administrativo;51803.07;Pago
+DES1000;2024-12-11;Despesas Gerais  ;Material de escritório;Administrativo;31125.51;Pago
+DES1001;2024-12-11;Serviços Jurídicos;Honorários advocatícios;Jurídico;29522.33;Pago
+DES1002;2024-12-12;Auditoria e Consultoria;Auditoria independente;Controladoria;78784.48;Pago
+DES1003;2024-12-12;Impostos e Taxas;Taxas de fiscalização;Financeiro;23936.72;Pago
+DES1004;2024-12-12;TECNOLOGIA E SOFTWARE;Hospedagem em nuvem;Tecnologia;15740.76;Pago
+DES1005;2024-12-13;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;8595.03;Pago
+DES1006;2024-12-13;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;R$ 9.181,31;Pago
+DES1007;2024-12-13;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;9598.99;Pago
+DES1008;2024-12-13;Folha de Pagamento;13º proporcional;Recursos Humanos;152055.53;Pago
+DES1009;2024-12-14;Impostos e Taxas;Taxas de fiscalização;Financeiro;106650.65;Pago
+DES1010;2024-12-15;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;19286.25;Pago
+DES1011;2024-12-16;Impostos e Taxas;Taxas de fiscalização;Financeiro;-9962.76;Pago
+DES1012;2024-12-16;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;14503.02;Pago
+DES1013;2024-12-19;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;48730.82;Pago
+DES1014;19/12/2024;Despesas Gerais;Material de escritório;Administrativo;20367.93;Pago
+DES1015;2024-12-20;Auditoria e Consultoria;Auditoria independente;Controladoria;39545.14;Pago
+DES1016;2024-12-20;Auditoria e Consultoria;Consultoria regulatória;Controladoria;50002.37;Pago
+DES1017;20-12-24;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;18652.68;Pago
+DES1018;2024-12-22;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 23.601,16;Pago
+DES1019;2024-12-23;Serviços Jurídicos;Honorários advocatícios;Jurídico;23.326,48;Pago
+DES1020;2024-12-24;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;26487.19;Pago
+DES1021;2024-12-24;Despesas Gerais;Serviços gerais;Administrativo;3809.34;Pago
+DES1022;2024-12-25;Serviços Jurídicos;Honorários advocatícios;Jurídico;20208.49;Pago
+DES1023;2024-12-25;Tecnologia e Software;Suporte de TI;Tecnologia;47030.98;Pago
+DES1024;26-12-24;Auditoria e Consultoria;Consultoria regulatória;Controladoria;21635.63;Pago
+DES1025;2024-12-26;Folha de Pagamento;13º proporcional;Recursos Humanos;177617.00;Pago
+DES1026;26-12-24;Tecnologia e Software;Suporte de TI;Tecnologia;17332.41;Pago
+DES1027;2024-12-28;Serviços Jurídicos;Custas processuais;Jurídico;26.123,02;Pago
+DES1028;2024-12-28;Serviços Jurídicos;Honorários advocatícios;Jurídico;11655.71;Cancelado
+DES1029;28-12-24;Tecnologia e Software  ;Hospedagem em nuvem;Tecnologia;30073.13;Pago
+DES1030;29/12/2024;Marketing e Eventos;Feira setorial;Comercial;19409.69;Pago
+DES1031;2024-12-30;Aluguel e Condomínio;Aluguel da sede;Administrativo;57058.33;Pago
+DES1032;30/12/2024;Serviços Jurídicos;Honorários advocatícios;Jurídico;12935.92;Pago
+DES1033;2025-01-01;Aluguel e Condomínio  ;Condomínio e IPTU;Administrativo;48022.63;Pago
+DES1034;2025-01-01;Impostos e Taxas;Taxas de fiscalização;Financeiro;39783.26;pago
+DES1035;2025-01-03;Marketing e Eventos;Material institucional;Comercial;9753.62;Pago
+DES1036;2025-01-04;Despesas Gerais;Material de escritório;Administrativo;11335.61;Pago
+DES1037;2025-01-05;Impostos e Taxas;Taxas de fiscalização;Financeiro;28957.84;Pago
+DES1038;2025-01-05;Marketing e Eventos;Campanha digital;Comercial;R$ 14.587,69;Pago
+DES1039;2025-01-06;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;17598.55;Pago
+DES1040;2025-01-07;ALUGUEL E CONDOMÍNIO;Condomínio e IPTU;Administrativo;48675.33;Pago
+DES1041;2025-01-07;  Análise  de Crédito e Bureaus;Relatórios setoriais;Crédito;16305.27;Pago
+DES1042;2025-01-07;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;11777.58;  Pago
+DES1043;2025-01-07;Tecnologia e Software;Suporte de TI;Tecnologia;35059.95;Pago
+DES1044;2025-01-07;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;31584.26;Pago
+DES1045;2025-01-08;cobrança e recuperação;Assessoria de cobrança;Cobrança;23385.85;Pago
+DES1046;08/01/2025;Impostos e Taxas;Tributos diversos;Financeiro;18955.91;Pago
+DES1047;2025-01-09;  Marketing  e Eventos;Campanha digital;Comercial;11701.75;Pago
+DES1048;2025-01-10;Despesas Gerais;Serviços gerais;Administrativo;10639.47;Pago
+DES1049;2025-01-12;  Tecnologia  e Software;Licenças de software;Tecnologia;30051.82;Pago
+DES1050;2025-01-13;Despesas Gerais;Viagens;Administrativo;5541.60;cancelado
+DES1051;2025-01-13;Despesas Gerais;Material de escritório;Administrativo;R$ 3.481,04;Pago
+DES1052;13/01/2025;Folha de Pagamento;13º proporcional;Recursos Humanos;118475.41;Pago
+DES1053;2025-01-14;Impostos e Taxas;Taxas de fiscalização;Financeiro;33521.47;pago
+DES1054;2025-01-15;Despesas Gerais;Serviços gerais;Administrativo;4962.53;Pago
+DES1055;2025-01-15;Marketing e Eventos;Feira setorial;Comercial;45903.19;Pago
+DES1056;2025-01-15;Marketing e Eventos;Campanha digital;Comercial;14.120,90;Pago
+DES1057;2025-01-16;DESPESAS GERAIS;Serviços gerais;Administrativo;10325.87;Pago
+DES1058;2025-01-16;Despesas Gerais  ;Material de escritório;Administrativo;2783.35;Pago
+DES1059;2025-01-16;Folha de Pagamento;Salários e encargos;Recursos Humanos;173237.60;Pago
+DES1060;2025-01-17;Marketing e Eventos;Campanha digital;Comercial;19054.97;Pago
+DES1061;2025-01-18;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;53868.53;Pago
+DES1062;2025-01-18;Despesas Gerais;Material de escritório;Administrativo;7.256,50;Pago
+DES1063;2025-01-18;SERVIÇOS JURÍDICOS;Custas processuais;Jurídico;13857.45;Pago
+DES1064;2025-01-19;Marketing e Eventos;Material institucional;Comercial;14203.34;Pago
+DES1065;2025-01-20;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;17226.82;PAGO
+DES1066;2025-01-20;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;12250.19;Pago
+DES1067;2025-01-20;Impostos e Taxas;Taxas de fiscalização;Financeiro;-42649.44;Pago
+DES1068;2025-01-21;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;25887.59;  Pago
+DES1069;2025-01-22;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;47099.99;Pago
+DES1070;2025-01-22;Auditoria e Consultoria;Consultoria regulatória;Controladoria;22.885,87;Pago
+DES1071;2025-01-22;Auditoria e Consultoria;Auditoria independente;Controladoria;25.527,86;Pago
+DES1072;2025-01-23;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;17608.22;Pago
+DES1073;23/01/2025;Folha de Pagamento;Benefícios;Recursos Humanos;127649.12;Pago
+DES1074;2025-01-23;Serviços Jurídicos;Honorários advocatícios;Jurídico;11066.55;Pago
+DES1075;2025-01-24;Folha de Pagamento;13º proporcional;Recursos Humanos;168788.93;Pago
+DES1076;2025-01-24;Folha de Pagamento;Salários e encargos;Recursos Humanos;195.314,29;Pago
+DES1077;2025-01-25;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;6533.10;Pago
+DES1078;2025-01-25;Despesas Gerais;Material de escritório;Administrativo;7941.94;Pago
+DES1079;2025-01-26;Folha de Pagamento;Benefícios;Recursos Humanos;203050.29;Pago
+DES1080;2025-01-26;Impostos e Taxas;Taxas de fiscalização;Financeiro;9283.89;Pago
+DES1081;2025-01-26;Marketing e Eventos;Feira setorial;Comercial;11830.56;Pago
+DES1082;2025-01-27;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;14204.67;Pago  
+DES1083;29-01-25;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;53837.20;Pago
+DES1084;2025-01-31;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;R$ 7.153,57;Pago
+DES1085;31/01/2025;Tecnologia e Software;Licenças de software;Tecnologia;20474.54;Pago
+DES1086;01-02-25;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;7245.76;Pago
+DES1087;2025-02-02;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;15968.35;Pago
+DES1088;2025-02-03;Aluguel e Condomínio;Aluguel da sede;Administrativo;46486.80;Pago
+DES1089;2025-02-03;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;20348.85;pago
+DES1090;2025-02-03;Auditoria e Consultoria;Auditoria independente;Controladoria;R$ 21.158,71;Pago
+DES1091;2025-02-03;Tecnologia e Software;Licenças de software;Tecnologia;57848.03;Pago
+DES1092;2025-02-04;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;15258.85;Pago
+DES1093;2025-02-04;  Marketing  e Eventos;Material institucional;Comercial;14720.08;Pago
+DES1094;2025-02-05;Cobrança e Recuperação  ;Notificações extrajudiciais;Cobrança;30217.60;Pago
+DES1095;2025-02-05;  Serviços  Jurídicos;Honorários advocatícios;Jurídico;11130.81;Pago
+DES1096;2025-02-08;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;20453.48;pago
+DES1097;2025-02-08;marketing e eventos;Campanha digital;Comercial;50738.21;Pago
+DES1098;2025-02-09;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;48216.12;Pago
+DES1099;2025-02-09;Folha de Pagamento  ;Benefícios;Recursos Humanos;167224.49;Pago
+DES1100;2025-02-09;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;22117.03;Pago
+DES1101;2025-02-13;Serviços Jurídicos;Custas processuais;Jurídico;22434.45;Pago
+DES1102;14-02-25;Auditoria e Consultoria;Auditoria independente;Controladoria;101039.84;Pago
+DES1103;14-02-25;Marketing e Eventos;Feira setorial;Comercial;13900.38;Pago
+DES1104;15-02-25;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;13753.12;Pago
+DES1105;2025-02-16;análise de crédito e bureaus;Relatórios setoriais;Crédito;18362.36;Pago
+DES1106;2025-02-16;Despesas Gerais;Material de escritório;Administrativo;10725.31;Pago
+DES1107;2025-02-16;  Folha  de Pagamento;13º proporcional;Recursos Humanos;153276.23;Pago
+DES1108;2025-02-16;SERVIÇOS JURÍDICOS;Honorários advocatícios;Jurídico;16030.10;Pago
+DES1109;2025-02-16;Serviços Jurídicos;Custas processuais;Jurídico;9359.12;Pago
+DES1110;2025-02-16;Serviços Jurídicos;Honorários advocatícios;Jurídico;14783.98;Pago
+DES1111;2025-02-16;Tecnologia e Software;Suporte de TI;Tecnologia;19473.54;Pago
+DES1112;2025-02-17;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;19057.60;Pago
+DES1113;2025-02-17;Despesas Gerais;Material de escritório;Administrativo;6738.94;Pago
+DES1114;2025-02-17;Folha de Pagamento;13º proporcional;Recursos Humanos;206583.45;Pago
+DES1115;17/02/2025;Impostos e Taxas;Taxas de fiscalização;Financeiro;31339.25;Pago
+DES1116;17/02/2025;Marketing e Eventos;Feira setorial;Comercial;5995.78;Pago
+DES1117;2025-02-18;Auditoria e Consultoria;Auditoria independente;Controladoria;62201.85;Pago
+DES1118;2025-02-18;Tecnologia e Software;Suporte de TI;Tecnologia;32713.21;Pago
+DES1119;2025-02-19;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;26463.48;Pago
+DES1120;2025-02-21;Auditoria e Consultoria;Auditoria independente;Controladoria;32494.06;Pago
+DES1121;2025-02-21;TECNOLOGIA E SOFTWARE;Suporte de TI;Tecnologia;21190.19;Pago
+DES1122;2025-02-22;Serviços Jurídicos;Custas processuais;Jurídico;8014.47;  Pago
+DES1123;2025-02-23;Folha de Pagamento;Salários e encargos;Recursos Humanos;170295.95;Pago
+DES1124;2025-02-24;Marketing e Eventos  ;Material institucional;Comercial;14659.72;Pago
+DES1125;2025-02-25;Marketing e Eventos;Feira setorial;Comercial;12994.60;Pago
+DES1126;26/02/2025;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;9331.06;Pago
+DES1127;2025-02-26;Marketing e Eventos;Material institucional;Comercial;-78555.44;Pago
+DES1128;2025-02-27;ANÁLISE DE CRÉDITO E BUREAUS;Relatórios setoriais;Crédito;9224.95;Pago
+DES1129;2025-02-27;Despesas Gerais;Viagens;Administrativo;6102.90;Pago
+DES1130;2025-02-27;Marketing e Eventos;Campanha digital;Comercial;56668.93;Pago  
+DES1131;2025-02-28;Folha de Pagamento;Benefícios;Recursos Humanos;223146.81;PAGO
+DES1132;2025-03-01;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;14.832,27;Pago
+DES1133;2025-03-01;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;27103.58;Pago
+DES1134;2025-03-03;Auditoria e Consultoria;Consultoria regulatória;Controladoria;100198.40;Pago
+DES1135;03/03/2025;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;32519.61;Pago
+DES1136;2025-03-04;Despesas Gerais;Serviços gerais;Administrativo;2386.09;Pago
+DES1137;05/03/2025;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;34299.36;Pago
+DES1138;06-03-25;Aluguel e Condomínio;Aluguel da sede;Administrativo;47960.34;Pago
+DES1139;2025-03-06;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;28.982,58;Pago
+DES1140;06-03-25;Despesas Gerais  ;Viagens;Administrativo;6.301,43;Pago
+DES1141;2025-03-06;Folha de Pagamento;Benefícios;Recursos Humanos;117284.08;Pago
+DES1142;06/03/2025;Impostos e Taxas;Taxas de fiscalização;Financeiro;49921.30;Pago
+DES1143;2025-03-06;  Tecnologia  e Software;Suporte de TI;Tecnologia;29135.02;Pago
+DES1144;2025-03-07;Despesas Gerais  ;Serviços gerais;Administrativo;8103.30;Pago
+DES1145;2025-03-07;  Tecnologia  e Software;Licenças de software;Tecnologia;28339.24;Pago
+DES1146;2025-03-08;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;R$ 6.027,02;Pago
+DES1147;2025-03-08;Serviços Jurídicos  ;Honorários advocatícios;Jurídico;26133.46;Pago
+DES1148;2025-03-09;Marketing e Eventos;Campanha digital;Comercial;25568.06;Pago
+DES1149;2025-03-09;Serviços Jurídicos;Custas processuais;Jurídico;R$ 87.742,21;Pago
+DES1150;2025-03-11;impostos e taxas;Tributos diversos;Financeiro;14334.18;Pago
+DES1151;14/03/2025;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;51316.04;Pago
+DES1152;2025-03-15;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;8795.89;Pago
+DES1153;2025-03-16;Auditoria e Consultoria;Auditoria independente;Controladoria;R$ 24.131,21;Pago
+DES1154;16/03/2025;Marketing e Eventos;Feira setorial;Comercial;8587.58;Pago
+DES1155;2025-03-16;Serviços Jurídicos;Custas processuais;Jurídico;11717.76;Pago
+DES1156;2025-03-17;Auditoria e Consultoria;Consultoria regulatória;Controladoria;34062.26;Pago
+DES1157;2025-03-18;Despesas Gerais;Material de escritório;Administrativo;5812.96;Pago
+DES1158;2025-03-18;Marketing e Eventos;Material institucional;Comercial;20413.65;pago
+DES1159;2025-03-20;análise de crédito e bureaus;Consultas a bureaus;Crédito;10880.96;Pago
+DES1160;20-03-25;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;31424.16;Pago
+DES1161;21/03/2025;Folha de Pagamento;13º proporcional;Recursos Humanos;209438.56;Pago
+DES1162;2025-03-21;Marketing e Eventos;Material institucional;Comercial;16608.69;Pago
+DES1163;2025-03-23;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;18731.39;Pago
+DES1164;2025-03-24;Auditoria e Consultoria;Auditoria independente;Controladoria;11680.14;pago
+DES1165;2025-03-24;Folha de Pagamento;13º proporcional;Recursos Humanos;199435.56;Pago
+DES1166;2025-03-25;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;26452.14;  Pago
+DES1167;2025-03-25;Folha de Pagamento;Salários e encargos;Recursos Humanos;164182.02;PAGO
+DES1168;2025-03-25;Marketing e Eventos;Feira setorial;Comercial;19.059,08;Pago
+DES1169;2025-03-25;Marketing e Eventos;Feira setorial;Comercial;17852.53;Pago  
+DES1170;2025-03-26;Serviços Jurídicos;Honorários advocatícios;Jurídico;36128.13;Pago
+DES1171;2025-03-26;Serviços Jurídicos;Honorários advocatícios;Jurídico;18406.40;Pago
+DES1172;2025-03-26;Tecnologia e Software;Suporte de TI;Tecnologia;68768.76;Pago
+DES1173;27-03-25;Despesas Gerais;Serviços gerais;Administrativo;3751.57;Pago
+DES1174;2025-03-27;Impostos e Taxas;Taxas de fiscalização;Financeiro;R$ 19.442,48;Pago
+DES1175;2025-03-29;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;38525.89;Pago
+DES1176;2025-03-30;TECNOLOGIA E SOFTWARE;Licenças de software;Tecnologia;16687.54;Pago
+DES1177;2025-03-31;Impostos e Taxas;Tributos diversos;Financeiro;19787.23;Pago
+DES1178;2025-04-01;Despesas Gerais;Serviços gerais;Administrativo;8466.06;Pago
+DES1179;01/04/2025;Marketing e Eventos;Campanha digital;Comercial;35360.19;Pago
+DES1180;2025-04-01;Marketing e Eventos;Campanha digital;Comercial;8417.04;Pago  
+DES1181;2025-04-01;tecnologia e software;Licenças de software;Tecnologia;21795.63;Pago
+DES1182;2025-04-02;ANÁLISE DE CRÉDITO E BUREAUS;Relatórios setoriais;Crédito;11459.65;Pago
+DES1183;2025-04-02;Marketing e Eventos;Feira setorial;Comercial;13805.41;Pago
+DES1184;2025-04-04;Folha de Pagamento;Salários e encargos;Recursos Humanos;156057.66;Pago
+DES1185;2025-04-05;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;R$ 48.651,94;Pago
+DES1186;2025-04-05;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;33897.43;Pago
+DES1187;2025-04-05;Folha de Pagamento;Benefícios;Recursos Humanos;176301.02;Pago
+DES1188;2025-04-05;Folha de Pagamento;Benefícios;Recursos Humanos;208043.54;Pago
+DES1189;2025-04-05;Impostos e Taxas;Tributos diversos;Financeiro;30142.60;Pago
+DES1190;2025-04-05;Marketing e Eventos;Material institucional;Comercial;8218.29;Pago
+DES1191;2025-04-07;Folha de Pagamento;Benefícios;Recursos Humanos;234659.18;Pago
+DES1192;2025-04-07;Marketing e Eventos;Feira setorial;Comercial;21472.14;Pago  
+DES1193;10/04/2025;Impostos e Taxas;Tributos diversos;Financeiro;48750.10;Pago
+DES1194;2025-04-10;Serviços Jurídicos;Custas processuais;Jurídico;22592.13;pago
+DES1195;2025-04-10;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 27.212,14;Pago
+DES1196;11/04/2025;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;18643.42;Pago
+DES1197;2025-04-11;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;10315.32;Pago
+DES1198;2025-04-11;Marketing e Eventos;Campanha digital;Comercial;16317.45;Pago
+DES1199;2025-04-11;Serviços Jurídicos;Custas processuais;Jurídico;10104.56;Pago
+DES1200;2025-04-12;Folha de Pagamento;Salários e encargos;Recursos Humanos;113374.54;Pago
+DES1201;12/04/2025;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;53656.62;Pago
+DES1202;2025-04-13;Serviços Jurídicos  ;Honorários advocatícios;Jurídico;95382.65;Pago
+DES1203;2025-04-14;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;26877.60;PAGO
+DES1204;2025-04-15;Serviços Jurídicos;Honorários advocatícios;Jurídico;20839.28;Pago
+DES1205;2025-04-16;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;63603.96;Pago
+DES1206;2025-04-16;tecnologia e software;Licenças de software;Tecnologia;31398.07;Pago
+DES1207;17-04-25;Tecnologia e Software;Licenças de software;Tecnologia;63145.03;Pago
+DES1208;2025-04-19;Marketing e Eventos  ;Feira setorial;Comercial;13928.26;Pago
+DES1209;2025-04-20;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;10966.89;Pago
+DES1210;20-04-25;Despesas Gerais;Viagens;Administrativo;6315.71;Pago
+DES1211;2025-04-20;Impostos e Taxas;Taxas de fiscalização;Financeiro;12870.97;Pago
+DES1212;2025-04-21;Folha de Pagamento;Benefícios;Recursos Humanos;152505.66;Pago
+DES1213;2025-04-21;Tecnologia e Software;Licenças de software;Tecnologia;27934.63;Pago
+DES1214;23/04/2025;Marketing e Eventos;Campanha digital;Comercial;9441.29;Pago
+DES1215;2025-04-23;Tecnologia e Software;Suporte de TI;Tecnologia;13000.19;Pago
+DES1216;2025-04-24;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;65661.99;Pago
+DES1217;2025-04-25;FOLHA DE PAGAMENTO;Salários e encargos;Recursos Humanos;190451.34;Pago
+DES1218;26/04/2025;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;15090.96;Pago
+DES1219;2025-04-27;Auditoria e Consultoria;Consultoria regulatória;Controladoria;78266.92;pago
+DES1220;2025-04-27;Tecnologia e Software;Suporte de TI;Tecnologia;12728.35;Pago
+DES1221;2025-04-28;Impostos e Taxas;Tributos diversos;Financeiro;14764.74;Pago
+DES1222;2025-04-29;Aluguel e Condomínio;Aluguel da sede;Administrativo;43208.85;Pago
+DES1223;2025-04-29;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;53966.80;Pago
+DES1224;2025-05-01;Serviços Jurídicos;Custas processuais;Jurídico;52384.74;Pago
+DES1225;2025-05-02;Marketing e Eventos;Feira setorial;Comercial;11.793,86;Pago
+DES1226;2025-05-04;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;32861.15;Pago
+DES1227;2025-05-05;Aluguel e Condomínio;Aluguel da sede;Administrativo;35015.70;PAGO
+DES1228;2025-05-05;Análise de Crédito e Bureaus  ;Relatórios setoriais;Crédito;5495.98;Pago
+DES1229;2025-05-07;Tecnologia e Software;Licenças de software;Tecnologia;26300.46;PAGO
+DES1230;2025-05-08;Tecnologia e Software;Licenças de software;Tecnologia;19890.39;PAGO
+DES1231;2025-05-10;Impostos e Taxas;Taxas de fiscalização;Financeiro;46559.81;Pago
+DES1232;2025-05-11;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;-47760.56;Pago
+DES1233;2025-05-11;Marketing e Eventos;Feira setorial;Comercial;16439.71;Pago
+DES1234;2025-05-12;Tecnologia e Software;Licenças de software;Tecnologia;31928.28;Pago
+DES1235;13-05-25;Folha de Pagamento;13º proporcional;Recursos Humanos;193456.34;Pago
+DES1236;2025-05-13;Impostos e Taxas;Tributos diversos;Financeiro;35497.82;Pago
+DES1237;14/05/2025;Impostos e Taxas;Taxas de fiscalização;Financeiro;21050.06;Pago
+DES1238;14/05/2025;Serviços Jurídicos;Custas processuais;Jurídico;13712.01;Pago
+DES1239;2025-05-14;Tecnologia e Software;Suporte de TI;Tecnologia;10434.71;Pago
+DES1240;15/05/2025;Impostos e Taxas;Taxas de fiscalização;Financeiro;11937.72;Pago
+DES1241;2025-05-15;Marketing e Eventos  ;Feira setorial;Comercial;24558.61;Pago
+DES1242;2025-05-16;Despesas Gerais;Serviços gerais;Administrativo;6477.93;Pago
+DES1243;2025-05-16;Impostos e Taxas;Taxas de fiscalização;Financeiro;57405.53;Pago
+DES1244;2025-05-16;  Marketing  e Eventos;Material institucional;Comercial;14023.15;Pago
+DES1245;2025-05-17;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;-17014.30;Pago
+DES1246;2025-05-17;Folha de Pagamento;13º proporcional;Recursos Humanos;198230.82;Pago
+DES1247;2025-05-17;FOLHA DE PAGAMENTO;13º proporcional;Recursos Humanos;162232.98;Pago
+DES1248;2025-05-18;Tecnologia e Software;Licenças de software;Tecnologia;-28368.75;Pago
+DES1249;2025-05-19;Despesas Gerais;Viagens;Administrativo;R$ 7.126,28;Pago
+DES1250;2025-05-19;  Despesas  Gerais;Viagens;Administrativo;21026.20;Pago
+DES1251;2025-05-20;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;15863.53;Pago  
+DES1252;2025-05-20;Despesas Gerais;Serviços gerais;Administrativo;2980.44;Cancelado
+DES1253;20/05/2025;Tecnologia e Software;Licenças de software;Tecnologia;22844.90;Pago
+DES1254;2025-05-21;Folha de Pagamento;Benefícios;Recursos Humanos;246449.82;Pago
+DES1255;2025-05-22;Impostos e Taxas;Tributos diversos;Financeiro;24089.73;Pago
+DES1256;2025-05-23;Despesas Gerais;Material de escritório;Administrativo;2176.25;Pago
+DES1257;2025-05-23;Tecnologia e Software;Licenças de software;Tecnologia;11582.40;Pago
+DES1258;2025-05-24;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;12518.18;Pago
+DES1259;2025-05-25;Marketing e Eventos;Campanha digital;Comercial;R$ 10.092,09;Pago
+DES1260;2025-05-26;Serviços Jurídicos;Custas processuais;Jurídico;18654.25;Pago
+DES1261;27-05-25;Aluguel e Condomínio;Aluguel da sede;Administrativo;58795.63;Pago
+DES1262;2025-05-27;análise de crédito e bureaus;Consultas a bureaus;Crédito;10430.12;Pago
+DES1263;2025-05-27;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;15.426,22;Pago
+DES1264;27/05/2025;Impostos e Taxas;Tributos diversos;Financeiro;38486.40;Pago
+DES1265;2025-05-27;Serviços Jurídicos;Custas processuais;Jurídico;26696.28;Pago
+DES1266;2025-05-28;Impostos e Taxas;Taxas de fiscalização;Financeiro;22608.44;pago
+DES1267;2025-05-29;Impostos e Taxas;Tributos diversos;Financeiro;31432.54;Pago
+DES1268;2025-05-30;  Auditoria  e Consultoria;Consultoria regulatória;Controladoria;47922.26;Pago
+DES1269;30/05/2025;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;7922.95;Pago
+DES1270;2025-05-30;Folha de Pagamento;13º proporcional;Recursos Humanos;154816.84;Pago
+DES1271;2025-05-31;Despesas Gerais;Serviços gerais;Administrativo;4665.33;Pago
+DES1272;2025-05-31;Impostos e Taxas;Tributos diversos;Financeiro;35113.74;Pago
+DES1273;31/05/2025;Tecnologia e Software;Suporte de TI;Tecnologia;32780.72;Pago
+DES1274;2025-06-01;Despesas Gerais;Material de escritório;Administrativo;13740.32;Pago
+DES1275;2025-06-02;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;23947.92;Pago
+DES1276;2025-06-02;Marketing e Eventos;Campanha digital;Comercial;5837.71;Pago
+DES1277;02-06-25;Serviços Jurídicos;Honorários advocatícios;Jurídico;17386.98;Pago
+DES1278;2025-06-03;Serviços Jurídicos;Custas processuais;Jurídico;15852.18;Pago
+DES1279;2025-06-04;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;11279.29;Pago
+DES1280;2025-06-04;Impostos e Taxas;Taxas de fiscalização;Financeiro;16180.36;Pago
+DES1281;2025-06-05;Despesas Gerais;Serviços gerais;Administrativo;8097.64;Pago
+DES1282;2025-06-05;Marketing e Eventos;Feira setorial;Comercial;15551.74;Pago
+DES1283;2025-06-06;  Tecnologia  e Software;Hospedagem em nuvem;Tecnologia;33238.29;Pago
+DES1284;2025-06-07;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;13485.05;Pago
+DES1285;2025-06-07;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;4063.32;Pago
+DES1286;08-06-25;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;48928.67;Pago
+DES1287;2025-06-08;Marketing e Eventos;Campanha digital;Comercial;38901.93;Pago
+DES1288;2025-06-08;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 24.553,79;Pago
+DES1289;2025-06-14;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;46296.98;Pago  
+DES1290;2025-06-14;Folha de Pagamento;Benefícios;Recursos Humanos;303031.06;Pago
+DES1291;2025-06-14;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;45.410,72;Pago
+DES1292;2025-06-15;Serviços Jurídicos;Honorários advocatícios;Jurídico;22276.22;Pago
+DES1293;2025-06-16;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;27375.55;Pago
+DES1294;2025-06-16;Serviços Jurídicos;Custas processuais;Jurídico;6497.95;Pago
+DES1295;2025-06-17;Marketing e Eventos;Campanha digital;Comercial;76133.83;Pago
+DES1296;2025-06-17;Serviços Jurídicos;Honorários advocatícios;Jurídico;21257.63;Pago
+DES1297;2025-06-19;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;22947.01;Pago
+DES1298;2025-06-19;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;10901.67;Pago
+DES1299;2025-06-20;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;18079.17;Pago
+DES1300;2025-06-20;Auditoria e Consultoria;Auditoria independente;Controladoria;R$ 49.504,12;Pago
+DES1301;2025-06-20;Marketing e Eventos;Feira setorial;Comercial;-10635.82;Pago
+DES1302;2025-06-21;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;34487.24;Pago
+DES1303;2025-06-22;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;8777.33;Pago
+DES1304;2025-06-22;IMPOSTOS E TAXAS;Taxas de fiscalização;Financeiro;7552.94;Pago
+DES1305;2025-06-27;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;26026.53;Pago
+DES1306;2025-06-27;Marketing e Eventos  ;Campanha digital;Comercial;9463.90;Pago
+DES1307;2025-06-28;Marketing e Eventos;Feira setorial;Comercial;4374.65;Pago
+DES1308;2025-06-28;Tecnologia e Software;Suporte de TI;Tecnologia;49440.22;Pago
+DES1309;28-06-25;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;19766.87;Pago
+DES1310;2025-06-30;Despesas Gerais;Viagens;Administrativo;4432.24;Pago
+DES1311;2025-07-02;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;25180.52;pago
+DES1312;2025-07-04;Marketing e Eventos;Feira setorial;Comercial;-35396.15;Pago
+DES1313;2025-07-05;Despesas Gerais;Material de escritório;Administrativo;7124.78;Pago
+DES1314;05-07-25;Tecnologia e Software;Suporte de TI;Tecnologia;44146.90;Pago
+DES1315;2025-07-05;Tecnologia e Software;Licenças de software;Tecnologia;18070.82;Pago
+DES1316;06-07-25;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;11617.66;Pago
+DES1317;2025-07-06;análise de crédito e bureaus;Consultas a bureaus;Crédito;22792.75;Pago
+DES1318;07/07/2025;Despesas Gerais;Viagens;Administrativo;9635.43;Pago
+DES1319;2025-07-09;  Auditoria  e Consultoria;Consultoria regulatória;Controladoria;62506.39;Pago
+DES1320;2025-07-09;Serviços Jurídicos;Honorários advocatícios;Jurídico;56932.75;Pago
+DES1321;2025-07-10;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;50822.98;Pago
+DES1322;2025-07-10;Serviços Jurídicos;Custas processuais;Jurídico;8.940,62;Pago
+DES1323;2025-07-10;Tecnologia e Software;Licenças de software;Tecnologia;55528.12;pago
+DES1324;2025-07-11;Despesas Gerais;Material de escritório;Administrativo;5792.02;Pago
+DES1325;2025-07-13;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;20402.04;Pago  
+DES1326;2025-07-14;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;5.736,22;Pago
+DES1327;14-07-25;Serviços Jurídicos;Custas processuais;Jurídico;29762.06;Pago
+DES1328;2025-07-16;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;21365.52;PAGO
+DES1329;2025-07-17;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;19878.38;Pago
+DES1330;2025-07-18;Marketing e Eventos;Campanha digital;Comercial;30312.79;Pago
+DES1331;2025-07-19;Marketing e Eventos;Material institucional;Comercial;36408.65;Pago
+DES1332;2025-07-22;Serviços Jurídicos;Honorários advocatícios;Jurídico;27204.39;PAGO
+DES1333;2025-07-23;Serviços Jurídicos;Honorários advocatícios;Jurídico;24046.57;Pago
+DES1334;2025-07-23;Tecnologia e Software;Licenças de software;Tecnologia;21966.03;Pago
+DES1335;2025-07-24;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;R$ 25.483,66;Pago
+DES1336;2025-07-25;Folha de Pagamento;Benefícios;Recursos Humanos;171.523,10;Pago
+DES1337;2025-07-25;Impostos e Taxas;Taxas de fiscalização;Financeiro;33565.43;Pago
+DES1338;2025-07-25;Marketing e Eventos;Material institucional;Comercial;18372.06;Pago
+DES1339;2025-07-26;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;R$ 6.148,63;Pago
+DES1340;2025-07-26;Despesas Gerais;Viagens;Administrativo;13380.91;Pago
+DES1341;2025-07-27;Marketing e Eventos;Campanha digital;Comercial;40478.25;Pago
+DES1342;2025-07-28;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;25.636,32;Pago
+DES1343;2025-07-28;Impostos e Taxas;Taxas de fiscalização;Financeiro;12790.20;Pago
+DES1344;2025-07-28;Tecnologia e Software;Suporte de TI;Tecnologia;84578.74;Pago
+DES1345;2025-07-29;análise de crédito e bureaus;Consultas a bureaus;Crédito;18563.91;Pago
+DES1346;2025-07-29;Marketing e Eventos;Campanha digital;Comercial;31408.74;Pago
+DES1347;2025-07-30;auditoria e consultoria;Auditoria independente;Controladoria;22654.76;Pago
+DES1348;2025-07-30;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;25.499,99;Pago
+DES1349;2025-07-30;Folha de Pagamento;13º proporcional;Recursos Humanos;194573.09;Pago
+DES1350;2025-07-30;Serviços Jurídicos;Custas processuais;Jurídico;24.237,93;Pago
+DES1351;2025-07-30;Tecnologia e Software;Licenças de software;Tecnologia;22263.34;Pago
+DES1352;2025-07-31;ALUGUEL E CONDOMÍNIO;Aluguel da sede;Administrativo;52300.63;Pago
+DES1353;2025-07-31;Auditoria e Consultoria;Consultoria regulatória;Controladoria;21264.95;Pago
+DES1354;2025-08-01;Aluguel e Condomínio;Aluguel da sede;Administrativo;40978.88;Pago
+DES1355;2025-08-01;Impostos e Taxas;Tributos diversos;Financeiro;17536.65;Pago
+DES1356;2025-08-02;Marketing e Eventos;Campanha digital;Comercial;10475.26;Pago
+DES1357;2025-08-02;Serviços Jurídicos;Custas processuais;Jurídico;24860.01;Pago
+DES1358;2025-08-02;Tecnologia e Software;Licenças de software;Tecnologia;19560.07;Pago
+DES1359;2025-08-03;Tecnologia e Software;Suporte de TI;Tecnologia;60.867,50;Pago
+DES1360;2025-08-04;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;16188.36;Pago
+DES1361;2025-08-04;  Cobrança  e Recuperação;Notificações extrajudiciais;Cobrança;15655.54;Pago
+DES1362;2025-08-05;Análise de Crédito e Bureaus  ;Consultas a bureaus;Crédito;16216.22;Pago
+DES1363;2025-08-06;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;46162.54;Pago
+DES1364;2025-08-07;Cobrança e Recuperação  ;Assessoria de cobrança;Cobrança;3569.38;Pago
+DES1365;2025-08-07;Tecnologia e Software;Licenças de software;Tecnologia;24388.50;pago
+DES1366;2025-08-09;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;7435.36;  Pago
+DES1367;2025-08-09;Despesas Gerais;Serviços gerais;Administrativo;3434.18;Pago
+DES1368;2025-08-09;Marketing e Eventos  ;Campanha digital;Comercial;16145.23;Pago
+DES1369;2025-08-10;Despesas Gerais;Material de escritório;Administrativo;1703.79;Pago
+DES1370;2025-08-10;Tecnologia e Software;Suporte de TI;Tecnologia;15748.89;Pago
+DES1371;2025-08-11;Despesas Gerais;Viagens;Administrativo;6138.34;Pago
+DES1372;2025-08-12;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;52704.95;Pago
+DES1373;2025-08-13;Serviços Jurídicos;Honorários advocatícios;Jurídico;31173.50;Pago
+DES1374;2025-08-14;Serviços Jurídicos;Honorários advocatícios;Jurídico;25510.54;Pago
+DES1375;2025-08-14;Serviços Jurídicos;Custas processuais;Jurídico;12087.17;Pago
+DES1376;2025-08-15;Impostos e Taxas;Taxas de fiscalização;Financeiro;25569.12;  Pago
+DES1377;2025-08-16;COBRANÇA E RECUPERAÇÃO;Assessoria de cobrança;Cobrança;4362.02;Pago
+DES1378;2025-08-16;Folha de Pagamento;13º proporcional;Recursos Humanos;212584.38;Pago
+DES1379;2025-08-16;Tecnologia e Software;Suporte de TI;Tecnologia;R$ 10.292,30;Pago
+DES1380;2025-08-17;Auditoria e Consultoria;Auditoria independente;Controladoria;84829.95;Pago
+DES1381;17-08-25;Auditoria e Consultoria;Auditoria independente;Controladoria;23747.95;Pago
+DES1382;2025-08-19;tecnologia e software;Licenças de software;Tecnologia;16677.94;Pago
+DES1383;2025-08-20;Aluguel e Condomínio;Aluguel da sede;Administrativo;59.243,42;Pago
+DES1384;2025-08-20;Folha de Pagamento  ;Salários e encargos;Recursos Humanos;205930.09;Pago
+DES1385;2025-08-21;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;R$ 10.237,86;Pago
+DES1386;21-08-25;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;7341.54;Pago
+DES1387;21/08/2025;Serviços Jurídicos;Honorários advocatícios;Jurídico;75079.18;Pago
+DES1388;2025-08-22;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;5.360,90;Pago
+DES1389;23/08/2025;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;16171.40;Pago
+DES1390;2025-08-23;Folha de Pagamento;Benefícios;Recursos Humanos;177178.10;Pago
+DES1391;2025-08-23;Serviços Jurídicos;Custas processuais;Jurídico;5473.99;Pago
+DES1392;2025-08-24;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;R$ 9.108,13;Pago
+DES1393;2025-08-24;folha de pagamento;Benefícios;Recursos Humanos;121331.49;Pago
+DES1394;2025-08-24;Folha de Pagamento;13º proporcional;Recursos Humanos;153175.84;Pago
+DES1395;2025-08-25;folha de pagamento;13º proporcional;Recursos Humanos;158428.87;Pago
+DES1396;2025-08-27;Tecnologia e Software;Suporte de TI;Tecnologia;32979.25;Pago
+DES1397;28/08/2025;Despesas Gerais;Viagens;Administrativo;5868.89;Pago
+DES1398;2025-08-29;Despesas Gerais;Viagens;Administrativo;15661.00;Pago
+DES1399;2025-09-02;Despesas Gerais;Serviços gerais;Administrativo;8266.82;Pago
+DES1400;2025-09-02;Despesas Gerais;Serviços gerais;Administrativo;16845.44;Pago
+DES1401;2025-09-03;Despesas Gerais;Serviços gerais;Administrativo;11.896,54;Pago
+DES1402;2025-09-04;  Análise  de Crédito e Bureaus;Relatórios setoriais;Crédito;11061.25;Cancelado
+DES1403;2025-09-04;Folha de Pagamento;Salários e encargos;Recursos Humanos;125671.76;Pago
+DES1404;2025-09-05;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;R$ 4.609,73;Pago
+DES1405;2025-09-05;Auditoria e Consultoria;Consultoria regulatória;Controladoria;14410.53;Pago
+DES1406;2025-09-05;Folha de Pagamento  ;Benefícios;Recursos Humanos;203428.05;Pago
+DES1407;2025-09-07;Despesas Gerais;Material de escritório;Administrativo;8734.59;Pago
+DES1408;2025-09-09;Folha de Pagamento;13º proporcional;Recursos Humanos;189461.92;PAGO
+DES1409;2025-09-09;Serviços Jurídicos;Custas processuais;Jurídico;19511.58;Pago
+DES1410;2025-09-10;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;16403.42;Pago
+DES1411;2025-09-10;Despesas Gerais;Material de escritório;Administrativo;1172.63;Pago
+DES1412;2025-09-10;marketing e eventos;Feira setorial;Comercial;16932.65;Pago
+DES1413;2025-09-10;Marketing e Eventos;Material institucional;Comercial;8246.75;Pago
+DES1414;11/09/2025;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;39429.09;Cancelado
+DES1415;2025-09-11;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;7.834,68;Pago
+DES1416;2025-09-12;Aluguel e Condomínio;Aluguel da sede;Administrativo;46972.85;  Pago
+DES1417;2025-09-12;Tecnologia e Software;Licenças de software;Tecnologia;54096.57;Cancelado
+DES1418;2025-09-13;Folha de Pagamento;Benefícios;Recursos Humanos;219681.99;Pago
+DES1419;2025-09-13;Folha de Pagamento;Salários e encargos;Recursos Humanos;327.438,97;Pago
+DES1420;13-09-25;Marketing e Eventos;Material institucional;Comercial;32293.58;Pago
+DES1421;2025-09-14;despesas gerais;Material de escritório;Administrativo;6763.72;Pago
+DES1422;2025-09-15;Despesas Gerais;Serviços gerais;Administrativo;11060.82;Pago
+DES1423;2025-09-16;Aluguel e Condomínio;Aluguel da sede;Administrativo;61445.65;  Pago
+DES1424;2025-09-17;DESPESAS GERAIS;Viagens;Administrativo;3318.41;Pago
+DES1425;2025-09-18;Despesas Gerais;Viagens;Administrativo;3558.72;Pago
+DES1426;2025-09-18;Marketing e Eventos;Campanha digital;Comercial;13494.47;Pago
+DES1427;2025-09-19;Despesas Gerais;Material de escritório;Administrativo;3745.26;Pago
+DES1428;2025-09-19;Impostos e Taxas  ;Tributos diversos;Financeiro;21771.75;Pago
+DES1429;2025-09-19;Tecnologia e Software;Suporte de TI;Tecnologia;36994.93;Pago
+DES1430;20/09/2025;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;14358.67;Pago
+DES1431;2025-09-21;Auditoria e Consultoria;Consultoria regulatória;Controladoria;34936.60;Pago
+DES1432;2025-09-21;  Cobrança  e Recuperação;Assessoria de cobrança;Cobrança;7503.91;Pago
+DES1433;2025-09-22;Auditoria e Consultoria;Consultoria regulatória;Controladoria;26343.02;Pago
+DES1434;2025-09-24;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;14578.29;Pago
+DES1435;2025-09-25;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;16099.68;Pago
+DES1436;2025-09-26;COBRANÇA E RECUPERAÇÃO;Assessoria de cobrança;Cobrança;9673.73;Pago
+DES1437;2025-09-27;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;10813.06;Pago
+DES1438;27/09/2025;Auditoria e Consultoria;Auditoria independente;Controladoria;52068.99;Pago
+DES1439;2025-09-28;Despesas Gerais;Viagens;Administrativo;8.126,56;Pago
+DES1440;2025-09-29;Auditoria e Consultoria;Auditoria independente;Controladoria;19284.75;Pago
+DES1441;2025-10-01;Tecnologia e Software;Suporte de TI;Tecnologia;14022.32;Pago  
+DES1442;2025-10-03;Aluguel e Condomínio;Aluguel da sede;Administrativo;R$ 51.769,52;Pago
+DES1443;2025-10-03;Despesas Gerais;Serviços gerais;Administrativo;2201.58;Pago
+DES1444;2025-10-04;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;13028.15;Pago
+DES1445;2025-10-04;Marketing e Eventos;Material institucional;Comercial;11737.91;Pago
+DES1446;2025-10-05;Tecnologia e Software;Suporte de TI;Tecnologia;R$ 31.834,30;Pago
+DES1447;2025-10-06;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;16654.57;Pago  
+DES1448;06/10/2025;Despesas Gerais;Material de escritório;Administrativo;4038.79;Pago
+DES1449;2025-10-06;Folha de Pagamento  ;13º proporcional;Recursos Humanos;278406.97;Pago
+DES1450;2025-10-06;Serviços Jurídicos;Honorários advocatícios;Jurídico;R$ 69.092,07;Pago
+DES1451;2025-10-06;Tecnologia e Software;Suporte de TI;Tecnologia;12901.09;  Pago
+DES1452;2025-10-06;Tecnologia e Software;Licenças de software;Tecnologia;31837.82;Pago
+DES1453;2025-10-07;Aluguel e Condomínio;Aluguel da sede;Administrativo;48931.70;Pago
+DES1454;2025-10-07;Marketing e Eventos;Campanha digital;Comercial;17429.90;Pago
+DES1455;2025-10-08;Aluguel e Condomínio;Aluguel da sede;Administrativo;61253.05;Pago
+DES1456;2025-10-08;Despesas Gerais;Material de escritório;Administrativo;1830.82;Pago
+DES1457;2025-10-08;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;40679.11;Pago
+DES1458;2025-10-09;Folha de Pagamento;Salários e encargos;Recursos Humanos;212694.72;Pago
+DES1459;2025-10-09;Serviços Jurídicos;Honorários advocatícios;Jurídico;8232.43;Pago
+DES1460;11-10-25;Impostos e Taxas;Tributos diversos;Financeiro;22640.00;Pago
+DES1461;2025-10-11;Tecnologia e Software  ;Hospedagem em nuvem;Tecnologia;9963.66;Pago
+DES1462;2025-10-12;Auditoria e Consultoria;Auditoria independente;Controladoria;R$ 85.752,25;Pago
+DES1463;2025-10-12;Serviços Jurídicos;Custas processuais;Jurídico;7273.16;Pago
+DES1464;2025-10-14;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;12584.68;pago
+DES1465;2025-10-14;Serviços Jurídicos;Custas processuais;Jurídico;32567.25;Pago
+DES1466;2025-10-15;Marketing e Eventos;Material institucional;Comercial;R$ 33.148,49;Pago
+DES1467;19-10-25;Auditoria e Consultoria;Auditoria independente;Controladoria;R$ 57.652,09;Pago
+DES1468;2025-10-19;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;18728.51;Pago
+DES1469;2025-10-20;Folha de Pagamento;Benefícios;Recursos Humanos;226485.42;PAGO
+DES1470;2025-10-21;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;R$ 11.990,73;Pago
+DES1471;2025-10-21;Tecnologia e Software;Suporte de TI;Tecnologia;41019.99;Pago
+DES1472;2025-10-22;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;11415.32;PAGO
+DES1473;2025-10-23;Aluguel e Condomínio;Aluguel da sede;Administrativo;36145.10;Pago
+DES1474;2025-10-23;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;14309.00;Pago
+DES1475;2025-10-23;Folha de Pagamento;Benefícios;Recursos Humanos;195808.89;Pago
+DES1476;2025-10-24;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;17727.49;Pago  
+DES1477;2025-10-24;MARKETING E EVENTOS;Campanha digital;Comercial;10778.03;Pago
+DES1478;2025-10-25;Despesas Gerais;Serviços gerais;Administrativo;R$ 13.139,75;Pago
+DES1479;2025-10-25;Folha de Pagamento;Benefícios;Recursos Humanos;172435.40;PAGO
+DES1480;2025-10-26;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;24655.11;Pago
+DES1481;2025-10-26;Despesas Gerais;Material de escritório;Administrativo;2.373,32;Pago
+DES1482;2025-10-28;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;8364.03;Pago
+DES1483;2025-10-28;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;15.167,65;Pago
+DES1484;2025-10-28;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;28147.66;Pago
+DES1485;2025-10-28;Marketing e Eventos;Material institucional;Comercial;14077.22;Pago
+DES1486;2025-10-29;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;13542.95;Pago
+DES1487;2025-10-29;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;R$ 26.711,55;Pago
+DES1488;2025-10-29;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;15399.92;Pago
+DES1489;2025-10-31;Auditoria e Consultoria;Auditoria independente;Controladoria;11182.85;Pago
+DES1490;2025-11-01;Auditoria e Consultoria;Auditoria independente;Controladoria;50225.95;Pago
+DES1491;2025-11-01;Despesas Gerais;Material de escritório;Administrativo;10155.24;Pago
+DES1492;2025-11-01;Folha de Pagamento;Salários e encargos;Recursos Humanos;210519.41;Pago
+DES1493;2025-11-01;Impostos e Taxas  ;Tributos diversos;Financeiro;37198.94;Pago
+DES1494;2025-11-01;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;21423.71;Pago
+DES1495;2025-11-02;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;27538.06;Pago
+DES1496;2025-11-03;aluguel e condomínio;Aluguel da sede;Administrativo;38158.80;Pago
+DES1497;2025-11-03;Folha de Pagamento;Salários e encargos;Recursos Humanos;212966.93;Pago
+DES1498;2025-11-03;Marketing e Eventos;Material institucional;Comercial;18988.19;Pago
+DES1499;2025-11-05;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;39818.63;Pago
+DES1500;2025-11-05;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;33564.17;Pago
+DES1501;2025-11-06;Impostos e Taxas;Tributos diversos;Financeiro;21306.06;Pago
+DES1502;2025-11-06;Marketing e Eventos;Material institucional;Comercial;6.392,61;Pago
+DES1503;2025-11-07;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;6360.39;pago
+DES1504;2025-11-07;  Folha  de Pagamento;Benefícios;Recursos Humanos;227129.41;Pago
+DES1505;2025-11-09;Marketing e Eventos;Material institucional;Comercial;8038.39;Pago
+DES1506;2025-11-10;Serviços Jurídicos;Honorários advocatícios;Jurídico;26341.63;Pago
+DES1507;2025-11-11;  Análise  de Crédito e Bureaus;Consultas a bureaus;Crédito;23411.42;Pago
+DES1508;2025-11-11;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;11116.38;pago
+DES1509;11/11/2025;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;7219.59;Pago
+DES1510;2025-11-11;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;40.529,45;Pago
+DES1511;12-11-25;Tecnologia e Software;Suporte de TI;Tecnologia;43820.04;Pago
+DES1512;2025-11-13;  Impostos  e Taxas;Taxas de fiscalização;Financeiro;41204.38;Pago
+DES1513;2025-11-14;SERVIÇOS JURÍDICOS;Honorários advocatícios;Jurídico;28854.82;Pago
+DES1514;2025-11-15;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;R$ 7.551,64;Pago
+DES1515;2025-11-15;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;6931.88;Pago
+DES1516;2025-11-16;Aluguel e Condomínio;Aluguel da sede;Administrativo;51069.31;Pago
+DES1517;2025-11-17;Marketing e Eventos  ;Material institucional;Comercial;15771.50;Pago
+DES1518;2025-11-17;Serviços Jurídicos;Honorários advocatícios;Jurídico;33418.18;Pago
+DES1519;2025-11-19;Despesas Gerais;Serviços gerais;Administrativo;4357.70;Pago
+DES1520;2025-11-19;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 25.737,00;Pago
+DES1521;2025-11-19;Tecnologia e Software;Suporte de TI;Tecnologia;30.359,89;Pago
+DES1522;2025-11-20;Aluguel e Condomínio;Aluguel da sede;Administrativo;37889.96;Pago
+DES1523;2025-11-20;DESPESAS GERAIS;Viagens;Administrativo;6432.35;Pago
+DES1524;2025-11-21;Tecnologia e Software;Suporte de TI;Tecnologia;23048.92;Pago
+DES1525;2025-11-24;Auditoria e Consultoria;Auditoria independente;Controladoria;R$ 33.614,02;Pago
+DES1526;2025-11-26;Folha de Pagamento;Salários e encargos;Recursos Humanos;156649.74;Pago
+DES1527;2025-11-26;Serviços Jurídicos;Honorários advocatícios;Jurídico;R$ 3.198,99;Pago
+DES1528;2025-11-27;Folha de Pagamento;Salários e encargos;Recursos Humanos;R$ 197.323,58;Pago
+DES1529;27/11/2025;Serviços Jurídicos;Custas processuais;Jurídico;17816.09;Pago
+DES1530;2025-11-28;Despesas Gerais;Material de escritório;Administrativo;2794.79;  Pago
+DES1531;2025-11-29;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;25369.21;Pago
+DES1532;2025-11-30;Serviços Jurídicos;Honorários advocatícios;Jurídico;35349.16;  Pago
+DES1533;2025-11-30;Tecnologia e Software;Licenças de software;Tecnologia;19010.12;Pago
+DES1534;2025-12-02;Análise de Crédito e Bureaus  ;Consultas a bureaus;Crédito;8938.85;Pago
+DES1535;2025-12-02;Auditoria e Consultoria;Consultoria regulatória;Controladoria;73771.24;Pago  
+DES1536;2025-12-02;Impostos e Taxas;Taxas de fiscalização;Financeiro;34883.13;Pago
+DES1537;2025-12-02;Serviços Jurídicos;Honorários advocatícios;Jurídico;35820.26;Cancelado
+DES1538;2025-12-02;Tecnologia e Software;Licenças de software;Tecnologia;R$ 17.167,43;Pago
+DES1539;2025-12-03;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;25665.17;Pago
+DES1540;2025-12-03;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;33371.82;Pago
+DES1541;03/12/2025;Tecnologia e Software;Licenças de software;Tecnologia;22500.92;Pago
+DES1542;2025-12-04;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;8990.46;Pago
+DES1543;04/12/2025;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;13186.73;Pago
+DES1544;2025-12-05;ALUGUEL E CONDOMÍNIO;Aluguel da sede;Administrativo;49271.67;Pago
+DES1545;2025-12-05;  Análise  de Crédito e Bureaus;Consultas a bureaus;Crédito;14984.62;Pago
+DES1546;2025-12-05;Cobrança e Recuperação  ;Notificações extrajudiciais;Cobrança;10534.84;Pago
+DES1547;2025-12-07;Aluguel e Condomínio;Aluguel da sede;Administrativo;R$ 46.955,95;Pago
+DES1548;2025-12-07;Auditoria e Consultoria;Consultoria regulatória;Controladoria;29972.58;  Pago
+DES1549;2025-12-07;Despesas Gerais;Viagens;Administrativo;2555.16;  Pago
+DES1550;2025-12-08;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;17510.96;Pago
+DES1551;2025-12-08;Serviços Jurídicos;Custas processuais;Jurídico;44988.48;Pago
+DES1552;2025-12-10;Despesas Gerais;Viagens;Administrativo;7898.95;Pago
+DES1553;2025-12-10;  Folha  de Pagamento;Benefícios;Recursos Humanos;218521.84;Pago
+DES1554;2025-12-11;FOLHA DE PAGAMENTO;13º proporcional;Recursos Humanos;159022.30;Pago
+DES1555;2025-12-11;Folha de Pagamento;Benefícios;Recursos Humanos;173566.63;Pago
+DES1556;2025-12-13;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;22370.87;Pago
+DES1557;13/12/2025;Marketing e Eventos;Campanha digital;Comercial;15545.76;Pago
+DES1558;2025-12-14;Serviços Jurídicos;Honorários advocatícios;Jurídico;14609.69;Pago
+DES1559;2025-12-14;Tecnologia e Software;Suporte de TI;Tecnologia;27694.17;pago
+DES1560;2025-12-14;TECNOLOGIA E SOFTWARE;Suporte de TI;Tecnologia;27677.98;Pago
+DES1561;15/12/2025;Despesas Gerais;Serviços gerais;Administrativo;17829.61;Pago
+DES1562;2025-12-17;Folha de Pagamento;13º proporcional;Recursos Humanos;228651.00;PAGO
+DES1563;17/12/2025;Tecnologia e Software;Suporte de TI;Tecnologia;16595.25;Pago
+DES1564;2025-12-20;Serviços Jurídicos;Custas processuais;Jurídico;28.189,53;Pago
+DES1565;2025-12-20;serviços jurídicos;Honorários advocatícios;Jurídico;6000.06;Pago
+DES1566;2025-12-21;Aluguel e Condomínio;Aluguel da sede;Administrativo;R$ 40.694,26;Pago
+DES1567;2025-12-21;Despesas Gerais;Serviços gerais;Administrativo;7919.71;Pago
+DES1568;2025-12-22;Análise de Crédito e Bureaus  ;Consultas a bureaus;Crédito;7080.79;Pago
+DES1569;2025-12-22;Auditoria e Consultoria;Consultoria regulatória;Controladoria;29149.71;Pago
+DES1570;2025-12-22;Tecnologia e Software;Licenças de software;Tecnologia;20808.47;Pago
+DES1571;2025-12-23;  Cobrança  e Recuperação;Notificações extrajudiciais;Cobrança;12208.41;Pago
+DES1572;2025-12-24;Impostos e Taxas;Taxas de fiscalização;Financeiro;29718.46;Pago
+DES1573;2025-12-24;  Impostos  e Taxas;Tributos diversos;Financeiro;24340.82;Pago
+DES1574;2025-12-24;Marketing e Eventos;Feira setorial;Comercial;8128.47;Pago
+DES1575;2025-12-24;Marketing e Eventos;Feira setorial;Comercial;14055.02;Pago
+DES1576;26/12/2025;Despesas Gerais;Viagens;Administrativo;6237.55;Pago
+DES1577;2025-12-26;Serviços Jurídicos;Honorários advocatícios;Jurídico;5565.46;Pago
+DES1578;2025-12-27;Despesas Gerais;Material de escritório;Administrativo;9709.10;Pago
+DES1579;29-12-25;Impostos e Taxas;Tributos diversos;Financeiro;15425.98;Pago
+DES1580;2025-12-29;Impostos e Taxas;Taxas de fiscalização;Financeiro;20524.46;Pago
+DES1581;2025-12-29;Marketing e Eventos;Campanha digital;Comercial;21.951,09;Pago
+DES1582;2025-12-30;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;10150.99;Pago
+DES1583;2025-12-30;Folha de Pagamento;Salários e encargos;Recursos Humanos;136000.53;Pago
+DES1584;2025-12-31;ALUGUEL E CONDOMÍNIO;Aluguel da sede;Administrativo;39251.97;Pago
+DES1585;2025-12-31;Despesas Gerais;Viagens;Administrativo;-19170.77;Pago
+DES1586;2026-01-01;  Aluguel  e Condomínio;Condomínio e IPTU;Administrativo;44679.55;Pago
+DES1587;2026-01-01;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;39089.03;Pago
+DES1588;02/01/2026;Despesas Gerais;Viagens;Administrativo;3746.28;Pago
+DES1589;2026-01-02;Despesas Gerais;Serviços gerais;Administrativo;4660.26;Pago
+DES1590;2026-01-02;TECNOLOGIA E SOFTWARE;Hospedagem em nuvem;Tecnologia;60862.59;Pago
+DES1591;04-01-26;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;4.966,67;Pago
+DES1592;2026-01-04;Folha de Pagamento;13º proporcional;Recursos Humanos;163644.12;Pago
+DES1593;2026-01-04;Tecnologia e Software;Licenças de software;Tecnologia;44222.64;Pago
+DES1594;05/01/2026;Auditoria e Consultoria;Consultoria regulatória;Controladoria;75269.80;Pago
+DES1595;2026-01-05;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;-23860.52;Pago
+DES1596;2026-01-05;Despesas Gerais;Material de escritório;Administrativo;7322.96;  Pago
+DES1597;2026-01-05;Folha de Pagamento;13º proporcional;Recursos Humanos;191.174,88;Pago
+DES1598;2026-01-05;Folha de Pagamento;13º proporcional;Recursos Humanos;196170.91;Pago
+DES1599;2026-01-06;Folha de Pagamento;13º proporcional;Recursos Humanos;237452.43;Pago
+DES1600;2026-01-07;Marketing e Eventos;Campanha digital;Comercial;R$ 13.538,04;Pago
+DES1601;2026-01-07;Tecnologia e Software;Suporte de TI;Tecnologia;13663.16;Cancelado
+DES1602;08/01/2026;Aluguel e Condomínio;Aluguel da sede;Administrativo;36016.41;Pago
+DES1603;08/01/2026;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;39258.76;Pago
+DES1604;2026-01-08;Marketing e Eventos;Material institucional;Comercial;13774.24;Pago
+DES1605;09/01/2026;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;10485.70;Pago
+DES1606;2026-01-10;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;10052.83;Pago
+DES1607;2026-01-11;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;14953.32;Pago
+DES1608;2026-01-12;Marketing e Eventos;Material institucional;Comercial;13789.60;Pago
+DES1609;2026-01-13;Folha de Pagamento;13º proporcional;Recursos Humanos;R$ 256.979,72;Pago
+DES1610;2026-01-13;Marketing e Eventos;Material institucional;Comercial;18539.84;Pago
+DES1611;2026-01-15;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;13941.61;  Pago
+DES1612;15-01-26;Impostos e Taxas;Tributos diversos;Financeiro;23170.42;Pago
+DES1613;2026-01-15;Tecnologia e Software;Licenças de software;Tecnologia;17241.58;Pago  
+DES1614;2026-01-17;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 33.971,19;Pago
+DES1615;2026-01-18;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;8956.48;Pago
+DES1616;2026-01-19;Marketing e Eventos;Material institucional;Comercial;9245.19;Pago
+DES1617;2026-01-19;Marketing e Eventos;Campanha digital;Comercial;9490.36;Pago
+DES1618;2026-01-19;tecnologia e software;Suporte de TI;Tecnologia;23061.90;Pago
+DES1619;2026-01-20;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;R$ 12.623,70;Pago
+DES1620;21-01-26;Marketing e Eventos;Material institucional;Comercial;20574.19;Pago
+DES1621;21/01/2026;Tecnologia e Software;Suporte de TI;Tecnologia;75885.50;Pago
+DES1622;2026-01-21;Tecnologia e Software;Licenças de software;Tecnologia;36906.53;Pago
+DES1623;2026-01-22;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;15879.09;PAGO
+DES1624;2026-01-22;Serviços Jurídicos;Custas processuais;Jurídico;16.884,76;Pago
+DES1625;2026-01-23;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;R$ 47.944,23;Pago
+DES1626;2026-01-24;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;8313.93;Pago
+DES1627;25/01/2026;Folha de Pagamento;Benefícios;Recursos Humanos;173501.88;Pago
+DES1628;2026-01-25;TECNOLOGIA E SOFTWARE;Suporte de TI;Tecnologia;29725.88;Pago
+DES1629;2026-01-26;  Cobrança  e Recuperação;Assessoria de cobrança;Cobrança;10058.76;Pago
+DES1630;2026-01-26;Despesas Gerais  ;Serviços gerais;Administrativo;12808.97;Pago
+DES1631;2026-01-28;Marketing e Eventos;Feira setorial;Comercial;22676.26;Pago
+DES1632;2026-01-28;Serviços Jurídicos;Honorários advocatícios;Jurídico;42263.32;Pago
+DES1633;2026-01-28;Tecnologia e Software;Licenças de software;Tecnologia;58659.97;Pago
+DES1634;2026-01-30;Marketing e Eventos;Campanha digital;Comercial;23646.01;Pago
+DES1635;2026-01-31;Impostos e Taxas;Tributos diversos;Financeiro;26489.87;Pago
+DES1636;2026-02-01;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;R$ 8.763,54;Pago
+DES1637;01-02-26;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;15387.00;Pago
+DES1638;2026-02-01;Folha de Pagamento;Salários e encargos;Recursos Humanos;211.806,93;Pago
+DES1639;2026-02-02;TECNOLOGIA E SOFTWARE;Hospedagem em nuvem;Tecnologia;33555.43;Pago
+DES1640;03/02/2026;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;10760.13;Pago
+DES1641;2026-02-03;Auditoria e Consultoria;Auditoria independente;Controladoria;22.826,19;Pago
+DES1642;03/02/2026;Serviços Jurídicos;Custas processuais;Jurídico;5502.78;Pago
+DES1643;2026-02-05;  Auditoria  e Consultoria;Auditoria independente;Controladoria;79502.60;Pago
+DES1644;2026-02-05;  Cobrança  e Recuperação;Assessoria de cobrança;Cobrança;14183.49;Cancelado
+DES1645;2026-02-05;impostos e taxas;Taxas de fiscalização;Financeiro;35126.05;Pago
+DES1646;2026-02-06;Despesas Gerais;Viagens;Administrativo;R$ 3.190,48;Pago
+DES1647;2026-02-07;Despesas Gerais;Serviços gerais;Administrativo;6075.79;  Cancelado
+DES1648;2026-02-07;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;25636.79;Pago
+DES1649;2026-02-07;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;28393.31;Pago  
+DES1650;2026-02-08;Auditoria e Consultoria;Auditoria independente;Controladoria;57767.00;Pago
+DES1651;08/02/2026;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;59765.24;Pago
+DES1652;2026-02-09;DESPESAS GERAIS;Viagens;Administrativo;3034.70;Pago
+DES1653;2026-02-10;Serviços Jurídicos;Custas processuais;Jurídico;39.014,26;Pago
+DES1654;2026-02-14;Marketing e Eventos;Feira setorial;Comercial;10168.36;Pago
+DES1655;2026-02-15;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;36216.86;Pago
+DES1656;2026-02-15;Folha de Pagamento;13º proporcional;Recursos Humanos;125383.30;Pago  
+DES1657;2026-02-16;cobrança e recuperação;Notificações extrajudiciais;Cobrança;13589.78;Pago
+DES1658;2026-02-16;Folha de Pagamento;Salários e encargos;Recursos Humanos;213991.75;PAGO
+DES1659;2026-02-17;Impostos e Taxas;Tributos diversos;Financeiro;22603.91;Pago
+DES1660;2026-02-18;Auditoria e Consultoria;Consultoria regulatória;Controladoria;28369.69;Pago
+DES1661;2026-02-18;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;22030.19;  Pago
+DES1662;18-02-26;Despesas Gerais;Viagens;Administrativo;7127.58;Pago
+DES1663;2026-02-18;Tecnologia e Software;Suporte de TI;Tecnologia;5922.85;Pago
+DES1664;2026-02-18;Tecnologia e Software;Suporte de TI;Tecnologia;23874.92;  Pago
+DES1665;2026-02-21;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;15899.95;Pago
+DES1666;2026-02-21;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;15871.15;Pago
+DES1667;2026-02-21;Tecnologia e Software;Suporte de TI;Tecnologia;55278.93;Pago
+DES1668;2026-02-22;Aluguel e Condomínio;Aluguel da sede;Administrativo;49783.37;Pago
+DES1669;2026-02-24;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;20.632,84;Pago
+DES1670;2026-02-25;Folha de Pagamento;13º proporcional;Recursos Humanos;162547.61;Pago
+DES1671;2026-02-25;Marketing e Eventos;Campanha digital;Comercial;13350.69;Pago
+DES1672;2026-02-26;TECNOLOGIA E SOFTWARE;Hospedagem em nuvem;Tecnologia;44054.53;Pago
+DES1673;27-02-26;Despesas Gerais;Serviços gerais;Administrativo;3427.92;Pago
+DES1674;2026-03-01;Tecnologia e Software;Licenças de software;Tecnologia;45226.33;Pago
+DES1675;02-03-26;Folha de Pagamento;Benefícios;Recursos Humanos;98979.94;Pago
+DES1676;2026-03-02;Serviços Jurídicos;Custas processuais;Jurídico;18804.88;Pago
+DES1677;2026-03-02;  Serviços  Jurídicos;Custas processuais;Jurídico;16361.07;Pago
+DES1678;04/03/2026;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;3548.27;Pago
+DES1679;2026-03-04;Serviços Jurídicos;Custas processuais;Jurídico;34199.87;Pago
+DES1680;2026-03-05;Tecnologia e Software;Suporte de TI;Tecnologia;23070.72;Pago
+DES1681;06/03/2026;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;25448.10;Pago
+DES1682;2026-03-06;Serviços Jurídicos;Honorários advocatícios;Jurídico;11231.99;Pago
+DES1683;2026-03-08;Despesas Gerais;Serviços gerais;Administrativo;2753.14;Pago
+DES1684;2026-03-11;FOLHA DE PAGAMENTO;Salários e encargos;Recursos Humanos;139444.52;Pago
+DES1685;2026-03-11;Folha de Pagamento;Benefícios;Recursos Humanos;345.352,83;Pago
+DES1686;2026-03-12;Análise de Crédito e Bureaus  ;Consultas a bureaus;Crédito;12385.35;Pago
+DES1687;2026-03-13;Serviços Jurídicos;Honorários advocatícios;Jurídico;18634.67;Pago
+DES1688;2026-03-13;Serviços Jurídicos;Custas processuais;Jurídico;19717.44;Pago
+DES1689;2026-03-14;Folha de Pagamento;Salários e encargos;Recursos Humanos;121153.53;PAGO
+DES1690;2026-03-14;Tecnologia e Software;Licenças de software;Tecnologia;R$ 47.900,45;Pago
+DES1691;2026-03-14;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;79892.40;Pago
+DES1692;2026-03-17;Despesas Gerais;Serviços gerais;Administrativo;7926.55;Pago
+DES1693;2026-03-18;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;11696.73;  Pago
+DES1694;2026-03-19;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;10361.50;pago
+DES1695;2026-03-19;Auditoria e Consultoria;Auditoria independente;Controladoria;66958.97;Pago
+DES1696;2026-03-19;Auditoria e Consultoria;Auditoria independente;Controladoria;69945.24;Pago
+DES1697;2026-03-19;Serviços Jurídicos;Custas processuais;Jurídico;48407.28;Pago
+DES1698;20/03/2026;Serviços Jurídicos;Custas processuais;Jurídico;25968.97;Pago
+DES1699;2026-03-20;  Tecnologia  e Software;Suporte de TI;Tecnologia;21144.96;Pago
+DES1700;2026-03-22;Aluguel e Condomínio;Aluguel da sede;Administrativo;40607.32;Pago
+DES1701;22/03/2026;Despesas Gerais;Viagens;Administrativo;1406.58;Pago
+DES1702;2026-03-22;Marketing e Eventos;Material institucional;Comercial;21.364,41;Pago
+DES1703;2026-03-23;auditoria e consultoria;Auditoria independente;Controladoria;38113.57;Pago
+DES1704;2026-03-23;MARKETING E EVENTOS;Material institucional;Comercial;25318.71;Pago
+DES1705;24-03-26;Folha de Pagamento;13º proporcional;Recursos Humanos;275676.72;Pago
+DES1706;2026-03-27;Serviços Jurídicos;Honorários advocatícios;Jurídico;18779.62;Pago
+DES1707;2026-03-30;Despesas Gerais;Viagens;Administrativo;9090.89;Pago
+DES1708;01-04-26;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;7019.06;Pago
+DES1709;2026-04-01;Marketing e Eventos;Feira setorial;Comercial;14600.91;Pago
+DES1710;2026-04-01;Marketing e Eventos;Feira setorial;Comercial;15968.62;Pago
+DES1711;2026-04-01;Tecnologia e Software;Licenças de software;Tecnologia;16682.69;Pago
+DES1712;2026-04-02;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;11489.05;Pago
+DES1713;2026-04-03;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;9763.40;Pago
+DES1714;2026-04-05;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;52128.28;Pago
+DES1715;2026-04-05;Tecnologia e Software;Licenças de software;Tecnologia;15048.41;Pago
+DES1716;2026-04-06;Despesas Gerais;Material de escritório;Administrativo;4245.88;Pago
+DES1717;07-04-26;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;7376.40;Pago
+DES1718;2026-04-08;COBRANÇA E RECUPERAÇÃO;Notificações extrajudiciais;Cobrança;13651.26;Pago
+DES1719;2026-04-09;Folha de Pagamento;Benefícios;Recursos Humanos;128872.57;Pago
+DES1720;2026-04-10;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;-8334.76;Pago
+DES1721;2026-04-10;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;20866.17;pago
+DES1722;2026-04-10;Despesas Gerais;Viagens;Administrativo;10.374,18;Pago
+DES1723;2026-04-10;Serviços Jurídicos;Custas processuais;Jurídico;36564.33;Pago
+DES1724;2026-04-11;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;16308.95;Pago
+DES1725;2026-04-12;Aluguel e Condomínio;Aluguel da sede;Administrativo;-54467.31;Pago
+DES1726;2026-04-12;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;49684.18;Pago
+DES1727;2026-04-13;  Folha  de Pagamento;Benefícios;Recursos Humanos;175100.55;Pago
+DES1728;2026-04-14;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;14938.89;Pago
+DES1729;2026-04-15;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;10643.77;Pago
+DES1730;2026-04-15;análise de crédito e bureaus;Consultas a bureaus;Crédito;11025.14;Pago
+DES1731;2026-04-15;Auditoria e Consultoria;Consultoria regulatória;Controladoria;38592.76;Pago
+DES1732;2026-04-15;cobrança e recuperação;Assessoria de cobrança;Cobrança;20251.32;Pago
+DES1733;2026-04-15;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;11233.37;Pago
+DES1734;2026-04-15;Serviços Jurídicos;Custas processuais;Jurídico;40777.11;Pago
+DES1735;2026-04-16;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;6125.32;Pago
+DES1736;2026-04-18;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;17789.68;Pago
+DES1737;2026-04-19;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;9950.42;Pago
+DES1738;2026-04-19;Tecnologia e Software;Licenças de software;Tecnologia;28844.12;Pago
+DES1739;2026-04-20;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;5193.06;Pago
+DES1740;2026-04-20;  Despesas  Gerais;Viagens;Administrativo;5557.80;Pago
+DES1741;2026-04-21;Impostos e Taxas;Taxas de fiscalização;Financeiro;18199.57;Pago
+DES1742;2026-04-22;Tecnologia e Software;Licenças de software;Tecnologia;44128.64;Pago
+DES1743;2026-04-23;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;16470.85;Pago
+DES1744;2026-04-23;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;16144.69;Pago
+DES1745;23-04-26;Marketing e Eventos;Feira setorial;Comercial;31819.34;Pago
+DES1746;2026-04-23;Tecnologia e Software;Licenças de software;Tecnologia;48993.39;  Pago
+DES1747;2026-04-24;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;10952.34;Pago
+DES1748;2026-04-24;Impostos e Taxas;Taxas de fiscalização;Financeiro;41729.23;Pago
+DES1749;2026-04-25;Serviços Jurídicos;Custas processuais;Jurídico;45552.87;Pago
+DES1750;2026-04-25;Tecnologia e Software;Suporte de TI;Tecnologia;12152.00;pago
+DES1751;27/04/2026;Impostos e Taxas;Tributos diversos;Financeiro;37890.71;Pago
+DES1752;2026-04-29;Despesas Gerais;Serviços gerais;Administrativo;11445.99;Pago
+DES1753;2026-04-29;Folha de Pagamento;13º proporcional;Recursos Humanos;173743.40;Pago
+DES1754;2026-04-30;Impostos e Taxas;Tributos diversos;Financeiro;R$ 12.311,07;Pago
+DES1755;2026-04-30;  Serviços  Jurídicos;Honorários advocatícios;Jurídico;23365.37;Pago
+DES1756;01/05/2026;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;14113.13;Pago
+DES1757;02/05/2026;Despesas Gerais;Material de escritório;Administrativo;3640.13;Pago
+DES1758;2026-05-02;Impostos e Taxas;Tributos diversos;Financeiro;30.054,32;Pago
+DES1759;2026-05-03;Folha de Pagamento;Salários e encargos;Recursos Humanos;R$ 176.369,11;Pago
+DES1760;04/05/2026;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;7628.39;Pago
+DES1761;2026-05-04;serviços jurídicos;Custas processuais;Jurídico;62981.14;Pago
+DES1762;2026-05-05;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;22124.67;Pago
+DES1763;2026-05-05;Tecnologia e Software;Licenças de software;Tecnologia;37427.86;Pago
+DES1764;2026-05-07;Despesas Gerais;Viagens;Administrativo;3779.73;Pago
+DES1765;07/05/2026;Impostos e Taxas;Taxas de fiscalização;Financeiro;17346.61;Pago
+DES1766;2026-05-07;Serviços Jurídicos;Custas processuais;Jurídico;20849.00;Pago
+DES1767;2026-05-07;Tecnologia e Software;Licenças de software;Tecnologia;8999.37;Pago
+DES1768;2026-05-08;Despesas Gerais;Serviços gerais;Administrativo;29787.34;Pago
+DES1769;2026-05-09;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;17370.89;  Pago
+DES1770;2026-05-09;Auditoria e Consultoria  ;Consultoria regulatória;Controladoria;20853.65;Pago
+DES1771;2026-05-09;Despesas Gerais;Material de escritório;Administrativo;4026.23;Pago
+DES1772;2026-05-10;Folha de Pagamento;Salários e encargos;Recursos Humanos;161431.48;Pago
+DES1773;2026-05-12;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;5619.86;Pago
+DES1774;2026-05-14;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;12737.38;Pago
+DES1775;2026-05-15;Aluguel e Condomínio;Aluguel da sede;Administrativo;41354.73;Pago
+DES1776;2026-05-15;Aluguel e Condomínio;Aluguel da sede;Administrativo;41992.48;Pago
+DES1777;2026-05-15;Despesas Gerais;Serviços gerais;Administrativo;4833.66;Pago
+DES1778;2026-05-17;Folha de Pagamento;Salários e encargos;Recursos Humanos;165721.69;Pago
+DES1779;2026-05-17;Tecnologia e Software;Suporte de TI;Tecnologia;R$ 27.611,62;Pago
+DES1780;2026-05-18;Impostos e Taxas;Taxas de fiscalização;Financeiro;14276.08;Pago
+DES1781;2026-05-18;Tecnologia e Software;Suporte de TI;Tecnologia;31173.96;Pago  
+DES1782;2026-05-19;Tecnologia e Software;Licenças de software;Tecnologia;34067.67;Pago
+DES1783;2026-05-20;Despesas Gerais;Material de escritório;Administrativo;1979.42;Pago  
+DES1784;2026-05-21;Despesas Gerais;Viagens;Administrativo;2484.97;pago
+DES1785;2026-05-21;Marketing e Eventos;Feira setorial;Comercial;R$ 14.474,98;Pago
+DES1786;2026-05-22;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;34941.99;Pago
+DES1787;22-05-26;Folha de Pagamento;Benefícios;Recursos Humanos;190579.19;Pago
+DES1788;2026-05-23;Folha de Pagamento;Benefícios;Recursos Humanos;188864.95;Pago
+DES1789;2026-05-24;Aluguel e Condomínio;Aluguel da sede;Administrativo;46100.07;Pago
+DES1790;2026-05-24;Tecnologia e Software;Suporte de TI;Tecnologia;39522.56;  Pago
+DES1791;25-05-26;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;15235.60;Pago
+DES1792;2026-05-25;  Serviços  Jurídicos;Honorários advocatícios;Jurídico;28072.42;Pago
+DES1793;2026-05-26;Folha de Pagamento;Salários e encargos;Recursos Humanos;142677.78;Pago
+DES1794;2026-05-26;Impostos e Taxas;Tributos diversos;Financeiro;34577.77;pago
+DES1795;2026-05-27;Folha de Pagamento;Salários e encargos;Recursos Humanos;R$ 165.823,23;Pago
+DES1796;2026-05-27;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;29880.72;Pago
+DES1797;2026-05-27;Tecnologia e Software;Suporte de TI;Tecnologia;29.593,39;Pago
+DES1798;28/05/2026;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;17930.80;Pago
+DES1799;2026-05-28;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;34752.91;Pago  
+DES1800;2026-05-28;Impostos e Taxas;Tributos diversos;Financeiro;45029.55;Pago
+DES1801;2026-05-29;Marketing e Eventos;Campanha digital;Comercial;9.066,58;Pago
+DES1802;2026-05-30;Aluguel e Condomínio;Aluguel da sede;Administrativo;45997.30;pago
+DES1803;2026-05-30;  Folha  de Pagamento;Salários e encargos;Recursos Humanos;172119.18;Pago
+DES1804;2026-05-31;Impostos e Taxas;Tributos diversos;Financeiro;32580.72;Pago
+DES1805;2026-05-31;TECNOLOGIA E SOFTWARE;Suporte de TI;Tecnologia;23909.42;Pago
+DES1806;2026-06-02;Folha de Pagamento;13º proporcional;Recursos Humanos;239080.09;Pago
+DES1807;2026-06-03;Tecnologia e Software;Licenças de software;Tecnologia;14604.82;Pago
+DES1808;2026-06-03;Tecnologia e Software;Licenças de software;Tecnologia;17261.95;Pago
+DES1809;2026-06-06;Auditoria e Consultoria;Auditoria independente;Controladoria;51311.55;Pago
+DES1810;2026-06-06;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;8005.62;Pago
+DES1811;2026-06-07;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;-41157.40;Pago
+DES1812;07-06-26;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;17402.20;Pago
+DES1813;2026-06-07;Serviços Jurídicos;Custas processuais;Jurídico;41565.17;Pago
+DES1814;2026-06-07;  Serviços  Jurídicos;Honorários advocatícios;Jurídico;29952.60;Pago
+DES1815;2026-06-08;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;R$ 9.781,87;Pago
+DES1816;2026-06-08;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;R$ 22.182,39;Pago
+DES1817;2026-06-08;Tecnologia e Software;Suporte de TI;Tecnologia;33756.11;pago
+DES1818;2026-06-10;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;11159.47;Pago
+DES1819;2026-06-10;Auditoria e Consultoria;Consultoria regulatória;Controladoria;67351.89;Pago  
+DES1820;2026-06-10;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;21098.17;Pago
+DES1821;2026-06-10;Serviços Jurídicos;Honorários advocatícios;Jurídico;13447.94;Pago
+DES1822;2026-06-12;Auditoria e Consultoria;Auditoria independente;Controladoria;43942.60;Pago  
+DES1823;2026-06-12;Auditoria e Consultoria;Auditoria independente;Controladoria;40337.09;Pago
+DES1824;2026-06-12;folha de pagamento;13º proporcional;Recursos Humanos;126606.42;Pago
+DES1825;2026-06-12;Marketing e Eventos;Campanha digital;Comercial;14066.50;Pago
+DES1826;2026-06-12;Serviços Jurídicos;Honorários advocatícios;Jurídico;35887.71;Pago
+DES1827;2026-06-13;Folha de Pagamento;Salários e encargos;Recursos Humanos;R$ 232.781,77;Pago
+DES1828;2026-06-14;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;7432.66;Pago
+DES1829;2026-06-14;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;13901.52;Pago  
+DES1830;2026-06-14;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;11549.19;Pago
+DES1831;2026-06-14;  Impostos  e Taxas;Taxas de fiscalização;Financeiro;35656.33;Pago
+DES1832;2026-06-15;Marketing e Eventos;Campanha digital;Comercial;7987.06;Pago
+DES1833;2026-06-16;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;46140.95;Pago
+DES1834;2026-06-17;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;7335.70;Pago
+DES1835;2026-06-17;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;25088.19;  Pago
+DES1836;18-06-26;Tecnologia e Software;Licenças de software;Tecnologia;22574.15;Pago
+DES1837;2026-06-19;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;8614.08;Pago
+DES1838;2026-06-20;Serviços Jurídicos;Honorários advocatícios;Jurídico;14698.81;Pago
+DES1839;2026-06-20;Tecnologia e Software;Licenças de software;Tecnologia;111270.92;PAGO
+DES1840;2026-06-21;Auditoria e Consultoria;Auditoria independente;Controladoria;43597.62;Pago
+DES1841;2026-06-22;Auditoria e Consultoria;Auditoria independente;Controladoria;23394.17;Pago
+DES1842;2026-06-23;Folha de Pagamento;13º proporcional;Recursos Humanos;193973.42;Pago
+DES1843;2026-06-23;Serviços Jurídicos;Honorários advocatícios;Jurídico;R$ 26.870,50;Pago
+DES1844;2026-06-26;Auditoria e Consultoria  ;Consultoria regulatória;Controladoria;27466.08;Pago
+DES1845;2026-06-27;Marketing e Eventos;Campanha digital;Comercial;26171.88;Pago
+DES1846;2026-06-28;  Cobrança  e Recuperação;Assessoria de cobrança;Cobrança;21372.98;Pago
+DES1847;2026-06-29;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;9662.58;Pago
+DES1848;2026-06-29;Marketing e Eventos;Campanha digital;Comercial;21759.47;Pago
+DES1849;2026-06-29;Tecnologia e Software;Suporte de TI;Tecnologia;25010.62;Cancelado
+DES1850;30-06-26;Impostos e Taxas;Taxas de fiscalização;Financeiro;24286.62;Pago
+DES1851;2026-07-01;Impostos e Taxas;Taxas de fiscalização;Financeiro;49.545,38;Pago
+DES1852;2026-07-01;Impostos e Taxas;Tributos diversos;Financeiro;R$ 13.315,66;Pago
+DES1853;2026-07-02;Despesas Gerais;Serviços gerais;Administrativo;6531.08;Pago
+DES1854;2026-07-03;Folha de Pagamento;13º proporcional;Recursos Humanos;301109.46;Pago
+DES1855;2026-07-04;Impostos e Taxas;Taxas de fiscalização;Financeiro;R$ 27.395,98;Pago
+DES1856;2026-07-04;Impostos e Taxas;Tributos diversos;Financeiro;20.886,52;Pago
+DES1857;2026-07-04;TECNOLOGIA E SOFTWARE;Suporte de TI;Tecnologia;41178.84;Pago
+DES1858;05/07/2026;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;14968.97;Pago
+DES1859;2026-07-06;Serviços Jurídicos;Honorários advocatícios;Jurídico;32950.65;Pago
+DES1860;2026-07-06;tecnologia e software;Suporte de TI;Tecnologia;21162.36;Pago
+DES1861;2026-07-07;Despesas Gerais;Material de escritório;Administrativo;10325.74;Pago
+DES1862;2026-07-08;Impostos e Taxas;Taxas de fiscalização;Financeiro;28120.21;Pago
+DES1863;2026-07-09;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;7828.47;Pago
+DES1864;2026-07-09;Tecnologia e Software;Licenças de software;Tecnologia;16064.72;Pago
+DES1865;2026-07-13;Serviços Jurídicos;Custas processuais;Jurídico;R$ 27.936,92;Pago
+DES1866;2026-07-15;marketing e eventos;Feira setorial;Comercial;29619.40;Pago
+DES1867;2026-07-15;tecnologia e software;Hospedagem em nuvem;Tecnologia;24762.59;Pago
+DES1868;2026-07-16;Folha de Pagamento;13º proporcional;Recursos Humanos;140933.97;Pago
+DES1869;2026-07-17;AUDITORIA E CONSULTORIA;Auditoria independente;Controladoria;25065.31;Pago
+DES1870;2026-07-18;Tecnologia e Software;Licenças de software;Tecnologia;24742.52;Pago
+DES1871;2026-07-19;Impostos e Taxas  ;Tributos diversos;Financeiro;29499.36;Pago
+DES1872;2026-07-19;Impostos e Taxas;Tributos diversos;Financeiro;53.720,38;Pago
+DES1873;2026-07-19;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;52405.79;Pago
+DES1874;20/07/2026;Serviços Jurídicos;Honorários advocatícios;Jurídico;18255.34;Pago
+DES1875;2026-07-21;Auditoria e Consultoria;Consultoria regulatória;Controladoria;45972.04;Pago
+DES1876;2026-07-21;Tecnologia e Software  ;Suporte de TI;Tecnologia;15311.19;Pago
+DES1877;2026-07-24;Folha de Pagamento;Salários e encargos;Recursos Humanos;283713.51;Pago  
+DES1878;2026-07-24;Impostos e Taxas;Taxas de fiscalização;Financeiro;18540.25;Pago
+DES1879;2026-07-24;Marketing e Eventos;Material institucional;Comercial;18073.80;Pago
+DES1880;24-07-26;TECNOLOGIA E SOFTWARE;Suporte de TI;Tecnologia;75426.91;Pago
+DES1881;2026-07-25;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;44718.66;Pago
+DES1882;2026-07-25;Folha de Pagamento;Benefícios;Recursos Humanos;253208.38;PAGO
+DES1883;2026-07-26;Aluguel e Condomínio;Aluguel da sede;Administrativo;R$ 42.574,70;Pago
+DES1884;2026-07-26;Tecnologia e Software;Licenças de software;Tecnologia;R$ 21.023,70;Pago
+DES1885;2026-07-27;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;35746.10;Pago
+DES1886;2026-07-27;Marketing e Eventos;Campanha digital;Comercial;17.596,26;Pago
+DES1887;2026-07-27;Tecnologia e Software;Licenças de software;Tecnologia;19726.49;Pago
+DES1888;2026-07-28;análise de crédito e bureaus;Consultas a bureaus;Crédito;15985.23;Pago
+DES1889;2026-07-28;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;16645.31;Cancelado
+DES1890;2026-07-29;Aluguel e Condomínio;Aluguel da sede;Administrativo;47525.97;Pago
+DES1891;2026-07-30;Impostos e Taxas;Tributos diversos;Financeiro;25890.70;Pago
+DES1892;2026-07-31;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;17857.29;Pago
+DES1893;2026-08-01;Folha de Pagamento;Benefícios;Recursos Humanos;195203.45;pago
+DES1894;2026-08-02;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;40496.47;Pago
+DES1895;2026-08-02;COBRANÇA E RECUPERAÇÃO;Assessoria de cobrança;Cobrança;21471.18;Pago
+DES1896;2026-08-02;Folha de Pagamento;Benefícios;Recursos Humanos;-204437.42;Pago
+DES1897;03/08/2026;Marketing e Eventos;Campanha digital;Comercial;5319.62;Pago
+DES1898;04/08/2026;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;15387.51;Pago
+DES1899;2026-08-05;Marketing e Eventos  ;Feira setorial;Comercial;38971.02;Pago
+DES1900;2026-08-07;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;R$ 50.035,41;Pago
+DES1901;2026-08-08;Folha de Pagamento;13º proporcional;Recursos Humanos;125048.56;Pago
+DES1902;2026-08-09;  Marketing  e Eventos;Material institucional;Comercial;30373.80;Pago
+DES1903;2026-08-10;Auditoria e Consultoria;Consultoria regulatória;Controladoria;50554.21;Pago
+DES1904;2026-08-10;Auditoria e Consultoria;Consultoria regulatória;Controladoria;41106.04;Pago
+DES1905;2026-08-11;Despesas Gerais;Serviços gerais;Administrativo;11.480,27;Pago
+DES1906;2026-08-11;Serviços Jurídicos;Custas processuais;Jurídico;22.015,85;Pago
+DES1907;2026-08-12;Aluguel e Condomínio;Aluguel da sede;Administrativo;52966.78;Pago
+DES1908;13/08/2026;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;17255.30;Pago
+DES1909;2026-08-13;Impostos e Taxas;Taxas de fiscalização;Financeiro;36850.92;Pago
+DES1910;2026-08-15;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;43.047,27;Pago
+DES1911;2026-08-15;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;4812.93;Pago
+DES1912;2026-08-16;Serviços Jurídicos;Custas processuais;Jurídico;9169.52;Pago
+DES1913;2026-08-18;marketing e eventos;Material institucional;Comercial;19013.83;Pago
+DES1914;2026-08-19;Auditoria e Consultoria;Consultoria regulatória;Controladoria;29.520,14;Pago
+DES1915;2026-08-19;  Serviços  Jurídicos;Custas processuais;Jurídico;24673.77;Pago
+DES1916;2026-08-21;Auditoria e Consultoria;Auditoria independente;Controladoria;45986.89;Pago
+DES1917;2026-08-22;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;9821.32;Pago
+DES1918;2026-08-24;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;15730.92;Pago
+DES1919;2026-08-25;Marketing e Eventos;Feira setorial;Comercial;5306.85;Pago
+DES1920;2026-08-27;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;13430.36;Pago
+DES1921;2026-08-28;despesas gerais;Viagens;Administrativo;2500.76;Pago
+DES1922;2026-08-29;Aluguel e Condomínio;Aluguel da sede;Administrativo;R$ 46.043,48;Pago
+DES1923;2026-08-29;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;20428.51;Pago
+DES1924;30/08/2026;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;8265.14;Pago
+DES1925;2026-08-31;Auditoria e Consultoria;Consultoria regulatória;Controladoria;25972.03;PAGO
+DES1926;2026-08-31;Auditoria e Consultoria;Auditoria independente;Controladoria;26.491,82;Pago
+DES1927;2026-09-01;Auditoria e Consultoria;Auditoria independente;Controladoria;R$ 22.565,90;Pago
+DES1928;2026-09-02;Folha de Pagamento;Benefícios;Recursos Humanos;233454.79;Pago
+DES1929;2026-09-03;Serviços Jurídicos;Custas processuais;Jurídico;23841.10;Pago
+DES1930;2026-09-04;Impostos e Taxas;Taxas de fiscalização;Financeiro;12208.03;Pago
+DES1931;2026-09-05;  Folha  de Pagamento;13º proporcional;Recursos Humanos;196437.06;Pago
+DES1932;2026-09-05;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 12.752,34;Pago
+DES1933;2026-09-05;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;45105.61;  Pago
+DES1934;2026-09-06;Marketing e Eventos;Feira setorial;Comercial;22.211,46;Pago
+DES1935;2026-09-10;Tecnologia e Software;Licenças de software;Tecnologia;20985.78;Pago
+DES1936;2026-09-11;Folha de Pagamento;13º proporcional;Recursos Humanos;153441.76;Pago
+DES1937;2026-09-12;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;49760.85;Pago
+DES1938;12/09/2026;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;15337.81;Pago
+DES1939;12/09/2026;Impostos e Taxas;Tributos diversos;Financeiro;R$ 19.720,54;Pago
+DES1940;2026-09-13;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;23282.38;Pago
+DES1941;2026-09-13;Tecnologia e Software;Suporte de TI;Tecnologia;30819.10;Pago
+DES1942;2026-09-14;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;28321.10;Pago
+DES1943;2026-09-14;Análise de Crédito e Bureaus;Consultas a bureaus;Crédito;4611.82;Pago
+DES1944;2026-09-14;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;26064.80;Pago
+DES1945;2026-09-14;Marketing e Eventos  ;Feira setorial;Comercial;27909.05;Pago
+DES1946;2026-09-15;Folha de Pagamento;13º proporcional;Recursos Humanos;252719.42;Pago
+DES1947;2026-09-16;DESPESAS GERAIS;Material de escritório;Administrativo;13576.08;Pago
+DES1948;2026-09-16;  Tecnologia  e Software;Licenças de software;Tecnologia;40826.51;Pago
+DES1949;2026-09-17;Impostos e Taxas;Tributos diversos;Financeiro;12126.11;Pago
+DES1950;2026-09-18;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;9490.27;Pago
+DES1951;2026-09-18;Serviços Jurídicos;Honorários advocatícios;Jurídico;11618.64;Pago
+DES1952;2026-09-19;Marketing e Eventos;Material institucional;Comercial;35879.97;Pago
+DES1953;2026-09-20;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;45551.63;Pago
+DES1954;2026-09-22;Aluguel e Condomínio;Aluguel da sede;Administrativo;52717.72;Pago
+DES1955;2026-09-22;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;13952.63;Pago
+DES1956;2026-09-24;Aluguel e Condomínio;Aluguel da sede;Administrativo;43360.34;Pago
+DES1957;2026-09-24;análise de crédito e bureaus;Consultas a bureaus;Crédito;11999.61;Pago
+DES1958;2026-09-25;despesas gerais;Serviços gerais;Administrativo;4835.06;Pago
+DES1959;25/09/2026;Tecnologia e Software;Suporte de TI;Tecnologia;55911.35;Pago
+DES1960;2026-09-26;Serviços Jurídicos;Honorários advocatícios;Jurídico;13335.72;Pago
+DES1961;2026-09-26;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;R$ 19.526,45;Pago
+DES1962;2026-09-26;Tecnologia e Software;Licenças de software;Tecnologia;13706.84;Pago
+DES1963;2026-09-27;  Análise  de Crédito e Bureaus;Consultas a bureaus;Crédito;5723.08;Pago
+DES1964;2026-09-27;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;45647.49;Pago
+DES1965;2026-09-29;Auditoria e Consultoria;Consultoria regulatória;Controladoria;27980.07;Cancelado
+DES1966;2026-09-29;Tecnologia e Software;Suporte de TI;Tecnologia;36158.71;Pago
+DES1967;2026-09-29;Tecnologia e Software;Hospedagem em nuvem;Tecnologia;25539.93;Pago
+DES1968;30/09/2026;Impostos e Taxas;Taxas de fiscalização;Financeiro;34075.99;Pago
+DES1969;2026-10-01;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;15316.91;Pago
+DES1970;2026-10-01;Impostos e Taxas;Tributos diversos;Financeiro;38.695,78;Pago
+DES1971;2026-10-01;Tecnologia e Software;Suporte de TI;Tecnologia;28343.84;Pago
+DES1972;2026-10-02;Folha de Pagamento;Salários e encargos;Recursos Humanos;200995.36;Pago
+DES1973;02/10/2026;Marketing e Eventos;Feira setorial;Comercial;26729.27;Pago
+DES1974;2026-10-03;cobrança e recuperação;Notificações extrajudiciais;Cobrança;19782.69;Pago
+DES1975;2026-10-03;Impostos e Taxas;Tributos diversos;Financeiro;63681.70;Pago
+DES1976;2026-10-06;Despesas Gerais;Serviços gerais;Administrativo;6069.87;Pago
+DES1977;2026-10-07;Auditoria e Consultoria;Consultoria regulatória;Controladoria;50557.67;Pago
+DES1978;07-10-26;COBRANÇA E RECUPERAÇÃO;Notificações extrajudiciais;Cobrança;35158.99;Pago
+DES1979;08/10/2026;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;11781.96;A Pagar
+DES1980;2026-10-08;Serviços Jurídicos;Custas processuais;Jurídico;12.924,09;Pago
+DES1981;2026-10-09;Cobrança e Recuperação;Notificações extrajudiciais;Cobrança;17029.27;A Pagar
+DES1982;2026-10-09;Marketing e Eventos;Campanha digital;Comercial;42.548,11;A Pagar
+DES1983;2026-10-10;Impostos e Taxas;Tributos diversos;Financeiro;9046.95;Pago
+DES1984;2026-10-12;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;12592.76;  A  Pagar
+DES1985;2026-10-12;Impostos e Taxas;Taxas de fiscalização;Financeiro;39156.84;pago
+DES1986;2026-10-13;Aluguel e Condomínio;Condomínio e IPTU;Administrativo;37823.65;Pago
+DES1987;2026-10-13;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;19931.00;A Pagar
+DES1988;14-10-26;Impostos e Taxas;Taxas de fiscalização;Financeiro;25091.55;A Pagar
+DES1989;2026-10-15;Aluguel e Condomínio;Aluguel da sede;Administrativo;45.521,34;A Pagar
+DES1990;2026-10-15;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;10833.65;A Pagar
+DES1991;2026-10-17;Auditoria e Consultoria;Auditoria independente;Controladoria;35673.10;A PAGAR
+DES1992;2026-10-17;Marketing e Eventos;Campanha digital;Comercial;8.392,99;A Pagar
+DES1993;2026-10-18;Folha de Pagamento;Benefícios;Recursos Humanos;149289.51;Pago
+DES1994;2026-10-18;Folha de Pagamento;13º proporcional;Recursos Humanos;198510.59;A Pagar
+DES1995;2026-10-18;Serviços Jurídicos;Honorários advocatícios;Jurídico;39144.51;A Pagar
+DES1996;2026-10-20;Aluguel e Condomínio  ;Aluguel da sede;Administrativo;38727.54;Pago
+DES1997;2026-10-20;Análise de Crédito e Bureaus;Relatórios setoriais;Crédito;R$ 6.491,51;A Pagar
+DES1998;2026-10-22;AUDITORIA E CONSULTORIA;Consultoria regulatória;Controladoria;21490.21;Pago
+DES1999;2026-10-23;Cobrança e Recuperação;Assessoria de cobrança;Cobrança;24.509,68;Pago
+DES2000;23/10/2026;Despesas Gerais;Serviços gerais;Administrativo;6242.61;Pago
