@@ -223,3 +223,17 @@ FROM dados_convertidos AS a
 
 LEFT JOIN nexo_staging.empresas AS e
     ON a.empresa_id = e.empresa_id;
+
+==============================================================
+
+SELECT
+    COUNT(*) AS total_registros,
+    COUNT(DISTINCT analise_id) AS analises_unicas,
+    COUNT(data_analise) AS datas_convertidas,
+    COUNT(score_credito) AS scores_convertidos,
+    COUNT(faturamento_analisado) AS faturamentos_convertidos,
+    COUNT(endividamento_total) AS endividamentos_convertidos,
+    COUNT(limite_solicitado) AS solicitacoes_convertidas,
+    COUNT(limite_aprovado) AS limites_convertidos
+
+FROM nexo_staging.vw_analises_credito_tratadas\G
