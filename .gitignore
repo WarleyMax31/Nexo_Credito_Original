@@ -3,9 +3,10 @@
 venv/
 env/
 
-# Cache Python
+# Arquivos temporarios Python
 __pycache__/
-*.py[cod]
+*.pyc
+*.pyo
 
 # Jupyter Notebook
 .ipynb_checkpoints/
@@ -20,5 +21,10 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Configurações locais
+# Configuracoes locais
 .vscode/
+.env
+.env.*
+
+# Arquivos temporarios
+*.tmp
