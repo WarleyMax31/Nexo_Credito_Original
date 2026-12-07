@@ -38,8 +38,9 @@ def auditar_carga(conexao, tabela):
     ):
 
         raise ErroAuditoria(
-            f"Auditoria quantitativa reprovada: {tabela}"
-        )
+    f"Auditoria quantitativa reprovada: {tabela}\n"
+    f"Resultado da auditoria: {resultado}"
+    )
 
     return resultado
 
