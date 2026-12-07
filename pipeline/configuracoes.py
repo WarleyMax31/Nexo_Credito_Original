@@ -58,3 +58,30 @@ CONFIGURACOES_CARGA["renegociacoes"] = {
     "coluna_recuperacao": None
 
 }
+
+CONFIGURACOES_CARGA["garantias"] = {
+
+    "chave": "garantia_id",
+
+    "origem": "vw_garantias_final",
+
+    "arquivo_sql": (
+        "dados_tratados_SQL/garantias/"
+        "03_carregamento.sql"
+    ),
+
+    "colunas_auditoria": [
+
+        "valor_estimado",
+        "percentual_cobertura",
+        "valor_aprovado",
+        "cobertura_calculada",
+        "diferenca_cobertura",
+        "elegivel_cobertura",
+        "valor_garantia_elegivel"
+
+    ],
+
+    "coluna_recuperacao": None
+
+}
