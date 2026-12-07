@@ -28,3 +28,33 @@ CONFIGURACOES_CARGA = {
     }
 
 }
+
+CONFIGURACOES_CARGA["renegociacoes"] = {
+
+    "chave": "renegociacao_id",
+
+    "origem": "vw_renegociacoes_final",
+
+    "arquivo_sql": (
+        "dados_tratados_SQL/renegociacoes/"
+        "03_carregamento.sql"
+    ),
+
+    "colunas_auditoria": [
+
+        "saldo_anterior",
+        "valor_renegociado",
+        "novo_prazo_meses",
+        "nova_taxa_mensal",
+        "taxa_original",
+        "prazo_original",
+        "variacao_valor",
+        "percentual_variacao",
+        "variacao_taxa_pp",
+        "variacao_prazo"
+
+    ],
+
+    "coluna_recuperacao": None
+
+}
