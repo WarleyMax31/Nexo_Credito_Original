@@ -143,3 +143,70 @@ CONFIGURACOES_CARGA["recebiveis"] = {
     "coluna_recuperacao": None
 
 }
+
+# =====================================================
+# CONFIGURACAO: ANTECIPACOES
+# =====================================================
+
+CONFIGURACOES_CARGA["antecipacoes"] = {
+
+    "chave": "antecipacao_id",
+
+    "origem": "vw_antecipacoes_final",
+
+    "arquivo_sql": (
+        "dados_tratados_SQL/antecipacoes/"
+        "03_carregamento.sql"
+    ),
+
+    "colunas_auditoria": [
+
+        # DADOS ORIGINAIS
+
+        "quantidade_recebiveis",
+        "valor_bruto",
+        "taxa_antecipacao",
+        "valor_desconto",
+        "tarifas",
+        "valor_liquido_liberado",
+
+        # CONTROLE DOS RELACIONAMENTOS
+
+        "quantidade_vinculos_raw",
+        "quantidade_recebiveis_distintos",
+        "quantidade_vinculos_ausentes",
+        "quantidade_recebiveis_validos",
+        "quantidade_titulos_antecipados",
+        "diferenca_quantidade_recebiveis",
+        "quantidade_recebiveis_nao_aprovados",
+        "quantidade_vinculos_duplicados",
+
+        # VALORES DOS TITULOS
+
+        "soma_valor_original_titulos",
+        "soma_valor_antecipado_titulos",
+        "soma_valor_desconto_titulos",
+        "soma_valor_liquido_titulos",
+
+        # INDICADORES FINANCEIROS
+
+        "valor_liquido_calculado",
+        "diferenca_valor_liquido",
+        "custo_total_antecipacao",
+        "percentual_desconto_efetivo",
+        "percentual_tarifas",
+        "percentual_custo_total",
+        "ticket_medio_recebivel",
+
+        # CONCILIACAO ENTRE TABELAS
+
+        "conciliacao_titulos_avaliavel",
+        "diferenca_bruto_titulos",
+        "diferenca_desconto_titulos",
+        "diferenca_liquido_titulos"
+
+    ],
+
+    "coluna_recuperacao": None
+
+}
