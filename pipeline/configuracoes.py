@@ -85,3 +85,27 @@ CONFIGURACOES_CARGA["garantias"] = {
     "coluna_recuperacao": None
 
 }
+
+
+# =====================================================
+# CONFIGURACAO: SACADOS
+# =====================================================
+
+CONFIGURACOES_CARGA["sacados"] = {
+
+    "chave": "sacado_id",
+
+    "origem": "vw_sacados_final",
+
+    "arquivo_sql": (
+        "dados_tratados_SQL/sacados/"
+        "03_carregamento.sql"
+    ),
+
+    "colunas_auditoria": [
+        "estado_corrigido"
+    ],
+
+    "coluna_recuperacao": None
+
+}

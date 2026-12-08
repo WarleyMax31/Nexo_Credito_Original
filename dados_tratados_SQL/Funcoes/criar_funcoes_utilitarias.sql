@@ -267,3 +267,183 @@ BEGIN
 END$$
 
 DELIMITER ;
+
+
+-- =====================================================
+-- FUNCAO 07: PADRONIZACAO DE UNIDADES FEDERATIVAS
+-- =====================================================
+
+SET NAMES utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+
+DELIMITER $$
+
+DROP FUNCTION IF EXISTS nexo_utils.fn_tratar_uf$$
+
+CREATE FUNCTION nexo_utils.fn_tratar_uf(
+    valor TEXT CHARACTER SET utf8mb4
+)
+
+RETURNS CHAR(2) CHARACTER SET utf8mb4
+
+DETERMINISTIC
+NO SQL
+
+BEGIN
+
+    DECLARE uf TEXT CHARACTER SET utf8mb4;
+
+    SET uf = nexo_utils.fn_tratar_texto(valor);
+
+    RETURN CASE
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('AC', 'ACRE') THEN 'AC'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('AL', 'ALAGOAS') THEN 'AL'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('AP', 'AMAPÁ') THEN 'AP'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('AM', 'AMAZONAS') THEN 'AM'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('BA', 'BAHIA') THEN 'BA'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('CE', 'CEARÁ') THEN 'CE'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('DF', 'DISTRITO FEDERAL') THEN 'DF'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('ES', 'ESPÍRITO SANTO') THEN 'ES'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('GO', 'GOIÁS') THEN 'GO'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('MA', 'MARANHÃO') THEN 'MA'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('MT', 'MATO GROSSO') THEN 'MT'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('MS', 'MATO GROSSO DO SUL') THEN 'MS'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('MG', 'MINAS GERAIS') THEN 'MG'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('PA', 'PARÁ') THEN 'PA'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('PB', 'PARAÍBA') THEN 'PB'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('PR', 'PARANÁ') THEN 'PR'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('PE', 'PERNAMBUCO') THEN 'PE'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('PI', 'PIAUÍ') THEN 'PI'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('RJ', 'RIO DE JANEIRO') THEN 'RJ'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('RN', 'RIO GRANDE DO NORTE') THEN 'RN'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('RS', 'RIO GRANDE DO SUL') THEN 'RS'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('RO', 'RONDÔNIA') THEN 'RO'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('RR', 'RORAIMA') THEN 'RR'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('SC', 'SANTA CATARINA') THEN 'SC'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('SP', 'SÃO PAULO') THEN 'SP'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('SE', 'SERGIPE') THEN 'SE'
+
+        WHEN uf COLLATE utf8mb4_0900_ai_ci
+            IN ('TO', 'TOCANTINS') THEN 'TO'
+
+        ELSE NULL
+
+    END;
+
+END$$
+
+DELIMITER ;
+
+-- =====================================================
+-- FUNCAO 08: NOME COMPLETO DA UNIDADE FEDERATIVA
+-- =====================================================
+
+SET NAMES utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+
+DELIMITER $$
+
+DROP FUNCTION IF EXISTS nexo_utils.fn_tratar_nome_estado$$
+
+CREATE FUNCTION nexo_utils.fn_tratar_nome_estado(
+    valor TEXT CHARACTER SET utf8mb4
+)
+
+RETURNS VARCHAR(30) CHARACTER SET utf8mb4
+
+DETERMINISTIC
+NO SQL
+
+BEGIN
+
+    DECLARE uf CHAR(2) CHARACTER SET utf8mb4;
+
+    SET uf = nexo_utils.fn_tratar_uf(valor);
+
+    RETURN CASE uf
+
+        WHEN 'AC' THEN 'ACRE'
+        WHEN 'AL' THEN 'ALAGOAS'
+        WHEN 'AP' THEN 'AMAPÁ'
+        WHEN 'AM' THEN 'AMAZONAS'
+        WHEN 'BA' THEN 'BAHIA'
+        WHEN 'CE' THEN 'CEARÁ'
+        WHEN 'DF' THEN 'DISTRITO FEDERAL'
+        WHEN 'ES' THEN 'ESPÍRITO SANTO'
+        WHEN 'GO' THEN 'GOIÁS'
+        WHEN 'MA' THEN 'MARANHÃO'
+        WHEN 'MT' THEN 'MATO GROSSO'
+        WHEN 'MS' THEN 'MATO GROSSO DO SUL'
+        WHEN 'MG' THEN 'MINAS GERAIS'
+        WHEN 'PA' THEN 'PARÁ'
+        WHEN 'PB' THEN 'PARAÍBA'
+        WHEN 'PR' THEN 'PARANÁ'
+        WHEN 'PE' THEN 'PERNAMBUCO'
+        WHEN 'PI' THEN 'PIAUÍ'
+        WHEN 'RJ' THEN 'RIO DE JANEIRO'
+        WHEN 'RN' THEN 'RIO GRANDE DO NORTE'
+        WHEN 'RS' THEN 'RIO GRANDE DO SUL'
+        WHEN 'RO' THEN 'RONDÔNIA'
+        WHEN 'RR' THEN 'RORAIMA'
+        WHEN 'SC' THEN 'SANTA CATARINA'
+        WHEN 'SP' THEN 'SÃO PAULO'
+        WHEN 'SE' THEN 'SERGIPE'
+        WHEN 'TO' THEN 'TOCANTINS'
+
+        ELSE NULL
+
+    END;
+
+END$$
+
+DELIMITER ;
