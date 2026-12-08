@@ -491,3 +491,115 @@ SELECT
 
 FROM nexo_staging.vw_cobertura_operacoes;
 
+CREATE TABLE IF NOT EXISTS nexo_staging.garantias (
+
+    garantia_id CHAR(7) NOT NULL,
+    operacao_id CHAR(7) NOT NULL,
+
+    tipo_garantia VARCHAR(100) NOT NULL,
+    descricao_ficticia VARCHAR(255) NOT NULL,
+
+    valor_estimado DECIMAL(18,2) NOT NULL,
+    data_avaliacao DATE NOT NULL,
+
+    percentual_cobertura DECIMAL(12,6) NOT NULL,
+
+    status_garantia VARCHAR(30) NOT NULL,
+
+    valor_aprovado DECIMAL(18,2) NOT NULL,
+
+    cobertura_calculada DECIMAL(24,6) NOT NULL,
+
+    diferenca_cobertura DECIMAL(24,6) NOT NULL,
+
+    classificacao_cobertura VARCHAR(30) NOT NULL,
+
+    elegivel_cobertura BOOLEAN NOT NULL,
+
+    valor_garantia_elegivel DECIMAL(18,2) NOT NULL,
+
+    alertas_qualidade VARCHAR(255) NULL,
+
+    PRIMARY KEY (garantia_id),
+
+    CONSTRAINT fk_garantias_operacoes
+
+        FOREIGN KEY (operacao_id)
+
+        REFERENCES nexo_staging.operacoes_credito (
+            operacao_id
+        ),
+
+    CHECK (valor_estimado > 0),
+
+    CHECK (valor_aprovado > 0),
+
+    CHECK (percentual_cobertura > 0),
+
+    CHECK (ABS(diferenca_cobertura) <= 0.01),
+
+    CHECK (elegivel_cobertura IN (0,1)),
+
+    CHECK (
+        valor_garantia_elegivel =
+        CASE
+            WHEN elegivel_cobertura = 1
+                THEN valor_estimado
+            ELSE 0
+        END
+    )
+
+)
+ENGINE = InnoDB
+DEFAULT CHARSET = utf8mb4
+COLLATE = utf8mb4_0900_ai_ci;
+
+CREATE TABLE IF NOT EXISTS nexo_quarantine.garantias (
+
+    quarentena_id BIGINT UNSIGNED
+        NOT NULL AUTO_INCREMENT,
+
+    garantia_id VARCHAR(50) NULL,
+    operacao_id VARCHAR(50) NULL,
+
+    tipo_garantia VARCHAR(150) NULL,
+    descricao_ficticia TEXT NULL,
+
+    valor_estimado DECIMAL(18,2) NULL,
+    data_avaliacao DATE NULL,
+
+    percentual_cobertura DECIMAL(12,6) NULL,
+
+    status_garantia VARCHAR(100) NULL,
+
+    valor_aprovado DECIMAL(18,2) NULL,
+
+    cobertura_calculada DECIMAL(24,6) NULL,
+
+    diferenca_cobertura DECIMAL(24,6) NULL,
+
+    classificacao_cobertura VARCHAR(30) NULL,
+
+    elegivel_cobertura BOOLEAN NOT NULL,
+
+    valor_garantia_elegivel DECIMAL(18,2) NOT NULL,
+
+    origem_operacao VARCHAR(20) NOT NULL,
+
+    diagnostico_qualidade TEXT NOT NULL,
+
+    alertas_qualidade VARCHAR(255) NULL,
+
+    data_quarentena DATETIME NOT NULL
+        DEFAULT CURRENT_TIMESTAMP,
+
+    PRIMARY KEY (quarentena_id),
+
+    INDEX idx_garantia_id (garantia_id),
+
+    INDEX idx_operacao_id (operacao_id)
+
+)
+ENGINE = InnoDB
+DEFAULT CHARSET = utf8mb4
+COLLATE = utf8mb4_0900_ai_ci;

@@ -826,3 +826,130 @@ WHERE ABS(diferenca_financeira) > 0.01
 
 ORDER BY ABS(diferenca_financeira) DESC;
 
+-- =====================================================
+-- TABELA STAGING
+-- =====================================================
+
+CREATE TABLE IF NOT EXISTS nexo_staging.pagamentos (
+
+    pagamento_id CHAR(9) NOT NULL,
+
+    parcela_id CHAR(9) NOT NULL,
+
+    data_pagamento DATE NOT NULL,
+
+    valor_pago DECIMAL(18,2) NOT NULL,
+
+    valor_multa DECIMAL(18,2) NOT NULL,
+
+    valor_juros_atraso DECIMAL(18,2) NOT NULL,
+
+    desconto_concedido DECIMAL(18,2) NOT NULL,
+
+    forma_pagamento VARCHAR(30) NOT NULL,
+
+    status_pagamento VARCHAR(20) NOT NULL,
+
+    quantidade_pagamentos INT UNSIGNED NOT NULL,
+
+    valor_integral_esperado DECIMAL(18,2) NULL,
+
+    diferenca_financeira DECIMAL(18,2) NULL,
+
+    duplicidade_excedente BOOLEAN NOT NULL,
+
+    valor_recebimento_confirmado DECIMAL(18,2) NOT NULL,
+
+    valor_pagamento_parcial DECIMAL(18,2) NOT NULL,
+
+    alertas_qualidade VARCHAR(255) NULL,
+
+    PRIMARY KEY (pagamento_id),
+
+    CONSTRAINT fk_pagamentos_parcelas
+
+        FOREIGN KEY (parcela_id)
+
+        REFERENCES nexo_staging.parcelas (
+            parcela_id
+        ),
+
+    CHECK (valor_pago > 0),
+
+    CHECK (valor_multa >= 0),
+
+    CHECK (valor_juros_atraso >= 0),
+
+    CHECK (desconto_concedido >= 0),
+
+    CHECK (duplicidade_excedente = 0),
+
+    CHECK (
+        status_pagamento IN (
+            'CONFIRMADO',
+            'PARCIAL',
+            'ESTORNADO',
+            'PENDENTE'
+        )
+    )
+
+)
+ENGINE = InnoDB
+DEFAULT CHARSET = utf8mb4
+COLLATE = utf8mb4_0900_ai_ci;
+
+CREATE TABLE IF NOT EXISTS nexo_quarantine.pagamentos (
+
+    quarentena_id BIGINT UNSIGNED
+        NOT NULL AUTO_INCREMENT,
+
+    pagamento_id VARCHAR(50) NULL,
+
+    parcela_id VARCHAR(50) NULL,
+
+    data_pagamento DATE NULL,
+
+    valor_pago DECIMAL(18,2) NULL,
+
+    valor_multa DECIMAL(18,2) NULL,
+
+    valor_juros_atraso DECIMAL(18,2) NULL,
+
+    desconto_concedido DECIMAL(18,2) NULL,
+
+    forma_pagamento VARCHAR(100) NULL,
+
+    status_pagamento VARCHAR(100) NULL,
+
+    quantidade_pagamentos BIGINT NULL,
+
+    valor_integral_esperado DECIMAL(18,2) NULL,
+
+    diferenca_financeira DECIMAL(18,2) NULL,
+
+    duplicidade_excedente BOOLEAN NOT NULL,
+
+    valor_recebimento_confirmado DECIMAL(18,2) NOT NULL,
+
+    valor_pagamento_parcial DECIMAL(18,2) NOT NULL,
+
+    origem_parcela VARCHAR(20) NOT NULL,
+
+    diagnostico_qualidade TEXT NOT NULL,
+
+    alertas_qualidade VARCHAR(255) NULL,
+
+    data_quarentena DATETIME NOT NULL
+        DEFAULT CURRENT_TIMESTAMP,
+
+    PRIMARY KEY (quarentena_id),
+
+    INDEX idx_pagamento_id (pagamento_id),
+
+    INDEX idx_parcela_id (parcela_id)
+
+)
+ENGINE = InnoDB
+DEFAULT CHARSET = utf8mb4
+COLLATE = utf8mb4_0900_ai_ci;
+
