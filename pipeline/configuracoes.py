@@ -109,3 +109,37 @@ CONFIGURACOES_CARGA["sacados"] = {
     "coluna_recuperacao": None
 
 }
+
+# =====================================================
+# CONFIGURACAO: RECEBIVEIS
+# =====================================================
+
+CONFIGURACOES_CARGA["recebiveis"] = {
+
+    "chave": "recebivel_id",
+
+    "origem": "vw_recebiveis_final",
+
+    "arquivo_sql": (
+        "dados_tratados_SQL/recebiveis/"
+        "03_carregamento.sql"
+    ),
+
+    "colunas_auditoria": [
+
+        "valor_original",
+        "valor_antecipado",
+        "taxa_desconto",
+        "valor_desconto",
+        "valor_liquido",
+        "prazo_dias",
+        "valor_liquido_calculado",
+        "diferenca_valor_liquido",
+        "percentual_antecipado",
+        "percentual_desconto_efetivo"
+
+    ],
+
+    "coluna_recuperacao": None
+
+}
