@@ -302,3 +302,35 @@ CONFIGURACOES_CARGA["clientes_contatos"] = {
     "coluna_recuperacao": "cidade_recuperada"
 
 }
+
+# =====================================================
+# HISTORICO_STATUS
+# =====================================================
+
+CONFIGURACOES_CARGA["historico_status"] = {
+
+    "chave": "historico_id",
+
+    "origem": "vw_historico_status_final",
+
+    "arquivo_sql": (
+        "dados_tratados_SQL/"
+        "historico_status/"
+        "03_carregamento.sql"
+    ),
+
+    "colunas_auditoria": [
+
+        "quantidade_registros_id",
+
+        "eventos_mesma_data",
+
+        "quantidade_evidencias",
+
+        "status_recuperado"
+
+    ],
+
+    "coluna_recuperacao": "status_recuperado"
+
+}
