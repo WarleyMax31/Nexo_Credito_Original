@@ -334,3 +334,53 @@ CONFIGURACOES_CARGA["historico_status"] = {
     "coluna_recuperacao": "status_recuperado"
 
 }
+
+# =====================================================
+# RECEITAS_FINANCEIRAS
+# =====================================================
+
+CONFIGURACOES_CARGA["receitas_financeiras"] = {
+
+    "chave": "receita_id",
+
+    "origem": "vw_receitas_financeiras_final",
+
+    "arquivo_sql": (
+        "dados_tratados_SQL/"
+        "receitas_financeiras/"
+        "03_carregamento.sql"
+    ),
+
+    "colunas_auditoria": [
+
+        "valor_bruto",
+
+        "impostos_estimados",
+
+        "valor_liquido_original",
+
+        "valor_liquido",
+
+        "quantidade_registros_id",
+
+        "valor_liquido_calculado",
+
+        "diferenca_liquido_original",
+
+        "valor_liquido_recuperado",
+
+        "diferenca_liquido_final",
+
+        "percentual_impostos",
+
+        "percentual_liquido",
+
+        "valor_liquido_reconhecido",
+
+        "valor_liquido_pendente"
+
+    ],
+
+    "coluna_recuperacao": "valor_liquido_recuperado"
+
+}
