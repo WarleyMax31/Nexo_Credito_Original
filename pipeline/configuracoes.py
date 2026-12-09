@@ -210,3 +210,63 @@ CONFIGURACOES_CARGA["antecipacoes"] = {
     "coluna_recuperacao": None
 
 }
+
+# =====================================================
+# CONFIGURACAO: ANTECIPACAO RECEBIVEIS
+# =====================================================
+
+CONFIGURACOES_CARGA["antecipacao_recebiveis"] = {
+
+    # CHAVE PRIMARIA COMPOSTA
+
+    "chave": [
+
+        "antecipacao_id",
+
+        "recebivel_id"
+
+    ],
+
+    "origem": "vw_antecipacao_recebiveis_final",
+
+    "arquivo_sql": (
+        "dados_tratados_SQL/antecipacao_recebiveis/"
+        "03_carregamento.sql"
+    ),
+
+    "colunas_auditoria": [
+
+        # CONTROLE DOS VINCULOS
+
+        "quantidade_registros_par",
+        "ordem_registro",
+        "quantidade_antecipacoes",
+
+        # INFORMACOES FINANCEIRAS
+
+        "valor_antecipado",
+        "valor_desconto",
+        "valor_liquido",
+        "taxa_desconto_original",
+        "taxa_antecipacao",
+
+        # INDICADORES DE QUALIDADE
+
+        "duplicidade_excedente",
+        "empresas_consistentes",
+        "datas_consistentes",
+        "prazo_real_dias",
+
+        # CONCILIACAO DAS TAXAS
+
+        "desconto_calculado_taxa_original",
+        "desconto_calculado_taxa_antecipacao",
+        "diferenca_desconto_original",
+        "diferenca_desconto_antecipacao",
+        "taxa_candidata_recuperacao"
+
+    ],
+
+    "coluna_recuperacao": None
+
+}

@@ -23,6 +23,10 @@ from pipeline.monitoramento import (
 )
 
 
+# =====================================================
+# CONSULTA AUXILIAR
+# =====================================================
+
 def consultar(conexao, comando):
 
     return executar_sql(
@@ -31,7 +35,9 @@ def consultar(conexao, comando):
     )[0][0]
 
 
-# Validar se os destinos estao vazios
+# =====================================================
+# VALIDAR SE OS DESTINOS ESTAO VAZIOS
+# =====================================================
 
 def validar_destinos(conexao, tabela):
 
@@ -59,9 +65,44 @@ def validar_destinos(conexao, tabela):
         )
 
 
-# Validar multiplicidade das chaves
+# =====================================================
+# VALIDAR MULTIPLICIDADE DAS CHAVES
+# SUPORTE A CHAVES SIMPLES E COMPOSTAS
+# =====================================================
 
 def auditar_chaves(conexao, tabela, chave):
+
+    # Preservar compatibilidade com chaves simples
+
+    colunas = (
+        [chave]
+        if isinstance(chave, str)
+        else list(chave)
+    )
+
+    # Montar as colunas normalizadas da camada RAW
+
+    colunas_raw = ",\n".join(
+
+        f"""
+        nexo_utils.fn_tratar_identificador(
+            `{coluna}`
+        ) AS `{coluna}`
+        """
+
+        for coluna in colunas
+
+    )
+
+    # Montar as colunas das camadas tratadas
+
+    colunas_sql = ", ".join(
+
+        f"`{coluna}`"
+
+        for coluna in colunas
+
+    )
 
     resultado = consultar(
         conexao,
@@ -69,32 +110,46 @@ def auditar_chaves(conexao, tabela, chave):
         WITH registros AS (
 
             SELECT
-                nexo_utils.fn_tratar_identificador(
-                    `{chave}`
-                ) AS identificador,
+
+                {colunas_raw},
+
                 1 AS quantidade
 
             FROM nexo_raw.`{tabela}`
 
             UNION ALL
 
-            SELECT `{chave}`, -1
+            SELECT
+
+                {colunas_sql},
+
+                -1 AS quantidade
+
             FROM nexo_staging.`{tabela}`
 
             UNION ALL
 
-            SELECT `{chave}`, -1
+            SELECT
+
+                {colunas_sql},
+
+                -1 AS quantidade
+
             FROM nexo_quarantine.`{tabela}`
 
         ),
 
         divergencias AS (
 
-            SELECT identificador
+            SELECT
+
+                {colunas_sql}
 
             FROM registros
 
-            GROUP BY identificador
+            GROUP BY
+
+                {colunas_sql}
 
             HAVING SUM(quantidade) <> 0
 
@@ -115,9 +170,26 @@ def auditar_chaves(conexao, tabela, chave):
     return resultado["divergencias"]
 
 
-# Validar distribuicao por camada
+# =====================================================
+# VALIDAR DISTRIBUICAO POR CAMADA
+# SUPORTE A CHAVES SIMPLES E COMPOSTAS
+# =====================================================
 
 def auditar_destinos(conexao, tabela, origem, chave):
+
+    colunas = (
+        [chave]
+        if isinstance(chave, str)
+        else list(chave)
+    )
+
+    colunas_sql = ", ".join(
+
+        f"`{coluna}`"
+
+        for coluna in colunas
+
+    )
 
     resultado = consultar(
         conexao,
@@ -125,8 +197,11 @@ def auditar_destinos(conexao, tabela, origem, chave):
         WITH registros AS (
 
             SELECT
-                `{chave}` AS identificador,
+
+                {colunas_sql},
+
                 destino,
+
                 1 AS quantidade
 
             FROM nexo_staging.`{origem}`
@@ -134,14 +209,24 @@ def auditar_destinos(conexao, tabela, origem, chave):
             UNION ALL
 
             SELECT
-                `{chave}`, 'STAGING', -1
+
+                {colunas_sql},
+
+                'STAGING' AS destino,
+
+                -1 AS quantidade
 
             FROM nexo_staging.`{tabela}`
 
             UNION ALL
 
             SELECT
-                `{chave}`, 'QUARANTINE', -1
+
+                {colunas_sql},
+
+                'QUARANTINE' AS destino,
+
+                -1 AS quantidade
 
             FROM nexo_quarantine.`{tabela}`
 
@@ -149,11 +234,19 @@ def auditar_destinos(conexao, tabela, origem, chave):
 
         divergencias AS (
 
-            SELECT identificador, destino
+            SELECT
+
+                {colunas_sql},
+
+                destino
 
             FROM registros
 
-            GROUP BY identificador, destino
+            GROUP BY
+
+                {colunas_sql},
+
+                destino
 
             HAVING SUM(quantidade) <> 0
 
@@ -174,7 +267,9 @@ def auditar_destinos(conexao, tabela, origem, chave):
     return resultado["divergencias"]
 
 
-# Carregador generico
+# =====================================================
+# CARREGADOR GENERICO
+# =====================================================
 
 def carregar_tabela(
     tabela,
@@ -183,6 +278,18 @@ def carregar_tabela(
 ):
 
     config = CONFIGURACOES_CARGA[tabela]
+
+    # Identificacao das chaves no monitoramento
+
+    chave_monitoramento = (
+
+        config["chave"]
+
+        if isinstance(config["chave"], str)
+
+        else ", ".join(config["chave"])
+
+    )
 
     conexao = None
     monitor = None
@@ -213,10 +320,18 @@ def carregar_tabela(
         )
 
 
+        # =============================================
+        # VALIDACAO INICIAL
+        # =============================================
+
         etapa = "VALIDACAO_INICIAL"
 
         validar_destinos(conexao, tabela)
 
+
+        # =============================================
+        # CARREGAMENTO
+        # =============================================
 
         etapa = "CARREGAMENTO"
 
@@ -228,7 +343,9 @@ def carregar_tabela(
         print("Carregamento executado.")
 
 
-        # Simular falha apos inserir os registros
+        # =============================================
+        # SIMULACAO DE FALHA
+        # =============================================
 
         if simular_falha:
 
@@ -236,6 +353,10 @@ def carregar_tabela(
                 "Falha controlada apos carregamento."
             )
 
+
+        # =============================================
+        # AUDITORIA QUANTITATIVA E FINANCEIRA
+        # =============================================
 
         etapa = "AUDITORIA"
 
@@ -249,6 +370,10 @@ def carregar_tabela(
         quantitativa = auditoria["quantitativa"]
 
 
+        # =============================================
+        # AUDITORIA DAS CHAVES
+        # =============================================
+
         etapa = "AUDITORIA_CHAVES"
 
         divergencias_chaves = auditar_chaves(
@@ -257,6 +382,10 @@ def carregar_tabela(
             config["chave"]
         )
 
+
+        # =============================================
+        # AUDITORIA DOS DESTINOS
+        # =============================================
 
         etapa = "AUDITORIA_DESTINOS"
 
@@ -267,6 +396,10 @@ def carregar_tabela(
             config["chave"]
         )
 
+
+        # =============================================
+        # CONTROLE DE REGISTROS RECUPERADOS
+        # =============================================
 
         recuperados = 0
 
@@ -289,6 +422,10 @@ def carregar_tabela(
                 resultado["recuperados"]
             )
 
+
+        # =============================================
+        # RESULTADO DO CARREGAMENTO
+        # =============================================
 
         print("\nRESULTADO DA CARGA")
         print("-" * 50)
@@ -320,7 +457,6 @@ def carregar_tabela(
             f"{divergencias_destinos}"
         )
 
-
         for coluna, resultado in (
             auditoria["financeiras"].items()
         ):
@@ -330,6 +466,10 @@ def carregar_tabela(
                 f"{resultado['resultado_conciliacao']}"
             )
 
+
+        # =============================================
+        # CONTROLE TRANSACIONAL
+        # =============================================
 
         if not confirmar:
 
@@ -348,29 +488,38 @@ def carregar_tabela(
                 auditoria
             )
 
+
+            # AUDITORIA DA PRESERVACAO DAS CHAVES
+
             registrar_auditoria(
                 conexao,
                 processamento_id,
                 "DUPLICIDADE",
                 "Preservacao das chaves",
-                config["chave"],
+                chave_monitoramento,
                 0,
                 divergencias_chaves,
                 divergencias_chaves,
                 "APROVADO"
             )
 
+
+            # AUDITORIA DA DISTRIBUICAO POR CAMADA
+
             registrar_auditoria(
                 conexao,
                 processamento_id,
                 "QUANTITATIVA",
                 "Distribuicao por camada",
-                config["chave"],
+                chave_monitoramento,
                 0,
                 divergencias_destinos,
                 divergencias_destinos,
                 "APROVADO"
             )
+
+
+            # FINALIZAR PROCESSAMENTO
 
             finalizar_processamento(
                 conexao,
@@ -391,6 +540,10 @@ def carregar_tabela(
             print("\nCOMMIT executado.")
             print("STATUS: CONCLUIDO")
 
+
+    # =================================================
+    # TRATAMENTO DE ERROS
+    # =================================================
 
     except Exception as erro:
 
@@ -441,6 +594,10 @@ def carregar_tabela(
         raise
 
 
+    # =================================================
+    # ENCERRAMENTO DAS CONEXOES
+    # =================================================
+
     finally:
 
         if conexao is not None:
@@ -451,6 +608,10 @@ def carregar_tabela(
 
             monitor.close()
 
+
+# =====================================================
+# INTERFACE DE LINHA DE COMANDO
+# =====================================================
 
 if __name__ == "__main__":
 
