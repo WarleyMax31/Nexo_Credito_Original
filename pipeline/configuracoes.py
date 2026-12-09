@@ -423,3 +423,49 @@ CONFIGURACOES_CARGA["despesas_operacionais"] = {
     "coluna_recuperacao": None
 
 }
+
+# =====================================================
+# METAS_MENSAIS
+# =====================================================
+
+CONFIGURACOES_CARGA["metas_mensais"] = {
+
+    "chave": "meta_id",
+
+    "origem": "vw_metas_mensais_final",
+
+    "arquivo_sql": (
+        "dados_tratados_SQL/"
+        "metas_mensais/"
+        "03_carregamento.sql"
+    ),
+
+    "colunas_auditoria": [
+
+        "meta_valor",
+
+        "resultado_valor",
+
+        "quantidade_registros_id",
+
+        "quantidade_metas_indicador_mes",
+
+        "formato_monetario_incompativel",
+
+        "meta_quantitativa_fracionada",
+
+        "variacao_absoluta",
+
+        "variacao_percentual",
+
+        "desvio_favoravel",
+
+        "percentual_atingimento",
+
+        "meta_alcancada"
+
+    ],
+
+    "coluna_recuperacao": None
+
+}
