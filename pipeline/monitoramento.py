@@ -194,3 +194,101 @@ def registrar_erro(
         )
 
     )
+
+# =====================================================
+# CONFIRMAR MONITORAMENTO DO PROCESSAMENTO
+# =====================================================
+
+def confirmar_monitoramento(
+    conexao,
+    processamento_id,
+    auditorias_esperadas
+):
+
+    resultados = executar_sql(
+        conexao,
+        """
+        SELECT
+            processamento_id,
+            nome_tabela,
+            status_processamento,
+            registros_raw,
+            registros_staging,
+            registros_quarantine,
+            registros_recuperados,
+            diferenca_registros,
+            tempo_processamento_segundos
+
+        FROM nexo_monitoramento.vw_monitoramento_processamento
+
+        WHERE processamento_id = %s
+        """,
+        (processamento_id,)
+    )
+
+    if not resultados or len(resultados[0]) != 1:
+
+        raise RuntimeError(
+            "Registro de processamento nao encontrado."
+        )
+
+    processamento = resultados[0][0]
+
+    resultados = executar_sql(
+        conexao,
+        """
+        SELECT
+
+            COUNT(*) AS total_auditorias,
+
+            COALESCE(
+                SUM(resultado = 'APROVADO'), 0
+            ) AS aprovadas,
+
+            COALESCE(
+                SUM(resultado = 'REPROVADO'), 0
+            ) AS reprovadas,
+
+            COALESCE(
+                SUM(resultado = 'ALERTA'), 0
+            ) AS alertas
+
+        FROM nexo_monitoramento.auditoria_qualidade
+
+        WHERE processamento_id = %s
+        """,
+        (processamento_id,)
+    )
+
+    auditorias = resultados[0][0]
+
+    aprovado = (
+
+        processamento["status_processamento"]
+            == "CONCLUIDO"
+
+        and processamento["diferenca_registros"] == 0
+
+        and auditorias["total_auditorias"]
+            == auditorias_esperadas
+
+        and auditorias["aprovadas"]
+            == auditorias_esperadas
+
+        and auditorias["reprovadas"] == 0
+
+        and auditorias["alertas"] == 0
+
+    )
+
+    if not aprovado:
+
+        raise RuntimeError(
+            f"Monitoramento inconsistente: "
+            f"{processamento} | {auditorias}"
+        )
+
+    return {
+        "processamento": processamento,
+        "auditorias": auditorias
+    }

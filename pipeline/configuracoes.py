@@ -270,3 +270,35 @@ CONFIGURACOES_CARGA["antecipacao_recebiveis"] = {
     "coluna_recuperacao": None
 
 }
+
+# =====================================================
+# CLIENTES_CONTATOS
+# =====================================================
+
+CONFIGURACOES_CARGA["clientes_contatos"] = {
+
+    "chave": "contato_id",
+
+    "origem": "vw_clientes_contatos_final",
+
+    "arquivo_sql": (
+        "dados_tratados_SQL/"
+        "clientes_contatos/"
+        "03_carregamento.sql"
+    ),
+
+    "colunas_auditoria": [
+
+        "cidade_recuperada",
+
+        "estado_corrigido",
+
+        "email_valido",
+
+        "telefone_valido"
+
+    ],
+
+    "coluna_recuperacao": "cidade_recuperada"
+
+}
