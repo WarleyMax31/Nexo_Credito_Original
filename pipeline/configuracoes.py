@@ -384,3 +384,42 @@ CONFIGURACOES_CARGA["receitas_financeiras"] = {
     "coluna_recuperacao": "valor_liquido_recuperado"
 
 }
+
+
+# =====================================================
+# DESPESAS_OPERACIONAIS
+# =====================================================
+
+CONFIGURACOES_CARGA["despesas_operacionais"] = {
+
+    "chave": "despesa_id",
+
+    "origem": "vw_despesas_operacionais_final",
+
+    "arquivo_sql": (
+        "dados_tratados_SQL/"
+        "despesas_operacionais/"
+        "03_carregamento.sql"
+    ),
+
+    "colunas_auditoria": [
+
+        "valor_despesa",
+
+        "quantidade_registros_id",
+
+        "quantidade_lancamentos_similares",
+
+        "valor_despesa_paga",
+
+        "valor_despesa_pendente",
+
+        "valor_despesa_cancelada",
+
+        "valor_despesa_valida"
+
+    ],
+
+    "coluna_recuperacao": None
+
+}
